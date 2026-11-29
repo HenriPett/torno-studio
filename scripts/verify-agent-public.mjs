@@ -26,7 +26,7 @@ for (const [accept, md] of [
   ['text/html', false], ['text/markdown', true], ['text/html', false],
 ]) {
   const { response, body } = await get('/', accept); hasVary(response);
-  (md ? assertMd : assertHtml)(response, body); assert(body.includes('Torno Studio'));
+  (md ? assertMd : assertHtml)(response, body); assert(body.includes('Torno'));
   record(`home negotiation ${accept}`, { status: response.status, type: response.headers.get('content-type'), vary: response.headers.get('vary') });
 }
 

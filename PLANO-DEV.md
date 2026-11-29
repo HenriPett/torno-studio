@@ -244,7 +244,7 @@ O projeto `founding-engineer-site` na Vercel fica parado (sem produção). Apaga
 
 **Produção (2026-10-08):** https://tornostudio.netlify.app (projeto Netlify `tornostudio`, time HenriPett, plano Free). Selo "Powered by Netlify" desligado via API (`built_with_badge_enabled=false`, bug B5 do QA): ele injetava um script fora do build que cobria o hero no mobile e quebrava o foco por teclado. Se o site for recriado, desligar de novo.
 
-**Marca final (2026-10-08):** o fundador definiu a grafia **"Torno Studio"** (substitui "Torno"). env `PUBLIC_SITE_BRAND="Torno Studio"` na Netlify, em todos os contextos.
+**Marca final (atualizada em 2026-11-29):** **"Torno"**, sem "Studio" (estratégia 2026-11 §2). env `PUBLIC_SITE_BRAND="Torno"` na Netlify, em todos os contextos; o domínio `tornostudio.com` continua. Histórico: em 2026-10-08 a grafia escolhida tinha sido "Torno Studio".
 
 ### 5.7 Rodada 4 (2026-10-08): domínio e decisões D12–D14
 

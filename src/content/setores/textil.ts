@@ -13,7 +13,7 @@ export const setor: SectorLanding = {
     title: 'A receita, a ficha e o pedido certos, do tear ao representante',
     lead: 'Hoje o ajuste de receita, a ficha da coleção e o status do pedido dependem de duas ou três pessoas e de mensagens no WhatsApp. A Torno junta ERP, fichas, receitas e o saber de quem tem anos de casa numa base que responde citando a fonte, para PCP, tinturaria e representantes.',
     cta: 'Agendar diagnóstico',
-    ctaNote: 'Começa por uma conversa de 45 minutos, sem custo.',
+    ctaNote: 'Começa por uma conversa online de 45 minutos, sem custo.',
   },
   context: {
     title: 'O setor que mais emprega na indústria catarinense',
@@ -177,7 +177,7 @@ export const setor: SectorLanding = {
   ],
   finalCta: {
     title: 'Comece por uma conversa de 45 minutos',
-    body: 'Conte onde a operação mais trava hoje, da tinturaria ao representante. Saímos com uma ideia de por onde o diagnóstico começaria. Em Jaraguá do Sul e região, a conversa pode ser na sua fábrica.',
+    body: 'Conte onde a operação mais trava hoje, da tinturaria ao representante. A primeira conversa é online, e saímos dela com uma ideia de por onde o diagnóstico começaria. Depois de uma ou duas conversas online, se a fábrica fica em Jaraguá do Sul ou na região, o passo seguinte é uma visita.',
   },
   sources: [
     {

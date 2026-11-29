@@ -27,7 +27,7 @@ for step in "${STEPS[@]}"; do
       run npx playwright test --reporter=list
       ;;
     brands)
-      for b in "Torno Studio" "Ox" "[Marca]" "Northbridge Product Engineering"; do
+      for b in "Torno" "Ox" "[Marca]" "Northbridge Product Engineering"; do
         build PUBLIC_SITE_BRAND="$b" PUBLIC_ALLOW_INDEXING=false
         run env QA_BRAND="$b" npx playwright test tests/qa/brand.spec.ts tests/qa/responsive.spec.ts --reporter=list
       done

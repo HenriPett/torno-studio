@@ -3,7 +3,7 @@ import { expect, test } from './fixtures';
 import { NOT_FOUND, PAGES, overflowingElements } from './helpers';
 
 /**
- * Matriz de marca (PLANO-DEV §5.4 e §5.6: marca escolhida = Torno Studio; DESIGN §6.1; CHECKLIST.md §M).
+ * Matriz de marca (PLANO-DEV §5.4 e §5.6 e estratégia 2026-11 §2: marca escolhida = Torno; DESIGN §6.1; CHECKLIST.md §M).
  * Só roda com QA_BRAND = valor usado no build (PUBLIC_SITE_BRAND). Ver tests/qa/run-qa.sh.
  */
 
@@ -15,7 +15,8 @@ const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 for (const p of [...PAGES, NOT_FOUND]) {
   test(`M1 marca vem de SITE_BRAND em title, og:site_name, header e footer: ${p.path}`, async ({ page }) => {
     await page.goto(p.path);
-    await expect(page).toHaveTitle(new RegExp(`${escape(brand!)}$`));
+    // "Página | Marca" ou, na home, "Marca | tagline".
+    await expect(page).toHaveTitle(new RegExp(`(^${escape(brand!)} \\| | \\| ${escape(brand!)}$)`));
     await expect(page.locator('meta[property="og:site_name"]')).toHaveAttribute('content', brand!);
     await expect(page.locator('header [data-brand]')).toHaveText(brand!);
     // A 404 não tem footer; onde houver footer, a marca nele vem de SITE_BRAND.
@@ -25,12 +26,10 @@ for (const p of [...PAGES, NOT_FOUND]) {
   test(`M2 nenhuma marca escrita à mão nem placeholder residual: ${p.path}`, async ({ page }) => {
     await page.goto(p.path);
     const text = (await page.content()).replace(/<script[\s\S]*?<\/script>/g, '');
-    for (const stale of ['[Marca]', 'Henrique Pett — Founding Engineer', 'Henrique Pett - Founding Engineer', 'Henrique Pett — Product Engineering']) {
+    for (const stale of ['[Marca]', 'Torno Studio', 'Henrique Pett — Founding Engineer', 'Henrique Pett - Founding Engineer', 'Henrique Pett — Product Engineering']) {
       if (stale !== brand) expect(text, `"${stale}" escrito à mão`).not.toContain(stale);
     }
-    // Convenção do copy: marca só em header, footer, <title> e OG. Nunca no corpo (soaria como "nós").
-    const inMain = await page.locator('main').innerText();
-    expect(inMain).not.toMatch(new RegExp(`(?<![\\p{L}])${escape(brand!)}(?![\\p{L}])`, 'u'));
+    // A regra antiga (marca nunca no corpo) saiu: a estratégia 2026-11 (§5.1 e §9) usa a voz "nós" e "a Torno" no texto.
   });
 
   for (const width of [360, 768, 1280, 1920]) {
