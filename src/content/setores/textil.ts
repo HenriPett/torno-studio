@@ -10,9 +10,10 @@ export const setor: SectorLanding = {
   },
   hero: {
     eyebrow: 'Para indústrias têxteis e de confecção',
-    title: 'A ficha técnica certa na mão de quem corta e de quem vende',
-    lead: 'A Torno junta ERP, fichas técnicas, receitas de tinturaria e o saber de quem tem anos de casa num cérebro da operação. Em cima dele, agentes de IA ajudam PCP, facções e representantes.',
+    title: 'A receita, a ficha e o pedido certos, do tear ao representante',
+    lead: 'Hoje o ajuste de receita, a ficha da coleção e o status do pedido dependem de duas ou três pessoas e de mensagens no WhatsApp. A Torno junta ERP, fichas, receitas e o saber de quem tem anos de casa numa base que responde citando a fonte, para PCP, tinturaria e representantes.',
     cta: 'Agendar diagnóstico',
+    ctaNote: 'Começa por uma conversa de 45 minutos, sem custo.',
   },
   context: {
     title: 'O setor que mais emprega na indústria catarinense',
@@ -29,20 +30,20 @@ export const setor: SectorLanding = {
   },
   proofPoints: [
     {
+      value: '−8%',
+      label: 'de defeitos no produto final, com IA vigiando a malha ainda no tear',
+      context: 'Malharia em Portugal, em 25% da produção, dados de 2024 segundo a empresa',
+      area: 'Qualidade',
+      source: 4,
+      scope: 'setor',
+    },
+    {
       value: '−4%',
       label: 'de energia nas plantas, com IA ajustando 76 equipamentos',
       context: 'Indústria de processo de outro setor, segundo a empresa',
       area: 'Utilidades e energia',
       source: 3,
       scope: 'vizinho',
-    },
-    {
-      value: '1,7 vez',
-      label: 'o crescimento de receita das empresas líderes em IA, comparado ao das demais',
-      context: 'Estudo global e multissetorial da BCG, 2025',
-      area: 'Resultado da empresa',
-      source: 4,
-      scope: 'global',
     },
   ],
   help: {
@@ -123,10 +124,10 @@ export const setor: SectorLanding = {
     ],
   },
   mock: {
-    question: 'Qual o consumo de tecido da referência 4471 no tamanho G e o que mudou desde a coleção passada?',
+    question: 'O lote 3 da malha 5120 em marinho saiu fora do padrão. Já aconteceu antes? O que mudamos na receita?',
     answer:
-      'Pela ficha vigente, 1,38 m de malha por peça no tamanho G [1]. Na coleção passada eram 1,42 m. A redução veio de um novo encaixe aprovado depois da segunda peça piloto [2], e o enfesto da OP 88213 já usa o consumo novo [3].',
-    citations: ['Ficha técnica 4471, rev. C', 'Ata de aprovação da peça piloto 2', 'OP 88213, ERP'],
+      'Sim, em março, quando entrou fio de outro fornecedor no mesmo artigo [1]. O laboratório reduziu em 4% o corante azul da receita [2]. O ajuste foi validado pelo tintureiro do turno C e está na revisão F da receita, que o lote 3 não usou [3].',
+    citations: ['Laudo de reprocesso, março', 'Laboratório de cor, ajuste do fio novo', 'Receita 5120 marinho, rev. F'],
   },
   brain: {
     title: 'Como o cérebro da operação se monta numa têxtil',
@@ -154,7 +155,7 @@ export const setor: SectorLanding = {
   },
   proof: {
     title: 'De onde vem a nossa experiência',
-    body: 'Quem conduz a Torno trabalhou na Loopt, na engenharia de machine learning e depois na gestão do produto de IA usado em terminais de contêineres. Segundo a Loopt (MundoLogística, 13/01/2026), a solução reduziu em 27% os movimentos improdutivos e aumentou a produtividade em 21%. Ainda não temos case publicado em têxtil e confecção.',
+    body: 'A Torno fica em Jaraguá do Sul. Quem conduz a Torno trabalhou na Loopt, na engenharia de machine learning e depois na gestão do produto de IA usado em terminais de contêineres. Segundo a Loopt (MundoLogística, 13/01/2026), a solução reduziu em 27% os movimentos improdutivos e aumentou a produtividade em 21%. Ainda não temos case publicado em têxtil e confecção.',
   },
   faq: [
     {
@@ -176,7 +177,7 @@ export const setor: SectorLanding = {
   ],
   finalCta: {
     title: 'Comece por uma conversa de 45 minutos',
-    body: 'Conte onde a coleção mais trava hoje. Saímos com uma ideia de por onde o diagnóstico começaria.',
+    body: 'Conte onde a operação mais trava hoje, da tinturaria ao representante. Saímos com uma ideia de por onde o diagnóstico começaria. Em Jaraguá do Sul e região, a conversa pode ser na sua fábrica.',
   },
   sources: [
     {
@@ -196,8 +197,8 @@ export const setor: SectorLanding = {
       url: 'https://mercadoeconsumo.com.br/27/09/2023/economia/ambev-aumenta-eficiencia-com-a-implantacao-de-ia-em-suas-operacoes/',
     },
     {
-      label: 'BCG, The Widening AI Value Gap (set/2025), estudo global',
-      url: 'https://www.bcg.com/press/30september2025-ai-leaders-outpace-laggards-revenue-growth-cost-savings',
+      label: 'ECO, 05/04/2025 (dados de 2024 segundo a empresa)',
+      url: 'https://eco.sapo.pt/reportagem/inteligencia-artificial-ja-esta-a-despir-o-desperdicio-textil',
     },
     {
       label: 'MundoLogística, 13/01/2026 (resultados segundo a Loopt)',

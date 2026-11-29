@@ -65,6 +65,8 @@ export interface SectorLanding {
     lead: string;
     /** Texto do botão de agenda. */
     cta: string;
+    /** Linha curta sob o botão: o que acontece ao clicar (ex.: conversa de 45 min, sem custo). */
+    ctaNote?: string;
   };
   /** Por que agora, neste setor. Fatos verificáveis citam a fonte em `sources`. */
   context: {
