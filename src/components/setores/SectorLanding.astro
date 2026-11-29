@@ -41,7 +41,6 @@ const { setor } = Astro.props;
 const locale = 'pt-BR' as const;
 
 const HOW_WE_WORK = '/como-trabalhamos/';
-const CASES = '/cases/';
 const CASE_LOOPT = '/cases/loopt/';
 
 const sourceAt = (n: number) => {
@@ -105,6 +104,7 @@ const process = [
       <div class="sector-hero__grid">
         <SectionHeader as="h1" id="setor-hero" eyebrow={setor.hero.eyebrow} accent title={setor.hero.title} lead={setor.hero.lead} class="sector-hero__header">
           <BookingCta locale={locale} size="lg">{setor.hero.cta}</BookingCta>
+          {setor.hero.ctaNote && <p class="caption sector-hero__cta-note">{setor.hero.ctaNote}</p>}
           <a class="link link--arrow link--target" href={HOW_WE_WORK}>Ver como trabalhamos</a>
         </SectionHeader>
         <div class="sector-hero__demo" data-hero-in style="--hero-delay: 240ms">
@@ -166,6 +166,11 @@ const process = [
         <Section variant="muted" labelledby="setor-onde">
           <SectionHeader id="setor-onde" eyebrow="Onde entramos" title={setor.help.title} lead={setor.help.intro} size="md" />
           <HelpFlow items={setor.help.items} class="sector-help" />
+          {/* CTA no meio da página: no celular o próximo botão de agenda só viria no fim. */}
+          <div class="actions sector-midcta">
+            <BookingCta locale={locale}>{setor.hero.cta}</BookingCta>
+            {setor.hero.ctaNote && <p class="caption sector-midcta__note">{setor.hero.ctaNote}</p>}
+          </div>
         </Section>
       )
     }
@@ -247,8 +252,8 @@ const process = [
         </p>
         {proofStats.length > 0 && <StatGrid locale={locale} items={proofStats} columns={2} class="sector-proof__stats" />}
         <div class="actions">
+          {/* Só o case da Loopt: o índice de cases mistura projetos fora do perfil industrial. */}
           <a class="link link--arrow link--target" href={CASE_LOOPT}>Ler o case da Loopt</a>
-          <a class="link link--arrow link--target" href={CASES}>Ver todos os cases</a>
         </div>
       </div>
     </Section>
@@ -308,6 +313,23 @@ const process = [
 
   .sector-hero__demo {
     min-inline-size: 0;
+  }
+
+  .sector-hero__cta-note,
+  .sector-midcta__note {
+    flex-basis: 100%;
+    color: var(--color-text-muted);
+  }
+
+  /* Celular (coluna): nota logo abaixo do botão. Desktop (linha): botão e link lado a lado, nota embaixo. */
+  @media (min-width: 40em) {
+    .sector-hero__cta-note {
+      order: 1;
+    }
+  }
+
+  .sector-midcta {
+    margin-block-start: var(--space-7);
   }
 
   .sector-hero__demo-note {
