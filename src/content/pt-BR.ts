@@ -91,11 +91,11 @@ export const ptBR: SiteCopy = {
   privacy: {
     title: 'Privacidade',
     updatedLabel: 'Atualizado em',
-    updated: '2026-10-09',
+    updated: '2026-11-29',
     sections: [
       {
         title: "Resumo",
-        body: "Este site apresenta o trabalho da Torno. Não tem cadastro nem formulário. Usamos cookies de medição e de publicidade só se você aceitar no aviso de cookies; recusar não muda nada no site. Esta política segue a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).",
+        body: "Este site apresenta o trabalho da Torno. Não tem cadastro nem formulário. Usamos cookies de medição e de publicidade só se você aceitar no aviso de cookies; recusar não muda nada no site. A seção \"Prospecção comercial\" explica como usamos contatos profissionais quando escrevemos para empresas. Esta política segue a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).",
       },
       {
         title: "Quem trata os dados",
@@ -108,6 +108,10 @@ export const ptBR: SiteCopy = {
       {
         title: "Para que e com qual base legal",
         body: "Registros técnicos servem para manter o site no ar e seguro: legítimo interesse (art. 7º, IX, da LGPD). Agendamento, e-mail e a resposta à pergunta do Calendly servem para marcar e fazer a conversa e preparar uma proposta, a seu pedido: procedimentos preliminares a um contrato (art. 7º, V). O agendamento do Calendly dentro do site, o repasse da origem da visita, os cookies de publicidade e o aviso de conversão ao Google Ads dependem do seu consentimento (art. 7º, I), que você pode revogar a qualquer momento. Quando a lei exige guardar algo, a base é o cumprimento de obrigação legal (art. 7º, II).",
+      },
+      {
+        title: "Prospecção comercial",
+        body: "Além do site, a Torno escreve por e-mail para gestores de indústrias para apresentar os seus serviços. Usamos só dados de contato profissional: nome, cargo, empresa e e-mail corporativo, além da fonte e da data em que os encontramos. Eles vêm de fontes públicas ligadas ao trabalho da pessoa, como o site da empresa e perfis profissionais no LinkedIn consultados um a um. Quando o e-mail não está publicado, ele pode ser montado pelo padrão de endereços da empresa (por exemplo, nome.sobrenome), e a mensagem diz isso. Não usamos e-mail ou telefone pessoal, dados sensíveis nem listas compradas, e não vendemos nem repassamos esses dados. A base legal é o legítimo interesse em apresentar a atividade da Torno (art. 7º, IX, e art. 10, I, da LGPD). Mandamos no máximo 3 e-mails por pessoa e paramos quando ela responde. Os dados ficam no nosso e-mail e numa planilha de contatos, com acesso restrito à Torno; uma ferramenta de envio ou de verificação de endereço, se usada, atua só em nosso nome. Sem resposta, apagamos os dados 90 dias depois do último e-mail. Para sair, responda \"sair\" a qualquer mensagem ou escreva para o contato no fim desta página, que chega ao controlador: paramos no mesmo dia, apagamos os seus dados e guardamos só o e-mail e a data numa lista de bloqueio, para não escrever de novo. Pelo mesmo contato você pode perguntar de onde veio o seu dado e exercer os demais direitos descritos em \"Seus direitos\".",
       },
       {
         title: "Cookies e armazenamento no navegador",

@@ -38,7 +38,8 @@ Atenção: o alto risco exige um critério geral **e** um específico (art. 4º)
 Antes do 1º envio
 - [ ] LIA assinado e datado (modelo abaixo); revisar a cada 6 meses ou quando o método mudar
 - [ ] Registro das operações no modelo simplificado da ANPD
-- [ ] Página /privacidade com uma seção "Prospecção comercial" (hoje ela fala só do site) e `PUBLIC_LEGAL_NAME`/`PUBLIC_LEGAL_ID` preenchidos em produção, para o controlador aparecer
+- [x] Página /privacidade com uma seção "Prospecção comercial" (PT e EN)
+- [ ] `PUBLIC_LEGAL_NAME`/`PUBLIC_LEGAL_ID` preenchidos em produção, para o controlador aparecer
 - [ ] E-mail de privacidade funcionando e lido todo dia
 - [ ] Contratos ou termos aceitos com as ferramentas de envio, enriquecimento e verificação; cláusulas-padrão se o servidor ficar fora do Brasil **[ADV]**
 
