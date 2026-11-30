@@ -58,7 +58,7 @@ O `docs/lgpd-outbound.md` limita a 3 e-mails por pessoa em cerca de 3 semanas e 
 
 Na mesma conversa o assunto fica "Re:". Os assuntos dos follow-ups só valem se forem mandados como conversa nova.
 
-Quem já recebeu os 3 e-mails não recebe mais nada desta sequência. Para empresas abordadas pela primeira vez depois de 16/12 (a Teka, se o plano for aprovado, e as outras 13 da lista), há um e-mail 1 de janeiro no fim desta seção.
+Quem já recebeu os 3 e-mails não recebe mais nada desta sequência. Para empresas abordadas pela primeira vez depois de 16/12 (a Teka, se o plano for aprovado, a AMC Têxtil depois da retomada, ou quem do lote ficar para depois), há um e-mail 1 de janeiro no fim desta seção.
 
 ### E-mail 1
 
@@ -235,13 +235,148 @@ A Teka está em recuperação judicial desde 2012. Segundo uma coluna do NSC Tot
 
 Rever depois da assembleia, em janeiro de 2027, com o e-mail 1 de janeiro da seção 3. Se o plano for aprovado, o gancho é a modernização: R$ 37,5 milhões nas fábricas de Blumenau e Artur Nogueira ([Times Brasil, 10/06/2026](https://timesbrasil.com.br/empresas-e-negocios/justica-mantem-recuperacao-judicial-da-teka-e-afasta-risco-de-falencia/)) e a capacidade de 700 para 1.200 toneladas por mês, segundo a empresa ([Gazeta do Povo, 19/01/2026](https://www.gazetadopovo.com.br/santa-catarina/teka-industria-textil-projecao-faturamento-2026/)). Nunca citar recuperação, falência, dívidas nem o acordo trabalhista.
 
-### As outras 13 da lista
+### As outras 13 da lista (aprovada em 30/11/2026)
 
-A lista de 20 têxteis concluída em 16/11 não está no Segundo Cérebro, no repositório, no Drive nem no Gmail (só o registro da tarefa no Things). Para cada uma, preencher seguindo o mesmo roteiro:
+Prioridade sugerida, pela força do gancho e pelo cuidado que cada uma pede:
 
-1. Um fato público dos últimos 12 meses ligado a fábrica, pessoas ou investimento, com link.
-2. Se há turnos (vagas de 2º e 3º turno, manual, notícia).
-3. Área do destinatário: direção industrial ou de operações, RH, e a presidência como segunda opção. O nome vai só na planilha de contatos.
+| Prioridade | Empresas |
+|---|---|
+| Alta (gancho forte, nada sensível) | Buddemeyer, Círculo, Cativa, Haco, Zanotti |
+| Média | Grupo Elian, Altenburg, Tex Cotton, Brandili, Rovitex |
+| Baixa ou com cautela | RenauxView (finanças), Lepper (sem fato operacional; confirmar porte), AMC Têxtil (esperar notícia de retomada) |
+
+Nenhuma das 13 tem e-mail corporativo público de decisor. O caminho é o do item 2 da seção 6, com os domínios da planilha de contatos.
+
+#### Buddemeyer (São Bento do Sul)
+
+- Área sugerida: diretoria de operações.
+- `{{GANCHO}}`: "vi na Gazeta de São Bento que, na homenagem da Câmara pelos 75 anos, a diretoria de operações disse que nenhuma tecnologia tem pleno valor sem as pessoas."
+- `{{PONTE}}`: "A partir de 16/12, essas mesmas pessoas passam a trabalhar no máximo 42 horas por semana, e numa operação em três turnos a escala de cada setor precisa ser refeita."
+- Assunto A: `Os 75 anos da Buddemeyer e as 42 horas`. Assunto B: `Escala da Buddemeyer a partir de 16/12`.
+- `{{FU1_EMPRESA}}`: "Vi também a palestra do time de logística de vocês no Logística do Futuro, sobre RFID, robôs e IA no centro de distribuição. Se a IA já chegou ao CD, a produção é o passo seguinte."
+- Fontes: [Gazeta SBS, 19/11/2026](https://gazetasbs.com.br/buddemeyer-recebe-homenagem-da-camara-pelos-75-anos-em-sao-bento-do-sul); [eusoubud, 28/09/2026](https://www.eusoubud.com.br/buddemeyer-compartilha-sua-jornada-de-transformacao-logistica-no-logistica-do-futuro/) (palestra num evento público). Três turnos: programação da SIPAT 2026 com 1º, 2º e 3º turno ([eusoubud, 31/07/2026](https://www.eusoubud.com.br/sipat-2026-escolhas-hoje-impactam-sempre/)).
+- Evitar: citar a SIPAT, o ambulatório ou qualquer coisa do eusoubud que não seja o evento público. O site é o canal interno dos funcionários e soaria invasivo.
+
+#### Círculo (Gaspar)
+
+- Área sugerida: presidência e direção industrial.
+- `{{GANCHO}}`: "li na entrevista dos 88 anos da Círculo à FIESC, em janeiro, que há demanda para crescer mais e que o maior desafio hoje é a escassez de mão de obra."
+- `{{PONTE}}`: "Nas vagas que vocês publicam, o turno da tinturaria inclui o sábado de manhã. Com duas folgas por semana a partir de 16/12, esse sábado precisa sair da escala justo quando falta gente para crescer."
+- Assunto A: `O sábado da Círculo a partir de 16/12`. Assunto B: `Círculo e as 42 horas de dezembro`.
+- `{{FU1_EMPRESA}}`: "Se o freio do crescimento é a falta de gente, a hora de quem já está na fábrica é o que mais vale. É por ela que eu começaria."
+- Fontes: [FIESC, 23/01/2026](https://fiesc.com.br/pt-br/imprensa/circulo-de-gaspar-chega-aos-88-anos-produzindo-para-artesaos-de-60-paises); [vaga oficial de tinturaria, 1º turno, com sábado das 5h às 9h](https://circulo.enlizt.me/vagas/operador_de_tinturaria_1%C2%B0_turno-160725) (vaga já encerrada; conferir se o horário segue antes de enviar).
+- Não afirmar: o 3º turno e o turno de 4 horas (vistos só em resumos de busca).
+- Evitar: nada sensível encontrado.
+
+#### Cativa (Pomerode)
+
+- Área sugerida: direção industrial.
+- `{{GANCHO}}`: "vi no blog do Grupo Cativa que a unidade de Campo Grande começou 2026 com máquinas novas e uma plataforma própria que mostra a produtividade das células de costura quase em tempo real."
+- `{{PONTE}}`: "Na página de vagas, o 1º turno de Pomerode vai das 5h às 14h18, de segunda a sexta. Com o limite de 42 horas a partir de 16/12, essa grade precisa ser revista."
+- Assunto A: `O 1º turno da Cativa a partir de 16/12`. Assunto B: `Cativa e as 42 horas de dezembro`.
+- `{{FU1_EMPRESA}}`: "A plataforma de Campo Grande já coleta o dado de produtividade de cada célula. É o tipo de base em que a IA na produção começa."
+- Fontes: [Grupo Cativa, 05/02/2026](https://grupocativa.com.br/blog/grupo-cativa-em-campo-grande-investimento-e-inovacao/); [trabalhe conosco, consultado em 30/11/2026](https://grupocativa.com.br/trabalhe-conosco/faca-parte-da-nossa-equipe/).
+- Não afirmar: que a grade soma 44 horas (é conta nossa, depende do intervalo).
+- Evitar: a recuperação judicial encerrada em 2024. Cuidado: a matéria do NSC sobre "loja cinco vezes maior e contrato com a Netflix" é da Fakini, não da Cativa.
+
+#### Haco (Blumenau e Massaranduba)
+
+- Área sugerida: presidência e direção industrial.
+- `{{GANCHO}}`: "vi que a Haco abriu 50 vagas em Blumenau e Massaranduba em setembro, boa parte delas na produção."
+- `{{PONTE}}`: "Com o limite de 42 horas por pessoa a partir de 16/12, cada turno rende menos horas, e a conta de quantas pessoas cada máquina precisa muda junto."
+- Assunto A: `As vagas da Haco e as 42 horas de dezembro`. Assunto B: `Escala da Haco a partir de 16/12`.
+- `{{FU1_EMPRESA}}`: "Nos 98 anos, em maio, a Haco falou em intensificar a modernização industrial. Se a IA ainda não chegou à produção, é por lá que eu começaria."
+- Fontes: [ND+, 03/09/2026](https://ndmais.com.br/empregos-e-concursos/gigante-das-etiquetas-abre-50-vagas-em-blumenau/); [NSC Total, 04/09/2026](https://www.nsctotal.com.br/economia/empresa-quase-centenaria-de-sc-que-produz-ate-para-a-nike-procura-por-50-novos-funcionarios); [TexBrasil, 04/05/2026](https://texbrasil.com.br/en/haco-turns-98-and-looks-to-the-future-with-technology-sustainability-and-customer-connection/).
+- Turnos: anúncios de 2025 em agregadores falam em 1º e 2º turno. Não afirmar no e-mail.
+- Evitar: as demissões de 2020 e o processo do MPT, anúncios antigos que separavam turno por sexo e os números do relatório de transparência salarial.
+
+#### Zanotti (Jaraguá do Sul)
+
+- Área sugerida: presidência.
+- `{{GANCHO}}`: "vi no livro dos 45 anos da Zanotti a fase de expansão, com máquinas novas e um sistema de qualidade que acompanha a produção em tempo real."
+- `{{PONTE}}`: "A partir de 16/12, com 42 horas e duas folgas por semana, a escala das áreas que rodam fora do horário comercial, como a caldeira que vocês anunciaram em 6x2, precisa ser revista."
+- Assunto A: `A escala 6x2 da Zanotti a partir de 16/12`. Assunto B: `Zanotti e as 42 horas de dezembro`.
+- `{{FU1_EMPRESA}}`: "Com o sistema de qualidade já registrando a produção em tempo real, a Zanotti tem os dados que a IA na produção precisa. É por ali que eu começaria."
+- Fontes: [livro "45 anos", set/2026](https://zanotti.com.br/wp-content/uploads/2026/09/book-zanotti_digital_v0_6.pdf); [vaga de operador de caldeira (6x2), 21/07/2026](https://zanotti.com.br/vaga/operador-de-caldeira-6x2/).
+- Não afirmar: que a escala 6x2 fica proibida. A emenda permite compensar o repouso por norma coletiva (art. 7º, § 2º); o e-mail diz só que precisa ser revista.
+- Evitar: a queda do quadro em Jaraguá entre 2025 e 2026 (relatórios do MTE). Não falar em "time crescendo".
+
+#### Grupo Elian (Jaraguá do Sul)
+
+- Área sugerida: presidência e diretoria de expansão.
+- `{{GANCHO}}`: "vi que a unidade de costura do Grupo Elian em Canoinhas começou a operar em março."
+- `{{PONTE}}`: "Com quatro unidades e a de Canoinhas ainda crescendo, a escala de 42 horas a partir de 16/12 tem de ser fechada fábrica por fábrica."
+- Assunto A: `Canoinhas e as 42 horas de dezembro`. Assunto B: `Escala do Grupo Elian a partir de 16/12`.
+- `{{FU1_EMPRESA}}`: opcional. Sem fato bom de tecnologia; apagar a linha.
+- Fontes: [Terra Brasil Notícias, 01/04/2026](https://terrabrasilnoticias.com/?p=443947); [ND+, 28/11/2025](https://ndmais.com.br/economia/negocios/fabrica-abre-nova-unidade-com-200-empregos-em-sc/).
+- Evitar: tratar as 200 vagas de Canoinhas como certas (o incentivo municipal depende delas) e a pequena queda do quadro em 2026.
+
+#### Altenburg (Blumenau)
+
+- Área sugerida: presidência e a gerência de gente e gestão.
+- `{{GANCHO}}`: "vi que a Altenburg abriu um curso gratuito de costura industrial, com até 132 vagas por ano."
+- `{{PONTE}}`: "Formar costureira leva tempo, e a partir de 16/12 cada uma passa a trabalhar no máximo 42 horas por semana. A conta de quantas pessoas cada linha precisa muda junto."
+- Assunto A: `As costureiras da Altenburg e as 42 horas`. Assunto B: `Escala da Altenburg a partir de 16/12`.
+- `{{FU1_EMPRESA}}`: opcional. Os números de faturamento e de lojas de novembro foram vistos só em resumo de busca; não usar sem abrir a matéria.
+- Fontes: [ND+, 19/10/2026](https://ndmais.com.br/empregos-e-concursos/altenburg-oferece-curso-gratuito-com-ate-132-vagas-por-ano-e-abre-caminho-para-quem-busca-uma-oportunidade-no-mercado-de-trabalho-em-sc/); [A Fina Menina, 02/09/2026](https://afinamenina.com.br/2026/09/02/altenburg-recicla-8058-dos-residuos-em-2025/) (2.252 pessoas no fim de 2025, segundo o relatório de sustentabilidade).
+- Não afirmar: turnos além do integral (o 3º turno não foi confirmado).
+- Evitar: nada sensível encontrado.
+
+#### Tex Cotton (Blumenau)
+
+- Área sugerida: presidência.
+- `{{GANCHO}}`: "vi nas matérias dos 40 anos da Tex Cotton que vocês já têm o Vida Ativa, com jornada reduzida para quem tem 50 anos ou mais."
+- `{{PONTE}}`: "A partir de 16/12 a redução chega a todo mundo, com 42 horas por semana. Com cerca de 4 milhões de peças por ano, a conta de cobertura de cada setor muda."
+- Assunto A: `Do Vida Ativa às 42 horas na Tex Cotton`. Assunto B: `Tex Cotton e as 42 horas de dezembro`.
+- `{{FU1_EMPRESA}}`: opcional; apagar a linha.
+- Fontes: [Economia SC, 06/08/2026](https://economiasc.com/2026/08/06/tex-cotton-celebra-40-anos-e-fortalece-presenca-entre-as-maiores-empresas-de-moda-infantil-do-brasil/); [O Blumenauense, 07/08/2026](https://oblumenauense.com.br/tex-cotton-chega-a-quatro-decadas-com-producao-de-4-milhoes-de-pecas-por-ano/).
+- Evitar: o acidente de trânsito de janeiro de 2026 com duas funcionárias, e qualquer referência a ele.
+
+#### Brandili (Apiúna)
+
+- Área sugerida: presidência.
+- `{{GANCHO}}`: "vi que a Brandili criou o Sextou!, com a sexta à tarde livre no centro administrativo de Blumenau, e que o modelo pode ir para outras unidades."
+- `{{PONTE}}`: "Na fábrica, a redução vem por lei a partir de 16/12, com 42 horas por semana, e a costura e a tinturaria têm mais de um turno."
+- Assunto A: `Do Sextou! à fábrica da Brandili`. Assunto B: `Brandili e as 42 horas de dezembro`.
+- `{{FU1_EMPRESA}}`: opcional; apagar a linha.
+- Fontes: [ND+, abr/2026](https://ndmais.com.br/economia/negocios/gigante-da-moda-reduz-jornada-e-libera-funcionarios-mais-cedo-em-blumenau/). Turnos: vagas de 2024 em Apiúna para costura no 1º e 2º turno e tinturaria no 2º e 3º ([Timbó Net, 29/11/2024](https://www.timbonet.com.br/apiuna-grupo-brandili-esta-com-oportunidades-de-emprego/)).
+- Evitar: o fechamento da unidade de Otacílio Costa (anunciado em dezembro de 2025, efetivo em janeiro de 2026) e o ataque hacker de 22/04/2026. Como a Torno vende software, nada de segurança de TI no e-mail. Não citar número de funcionários (as fontes divergem).
+
+#### Rovitex (Luiz Alves)
+
+- Área sugerida: presidência ou conselho (diretoria não confirmada).
+- `{{GANCHO}}`: "vi que o Grupo Rovitex foi certificado no Prêmio Ser Humano 2026, da ABRH, com o case de comunicação interna do app Happy."
+- `{{PONTE}}`: "A partir de 16/12 a jornada cai para 42 horas, e a escala nova de cada setor tem de estar fechada antes de chegar a esse canal."
+- Assunto A: `Do Prêmio Ser Humano às 42 horas`. Assunto B: `Escala da Rovitex a partir de 16/12`.
+- `{{FU1_EMPRESA}}`: opcional; apagar a linha.
+- Fonte: [Grupo Rovitex, 23/10/2026](https://grupo.rovitex.com.br/grupo-rovitex-e-certificado-no-premio-ser-humano-2026-com-case-sobre-comunicacao-organizacional/).
+- Não afirmar: turnos (evidência fraca).
+- Evitar: as unidades fechadas na pandemia (Ascurra e Blumenau).
+
+#### RenauxView (Brusque): com cautela
+
+- Área sugerida: diretoria-presidência.
+- `{{GANCHO}}`: "vi na página de vagas da RenauxView 11 vagas de tecelagem no 1º, 2º e 3º turnos."
+- `{{PONTE}}`: "Com o limite de 42 horas por pessoa a partir de 16/12, a cobertura dos teares nos três turnos precisa ser refeita."
+- Assunto A: `Os três turnos da tecelagem da RenauxView`. Assunto B: `RenauxView e as 42 horas de dezembro`.
+- `{{FU1_EMPRESA}}`: "Vi o lançamento do Jacquard Denim, tecido direto na estrutura da sarja. Desenvolvimento de tecido é uma das áreas em que o saber de poucas pessoas mais pesa."
+- Fontes: [trabalhe conosco, consultado em 30/11/2026](https://www.renauxview.com.br/trabalhe-conosco); [FIESC, 11/04/2025](https://fiesc.com.br/pt-br/imprensa/renauxview-de-brusque-comemora-chegada-ao-centenario).
+- Cautela: as demonstrações de 2025 mostram prejuízo, passivo a descoberto e ênfase do auditor na continuidade operacional. Nunca citar finanças. Prioridade média a baixa: o diagnóstico pago pode esbarrar no orçamento.
+
+#### Lepper (Joinville): prioridade baixa
+
+- Confirmar que tem 200 ou mais funcionários antes de incluir (só agregadores dão 501 a 1.000).
+- Sem fato operacional recente e seguro. Se entrar, usar o gancho genérico desta seção.
+- Evitar: a troca de diretoria de maio de 2026 e a incorporação pela controladora anunciada em outubro. Não confundir com a Lepper Empreendimentos Imobiliários, que é outro negócio.
+
+#### AMC Têxtil (Itajaí): esperar
+
+- Teve um incêndio na unidade de Itaipava em 15/07/2026, sem vítimas. Não há notícia pública de retomada ou reconstrução até 30/11/2026. Um e-mail sobre reorganizar turnos pode chegar com a operação ainda remanejada.
+- Recomendação: esperar notícia de retomada. Se a decisão for abordar antes, usar só o gancho neutro da marca e nunca citar o incêndio.
+- `{{GANCHO}}` neutro: "vi na Times Brasil, no começo de novembro, que a Colcci produz cerca de 850 mil peças de jeans por ano e está apostando na marca para disputar esse mercado."
+- `{{PONTE}}`: "Com o limite de 42 horas por pessoa a partir de 16/12, a escala de cada setor da AMC precisa ser revista."
+- Assunto A: `A AMC e as 42 horas de dezembro`. Assunto B: `Escala da AMC Têxtil a partir de 16/12`.
+- Fonte: [Times Brasil, 05/11/2026](https://timesbrasil.com.br/empresas-e-negocios/colcci-aposta-na-forca-da-marca-para-disputar-mercado-de-jeans-de-r-329-bilhoes/).
 
 ## 6. Como enviar pelo método do Mateus
 
@@ -250,7 +385,7 @@ A lista de 20 têxteis concluída em 16/11 não está no Segundo Cérebro, no re
 3. **Personalizar a primeira frase** com o fato da seção 5. A frase tem que ser verificável pelo leitor em 30 segundos.
 4. **Pista da comunidade (07/11):** se o destinatário responde a alguém acima dele, citar o cargo dessa pessoa no contexto, sem inventar nada ("vi a entrevista da presidência à Exame…").
 5. **Formato:** texto puro, sem imagem, sem rastreio de abertura e no máximo um link no corpo. Mandar do domínio secundário já aquecido, nunca do `tornostudio.com`.
-6. **Volume:** começar pelas 6 desta página (a Teka fica de fora), de 5 a 10 por dia. O plano de outbound fala em ~50 por dia só depois do aquecimento, e ainda não há registro de que os domínios estejam aquecidos.
+6. **Volume:** começar pelas de prioridade alta (seção 5), de 5 a 10 por dia; Teka e AMC Têxtil ficam de fora por enquanto. O plano de outbound fala em ~50 por dia só depois do aquecimento, e ainda não há registro de que os domínios estejam aquecidos.
 7. **LGPD:** seguir o checklist de `docs/lgpd-outbound.md`. LIA assinado antes do primeiro envio, rodapé em todos os e-mails, no máximo 3 e-mails por pessoa, "sair" atendido no mesmo dia, contatos sem resposta apagados 90 dias depois do último envio.
 8. **Medir:** respostas, visitas em `/para/textil/` (`npm run visitas`) e reuniões marcadas.
 
@@ -260,4 +395,4 @@ A lista de 20 têxteis concluída em 16/11 não está no Segundo Cérebro, no re
 - LIA assinado e registro das operações (`docs/lgpd-outbound.md`).
 - Revisão da garantia por advogado e contador.
 - Domínio secundário, plataforma de envio e aquecimento: no Things desde 18/11, sem registro de conclusão no Segundo Cérebro.
-- As outras 13 empresas da lista.
+- Lepper: confirmar o porte. AMC Têxtil: esperar notícia de retomada.
