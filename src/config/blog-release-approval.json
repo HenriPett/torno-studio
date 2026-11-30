@@ -3044,6 +3044,36 @@
           "sha256": "5d805cf0ffd4f693612833755f8a7ee0ac86fc6a8d9b494e83f29ca646e75339"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261130-timesheet-horas-projeto-sistema",
+      "intentId": "buyer-project-timesheet-hours-billing-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/timesheet-horas-projeto-sistema-aceite/",
+      "contentRevision": "62364954dab0b53fc7a10b7bbb8b10c01f1a7ed39140998455ba76ddbcc92bc7",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-11-30T21:29:41Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-11-30T21:28:14Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main) e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-11-30-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-11-30T21:28:14Z; correções: caput do art. 59 da CLT citado na redação da Lei 13.467/2017 (antes o caput original de 1943, devolvido pela página compilada), com link para a publicação na Câmara; \"dados registrados pelo empregado\" no art. 31, § 2º, I, do Decreto 10.854/2021; art. 20 da LGPD com \"decisões que afetem seus interesses, incluídas as que definem o perfil profissional\". Revisão final independente: ver ROTINA-2026-11-30-1800-claude.md.",
+        "scope": "Somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; não é parecer jurídico, trabalhista, contábil nem de proteção de dados; não recomenda fornecedor de timesheet, gestão de projetos ou ERP; normas citadas pelo que foi lido (Lei 13.874/2019 sobre o art. 74 da CLT, Decreto 10.854/2021, Perguntas e Respostas do MTE sobre a Portaria 671/2021, caput do art. 59 da CLT na redação da Lei 13.467/2017, LGPD compilada, agenda regulatória da ANPD); sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-timesheet-grade-semanal.svg",
+          "sha256": "e1e625054b013cd40a3c86c3d8bdc4b5d4875894865e69bd719f3b2d0149d718"
+        },
+        {
+          "path": "torno-timesheet-cascata-faturamento.svg",
+          "sha256": "6736237eb405ce8d654cc9699665c25ab5c174bfb717392611351266bc2cd6a4"
+        },
+        {
+          "path": "torno-timesheet-burnup-orcado.svg",
+          "sha256": "e9a6731ee85a1bf1d89faf01c5d7675a4d765cf5cdf8f184d7c8c5a785e03736"
+        }
+      ]
     }
   ]
 }

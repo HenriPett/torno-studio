@@ -115,6 +115,7 @@ const expected = [
   ['torno-artigo-pt-20261127-gestao-contratos-vencimento', '/blog/gestao-contratos-vencimento-renovacao-sistema-aceite/', '8fe8a6e495f26b1aa6e3ef6723cd689a9eda2023f81db948d7dcb1c9f66b04bc', ['torno-contratos-trilho-renovacao.svg', 'torno-contratos-despertadores-aviso.svg', 'torno-contratos-pasta-sanfonada.svg']],
   ['torno-artigo-pt-20261130-gestao-residuos-mtr-sistema', '/blog/gestao-residuos-mtr-sinir-cdf-sistema-aceite/', '046b2ad98cdff78a97a45343c4c1c80b31c07303f84dbe12033418f43abd0620', ['torno-residuos-corte-patio.svg', 'torno-residuos-espeto-conciliacao.svg', 'torno-residuos-grafico-cdf-pendente.svg']],
   ['torno-artigo-pt-20261130-controle-visitantes-portaria-sistema', '/blog/controle-visitantes-prestadores-portaria-sistema-aceite/', 'd8d868984e90cfc1c7cedc66c22b939d1f6b47fdceef259b29e169a13ebe7681', ['torno-visitantes-aneis-zonas.svg', 'torno-visitantes-quadro-evacuacao.svg', 'torno-visitantes-faixas-retencao.svg']],
+  ['torno-artigo-pt-20261130-timesheet-horas-projeto-sistema', '/blog/timesheet-horas-projeto-sistema-aceite/', '62364954dab0b53fc7a10b7bbb8b10c01f1a7ed39140998455ba76ddbcc92bc7', ['torno-timesheet-grade-semanal.svg', 'torno-timesheet-cascata-faturamento.svg', 'torno-timesheet-burnup-orcado.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));
