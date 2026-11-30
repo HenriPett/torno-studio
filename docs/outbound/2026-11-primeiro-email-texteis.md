@@ -243,7 +243,8 @@ Prioridade sugerida, pela força do gancho e pelo cuidado que cada uma pede:
 |---|---|
 | Alta (gancho forte, nada sensível) | Buddemeyer, Círculo, Cativa, Haco, Zanotti |
 | Média | Grupo Elian, Altenburg, Tex Cotton, Brandili, Rovitex |
-| Baixa ou com cautela | RenauxView (finanças), Lepper (sem fato operacional; confirmar porte), AMC Têxtil (esperar notícia de retomada) |
+| Baixa ou com cautela | RenauxView (finanças), Lepper (sem fato operacional; confirmar porte) |
+| Fora do primeiro lote | AMC Têxtil, até sair notícia pública de retomada (decisão de 30/11/2026) |
 
 Nenhuma das 13 tem e-mail corporativo público de decisor. O caminho é o do item 2 da seção 6, com os domínios da planilha de contatos.
 
@@ -369,10 +370,10 @@ Nenhuma das 13 tem e-mail corporativo público de decisor. O caminho é o do ite
 - Sem fato operacional recente e seguro. Se entrar, usar o gancho genérico desta seção.
 - Evitar: a troca de diretoria de maio de 2026 e a incorporação pela controladora anunciada em outubro. Não confundir com a Lepper Empreendimentos Imobiliários, que é outro negócio.
 
-#### AMC Têxtil (Itajaí): esperar
+#### AMC Têxtil (Itajaí): fora do primeiro lote
 
 - Teve um incêndio na unidade de Itaipava em 15/07/2026, sem vítimas. Não há notícia pública de retomada ou reconstrução até 30/11/2026. Um e-mail sobre reorganizar turnos pode chegar com a operação ainda remanejada.
-- Recomendação: esperar notícia de retomada. Se a decisão for abordar antes, usar só o gancho neutro da marca e nunca citar o incêndio.
+- Decisão de 30/11/2026: fica fora do primeiro lote até sair notícia pública de retomada. O gancho neutro abaixo fica guardado para essa hora, com o e-mail 1 de janeiro da seção 3 se já tiver passado de 16/12. Nunca citar o incêndio.
 - `{{GANCHO}}` neutro: "vi na Times Brasil, no começo de novembro, que a Colcci produz cerca de 850 mil peças de jeans por ano e está apostando na marca para disputar esse mercado."
 - `{{PONTE}}`: "Com o limite de 42 horas por pessoa a partir de 16/12, a escala de cada setor da AMC precisa ser revista."
 - Assunto A: `A AMC e as 42 horas de dezembro`. Assunto B: `Escala da AMC Têxtil a partir de 16/12`.
