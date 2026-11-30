@@ -2984,6 +2984,36 @@
           "sha256": "83c50adb7f76a15878bddb8af2cd8a64d88fcb839af903b6e8a6b3ee18dfd772"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261130-gestao-residuos-mtr-sistema",
+      "intentId": "buyer-industrial-waste-mtr-sinir-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/gestao-residuos-mtr-sinir-cdf-sistema-aceite/",
+      "contentRevision": "046b2ad98cdff78a97a45343c4c1c80b31c07303f84dbe12033418f43abd0620",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-11-30T11:53:21Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-11-30T11:46:29Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main) e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-11-30-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-11-30T11:46:29Z; correções: Portaria MMA 280/2020 art. 10 § 3º com a redação \"adequados e regularizados\" (licença como leitura própria); art. 14 caput (baixa em até 10 dias) e § 2º; carga interestadual em SP com SIGOR + SINIR ou SIGOR + sistema do estado de destino; edição única do recebimento no SIGOR com validação do gerador após a baixa; comunicado 006/2024 (impresso ou salvo); LGPD com o Guia Rápido do Login Único do SINIR; art. 23 da Lei 12.305 fiel ao texto; 90 dias atribuídos à página do gov.br. Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-11-30T11:52:36Z, sem correções; test:blog 106/106, test:isolamento ok, Chromium 390/1280 px sem overflow nem erros.",
+        "scope": "Somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; não é parecer ambiental nem jurídico; não recomenda software de gestão de resíduos, transportador, destinador nem consultoria; normas citadas pelo que foi lido (Lei 12.305/2010, Decreto 10.936/2022, Portaria MMA 280/2020 em cópia do DOU, CONAMA 313/2002, manual SIGOR da Cetesb, Portaria FEPAM 576/2026 em reprodução, páginas de MG, manuais de web service do IEMA e do INEA, LGPD); sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-residuos-corte-patio.svg",
+          "sha256": "769953588bff3020f1dd3dd6de30608f00f6b3df73385d6285beef379f23b302"
+        },
+        {
+          "path": "torno-residuos-espeto-conciliacao.svg",
+          "sha256": "606d9bfb56262dc923ab3374659f18cc7081f379815d18bda0e7a10d83bd37d1"
+        },
+        {
+          "path": "torno-residuos-grafico-cdf-pendente.svg",
+          "sha256": "079afb163b29bddb8c2dd17a36c81f72d6090317e14e344fe7ef8a0473a71d59"
+        }
+      ]
     }
   ]
 }
