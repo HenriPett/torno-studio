@@ -3014,6 +3014,36 @@
           "sha256": "079afb163b29bddb8c2dd17a36c81f72d6090317e14e344fe7ef8a0473a71d59"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261130-controle-visitantes-portaria-sistema",
+      "intentId": "buyer-visitor-contractor-access-control-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/controle-visitantes-prestadores-portaria-sistema-aceite/",
+      "contentRevision": "d8d868984e90cfc1c7cedc66c22b939d1f6b47fdceef259b29e169a13ebe7681",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-11-30T15:33:44Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-11-30T15:32:55Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — meio-dia\" de Henrique (escopo: commit e push editorial na main) e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-11-30-1200-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-11-30T15:32:55Z; correções: guia ANPD de legítimo interesse citado no site da ANPD (antes cópia do TCE-PB); NT ANPD 5/2025 descrita como validade do consentimento comprometida (itens 5.6.16 a 5.6.18), não como invalidade declarada; limites da LGPD (Lei 15.352/2026 em outros dispositivos) e da NR-01 (Portaria 765/2025 como última alteração listada); biometria no aviso do Serpro; ausência de obrigação federal de registro de visitantes qualificada pelo escopo das fontes lidas; critério de aceite do QR às 07:29; tolerância do QR só para visitante. Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-11-30T15:39:08Z, sem correções; test:blog 107/107, test:isolamento ok, Chromium 390/1280 px sem overflow nem erros.",
+        "scope": "Somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; não é parecer jurídico nem de segurança do trabalho; não recomenda fornecedor de sistema de portaria; normas citadas pelo que foi lido (LGPD compilada, guia ANPD de legítimo interesse, Resolução CD/ANPD 2/2022, NT ANPD 5/2025 e 17/2025, agenda regulatória da ANPD, Lei 6.019/1974, NR-01 e NR-23); sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-visitantes-aneis-zonas.svg",
+          "sha256": "3032f998b0549322a9209519638621f3193b6da44579d07019d76b6ac9ed0881"
+        },
+        {
+          "path": "torno-visitantes-quadro-evacuacao.svg",
+          "sha256": "79a57a92559635099688c54e5982a193f7bdc80a3612611eebb565780336638b"
+        },
+        {
+          "path": "torno-visitantes-faixas-retencao.svg",
+          "sha256": "5d805cf0ffd4f693612833755f8a7ee0ac86fc6a8d9b494e83f29ca646e75339"
+        }
+      ]
     }
   ]
 }
