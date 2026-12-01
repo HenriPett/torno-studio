@@ -116,6 +116,7 @@ const expected = [
   ['torno-artigo-pt-20261130-gestao-residuos-mtr-sistema', '/blog/gestao-residuos-mtr-sinir-cdf-sistema-aceite/', '046b2ad98cdff78a97a45343c4c1c80b31c07303f84dbe12033418f43abd0620', ['torno-residuos-corte-patio.svg', 'torno-residuos-espeto-conciliacao.svg', 'torno-residuos-grafico-cdf-pendente.svg']],
   ['torno-artigo-pt-20261130-controle-visitantes-portaria-sistema', '/blog/controle-visitantes-prestadores-portaria-sistema-aceite/', 'd8d868984e90cfc1c7cedc66c22b939d1f6b47fdceef259b29e169a13ebe7681', ['torno-visitantes-aneis-zonas.svg', 'torno-visitantes-quadro-evacuacao.svg', 'torno-visitantes-faixas-retencao.svg']],
   ['torno-artigo-pt-20261130-timesheet-horas-projeto-sistema', '/blog/timesheet-horas-projeto-sistema-aceite/', '62364954dab0b53fc7a10b7bbb8b10c01f1a7ed39140998455ba76ddbcc92bc7', ['torno-timesheet-grade-semanal.svg', 'torno-timesheet-cascata-faturamento.svg', 'torno-timesheet-burnup-orcado.svg']],
+  ['torno-artigo-pt-20261201-diario-obra-rdo-sistema', '/blog/diario-de-obra-rdo-sistema-aceite/', '7eed366fa3c9c461ce22c931f1e1cc861ab5bbb50af6dcc647fa877272c2ab83', ['torno-rdo-pagina-carimbo-adendo.svg', 'torno-rdo-planta-fotos-conflito.svg', 'torno-rdo-pilha-camadas.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));

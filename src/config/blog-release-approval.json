@@ -3074,6 +3074,36 @@
           "sha256": "e9a6731ee85a1bf1d89faf01c5d7675a4d765cf5cdf8f184d7c8c5a785e03736"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261201-diario-obra-rdo-sistema",
+      "intentId": "buyer-construction-daily-log-rdo-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/diario-de-obra-rdo-sistema-aceite/",
+      "contentRevision": "7eed366fa3c9c461ce22c931f1e1cc861ab5bbb50af6dcc647fa877272c2ab83",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-01T11:41:01Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-01T11:40:16Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main) e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-01-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-01T11:40:16Z; correções: link da Resolução CONFEA 1.094/2017 trocado para a reprodução da Normas Brasil (LegisWeb sem permissão); link da NR-18 atualizado e menção à Portaria MTE 836/2026 (não altera os itens citados); motivo da Resolução 1.140/2023 atribuído aos considerandos e busca sem ato posterior que reintroduza o Livro de Ordem; Lei 14.063/2020, art. 2º, parágrafo único, com o texto da lei; ordem das bases do art. 7º da LGPD; redação; horário de assinatura e envio de foto no exemplo fictício. Revisão final independente: ver ROTINA-2026-12-01-0815-claude.md.",
+        "scope": "Somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; não é parecer jurídico, contratual, de segurança do trabalho nem de proteção de dados; não recomenda aplicativo de diário de obra, ERP de construção nem plataforma de assinatura; normas citadas pelo que foi lido (Resolução CONFEA 1.094/2017 em reprodução da Normas Brasil, Resolução CONFEA 1.140/2023 no portal de normativos do CONFEA, notícias do CONFEA, Lei 6.496/1977, Lei 12.378/2010, Lei 14.133/2021 arts. 117 e 140 na reprodução do manual do TCU, NR-18 atualizada até a Portaria MTE 203/2026 e Portaria MTE 836/2026, MP 2.200-2/2001, Lei 14.063/2020, LGPD compilada); sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-rdo-pagina-carimbo-adendo.svg",
+          "sha256": "ce9941bd152411ad5ae647b1dc2f48574be813eacb96d5794014c89d08fc9f31"
+        },
+        {
+          "path": "torno-rdo-planta-fotos-conflito.svg",
+          "sha256": "4802cb17cdf25e443378a2b184443f515361486dd5b6a9a5f79f9c694ce21418"
+        },
+        {
+          "path": "torno-rdo-pilha-camadas.svg",
+          "sha256": "de53f3a0d682d295e67e03d2e0a4b92ad4d36e94d8d401647c9bb38317d2140e"
+        }
+      ]
     }
   ]
 }
