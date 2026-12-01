@@ -118,6 +118,7 @@ const expected = [
   ['torno-artigo-pt-20261130-timesheet-horas-projeto-sistema', '/blog/timesheet-horas-projeto-sistema-aceite/', '62364954dab0b53fc7a10b7bbb8b10c01f1a7ed39140998455ba76ddbcc92bc7', ['torno-timesheet-grade-semanal.svg', 'torno-timesheet-cascata-faturamento.svg', 'torno-timesheet-burnup-orcado.svg']],
   ['torno-artigo-pt-20261201-diario-obra-rdo-sistema', '/blog/diario-de-obra-rdo-sistema-aceite/', '7eed366fa3c9c461ce22c931f1e1cc861ab5bbb50af6dcc647fa877272c2ab83', ['torno-rdo-pagina-carimbo-adendo.svg', 'torno-rdo-planta-fotos-conflito.svg', 'torno-rdo-pilha-camadas.svg']],
   ['torno-artigo-pt-20261201-auditoria-frete-cte-sistema', '/blog/auditoria-frete-cte-conferencia-sistema-aceite/', '00ba3e13ba547385cac11a2e869ce64e9a30c9ecfb4d63c7cd5dc5f876842b05', ['torno-frete-recibo-dissecado.svg', 'torno-frete-genealogia-documentos.svg', 'torno-frete-bandejas-fatura.svg']],
+  ['torno-artigo-pt-20261201-locacao-equipamentos-sistema', '/blog/locacao-equipamentos-sistema-contratos-aceite/', 'b18712711547abb2e62dac932aea5f8fe3838d27f4675ee2321046ad01e47747', ['torno-locacao-calendario-ocupacao.svg', 'torno-locacao-etiqueta-vistoria.svg', 'torno-locacao-medicao-modulos-dia.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));

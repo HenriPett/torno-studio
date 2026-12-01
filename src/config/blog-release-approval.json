@@ -3134,6 +3134,36 @@
           "sha256": "762a599b15d1b0f472ea2ce3b12aee6daa47e4894acf2d4a90ffc7f0cfd1838d"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261201-locacao-equipamentos-sistema",
+      "intentId": "buyer-equipment-rental-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/locacao-equipamentos-sistema-contratos-aceite/",
+      "contentRevision": "b18712711547abb2e62dac932aea5f8fe3838d27f4675ee2321046ad01e47747",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-01T21:34:16Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-01T21:33:30Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main) e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-01-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-01T21:33:30Z; correções: SC SF/DEJUG 9/2026 citada como \"locação pura de bens móveis\" (ementa); RC 30.070/2024 com os dois cenários separados (remessa simbólica do locador quando ambos contribuintes; NF-e de entrada do locatário quando o locador não é contribuinte), sem generalizar o CFOP 5.908/6.908; notícia da SEFIN-RO datada de 10/09/2026, nome literal da NT 005 e título × corpo separados; data da devolução antecipada do gerador corrigida para 23/11 (multa R$ 1.050,00); prática de mercado sem quantificação; limite do Código Civil (Planalto, Câmara e Senado truncados) registrado. Contas refeitas em Python (Decimal): locação R$ 8.620,00; avarias R$ 175,00; caução devolvida R$ 2.825,00; prazos e dias da semana conferidos. Revisão final independente: ver ROTINA-2026-12-01-1800-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; não é parecer fiscal, tributário, contábil nem jurídico; não recomenda software de locação, ERP nem fornecedor; normas citadas pelo que foi lido (Súmula Vinculante 31 no STF; LC 116/2003 no Planalto e mensagem de veto na Câmara; SC SF/DEJUG 9/2026 da Prefeitura de São Paulo; RICMS/SP art. 7º e RC 19.821/2019 e 30.070/2024 na SEFAZ-SP; LC 214/2025 até o art. 36 no Planalto; notícia da SEFIN-RO sobre a NT 005 da NFS-e; Código Civil arts. 565 a 578 em reprodução da Projuris; NR-12 no MTE; LGPD no Planalto); NT 005 da NFS-e, tabela de CFOP, outras UFs e NR-18 não lidas; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-locacao-calendario-ocupacao.svg",
+          "sha256": "1ac6bf6146a3b2c7197840a2397fbe60c6b62fe9ebca46ea184f438b0065e68f"
+        },
+        {
+          "path": "torno-locacao-etiqueta-vistoria.svg",
+          "sha256": "59dc2797e8ac6f26a5a4287e9d69de7be8362eda557e8b9ca1d429bd4c786fb2"
+        },
+        {
+          "path": "torno-locacao-medicao-modulos-dia.svg",
+          "sha256": "923e633c60f3b6f40a60aad478b26a2126600522fdc2f7b415b4e6672c364f53"
+        }
+      ]
     }
   ]
 }
