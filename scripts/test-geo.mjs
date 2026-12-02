@@ -29,7 +29,8 @@ for (const path of publicPaths) checks.push([`${path}: complete discoverable ide
   const person = entities.find(s => s['@type'] === 'Person');
   assert.equal(person?.['@id'], origin + '/autores/henrique-pett/#person');
   assert.equal(person.name, 'Henrique Pett');
-  assert.equal(person.worksFor['@id'], origin + '/#organization');
+  // worksFor pode listar mais de uma organização (Torno e Loopt); a Torno precisa estar entre elas.
+  assert([person.worksFor].flat().some(o => o?.['@id'] === origin + '/#organization'), 'Person.worksFor sem a Torno');
   assert.equal(entities.find(s => s['@type'] === 'Organization')?.name, 'Torno');
   const main = tags(doc, 'main')[0];
   for (const input of tags(main, 'input').filter(n=>attr(n,'type')==='checkbox')) assert(attr(input,'aria-label')?.trim(), 'task-list checkbox lacks accessible name');

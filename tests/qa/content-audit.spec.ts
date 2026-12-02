@@ -59,7 +59,8 @@ const MAIN_RULES: Record<Lang, Rule[]> = {
       id: 'C42 palavra proibida (§9)',
       re: /robust[oa]|revolucion|potencializ|alavanc|jornada|ecossistema|transformação digital|de ponta(?! a ponta)|seamless|desbloque|next level/iu,
     },
-    { id: 'C43 restos da oferta antiga', re: /founding engineer|product sprint|production-ready|mvp plus|garantia de 60 dias|lovable|ai-native/i },
+    // "como Founding Engineer" é o cargo do Henrique na Loopt (pedido dele, 02/12/2026); a oferta antiga continua vetada.
+    { id: 'C43 restos da oferta antiga', re: /(?<!como )founding engineer|product sprint|production-ready|mvp plus|garantia de 60 dias|lovable|ai-native/i },
   ],
   en: [
     { id: 'C3 first-person singular', re: /(?<![\p{L}\p{N}])(I|I'm|I've|I'll|my|mine)(?![\p{L}\p{N}])/u },
@@ -67,7 +68,8 @@ const MAIN_RULES: Record<Lang, Rule[]> = {
     { id: 'C4 outcome promise', re: /cut \w+ by \d+\s?%|ROI in|replaces? \d+|10x faster/i },
     { id: 'C3 fake team', re: /team of (engineers|developers)|\d+ (employees|engineers) at Torno/i },
     { id: 'C42 banned word (§9)', re: /\brobust|revolutionar|leverag|journey|ecosystem|digital transformation|cutting[- ]edge|seamless|unlock|next level/i },
-    { id: 'C43 old offer leftovers', re: /founding engineer|product sprint|production-ready|mvp plus|60-day bug warranty|lovable|ai-native/i },
+    // "as a Founding Engineer" is Henrique's role at Loopt; the old offer stays banned.
+    { id: 'C43 old offer leftovers', re: /(?<!as a )founding engineer|product sprint|production-ready|mvp plus|60-day bug warranty|lovable|ai-native/i },
   ],
 };
 

@@ -234,7 +234,7 @@ export const ptBR: SiteCopy = {
     proofs: {
       eyebrow: 'Experiência',
       title: 'Quem conduz já levou IA para dentro de uma operação.',
-      lead: 'A Torno é conduzida por Henrique Pett, que construiu o modelo de IA e depois liderou o produto usado na operação de terminais de contêineres da Loopt.',
+      lead: 'A Torno é conduzida por Henrique Pett, que entrou na Loopt como Founding Engineer, construiu o modelo de IA e depois liderou o produto usado na operação de terminais de contêineres.',
       stats: [
         {
           value: '−27%',

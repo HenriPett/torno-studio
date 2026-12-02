@@ -67,9 +67,9 @@ export const caseStudies: Record<Locale, Record<CaseSlug, CaseStudy>> = {
       summary:
         'Um produto de IA que recomenda onde posicionar cada contêiner no pátio. Segundo a Loopt, a solução da equipe reduziu em 27% os movimentos improdutivos.',
       lead:
-        'Henrique Pett, que lidera a Torno, construiu o núcleo de Machine Learning da Loopt e depois assumiu a gestão do produto de IA. O produto recomenda onde posicionar cada contêiner no pátio e é usado por planejadores e operadores no dia a dia do terminal.',
+        'Henrique Pett, que lidera a Torno, entrou na Loopt como Founding Engineer, um dos primeiros engenheiros contratados. Construiu o núcleo de Machine Learning e depois assumiu a gestão do produto de IA. O produto recomenda onde posicionar cada contêiner no pátio e é usado por planejadores e operadores no dia a dia do terminal.',
       facts: {
-        role: 'Engenharia de Machine Learning e, depois, gestão do produto de IA',
+        role: 'Founding Engineer: engenharia de Machine Learning e, depois, gestão do produto de IA',
         scope: 'Produto de IA para a operação de terminais e pátios de contêineres',
         evidence: 'Resultados publicados pela Loopt, com fonte pública',
       },
@@ -350,9 +350,9 @@ export const caseStudies: Record<Locale, Record<CaseSlug, CaseStudy>> = {
       summary:
         'An AI product that recommends where to place each container in the yard. According to Loopt, the team’s solution cut unproductive moves by 27%.',
       lead:
-        'Henrique Pett, who leads Torno, built Loopt’s core Machine Learning solution and later took over management of the AI product. The product recommends where to place each container in the yard and is used by planners and operators in the terminal’s daily work.',
+        'Henrique Pett, who leads Torno, joined Loopt as a Founding Engineer, one of its first engineering hires. He built the core Machine Learning solution and later took over management of the AI product. The product recommends where to place each container in the yard and is used by planners and operators in the terminal’s daily work.',
       facts: {
-        role: 'Machine Learning engineering, then AI product management',
+        role: 'Founding Engineer: Machine Learning engineering, then AI product management',
         scope: 'AI product for container terminal and yard operations',
         evidence: 'Results published by Loopt, with a public source',
       },
