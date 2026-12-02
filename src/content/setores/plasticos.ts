@@ -154,7 +154,7 @@ export const setor: SectorLanding = {
   },
   proof: {
     title: 'De onde vem a nossa experiência',
-    body: 'Quem conduz a Torno trabalhou na Loopt, na engenharia de machine learning e depois na gestão do produto de IA usado em terminais de contêineres. Segundo a Loopt (MundoLogística, 13/01/2026), a solução reduziu em 27% os movimentos improdutivos e aumentou a produtividade em 21%. Ainda não temos case publicado em plásticos e embalagens.',
+    body: 'Quem conduz a Torno entrou na Loopt como Founding Engineer e lá trabalhou na engenharia de machine learning e depois na gestão do produto de IA usado em terminais de contêineres. Segundo a Loopt (MundoLogística, 13/01/2026), a solução reduziu em 27% os movimentos improdutivos e aumentou a produtividade em 21%. Ainda não temos case publicado em plásticos e embalagens.',
   },
   faq: [
     {

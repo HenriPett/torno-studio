@@ -504,7 +504,7 @@ export const about: Record<Locale, AboutContent> = {
       photoAlt: 'Henrique Pett',
       bio: [
         'Desde 2021, Henrique passou por pesquisa em machine learning, desenvolvimento full stack, ciência de dados, engenharia de ML e gestão de produto. Leva modelos até a produção e continua escrevendo código.',
-        'Num produto de IA para terminais de contêineres, construiu o modelo como engenheiro de ML e depois liderou o produto. Antes, foi o primeiro profissional de dados de uma fintech de crédito e trabalhou, em inglês, numa consultoria para empresas europeias.',
+        'Entrou na Loopt, startup de IA para logística, como Founding Engineer, um dos primeiros engenheiros contratados. No produto de IA para terminais de contêineres, construiu o modelo como engenheiro de ML e depois liderou o produto. Antes, foi o primeiro profissional de dados de uma fintech de crédito e trabalhou, em inglês, numa consultoria para empresas europeias.',
         'Na Torno, conduz cada projeto do diagnóstico à operação e aciona especialistas quando o escopo pede.',
       ],
       authorLink: 'Artigos e perfil de Henrique Pett',
@@ -567,7 +567,7 @@ export const about: Record<Locale, AboutContent> = {
       photoAlt: 'Henrique Pett',
       bio: [
         'Since 2021, Henrique has worked in machine learning research, full stack development, data science, ML engineering and product management. He takes models to production and still writes code.',
-        'On an AI product for container terminals, he built the model as an ML engineer and then led the product. Before that, he was the first data hire at a credit fintech and worked for European companies through a consultancy.',
+        'He joined Loopt, an AI startup for logistics, as a Founding Engineer, one of its first engineering hires. On its AI product for container terminals, he built the model as an ML engineer and then led the product. Before that, he was the first data hire at a credit fintech and worked for European companies through a consultancy.',
         'At Torno, he runs each project from assessment to operation and brings in specialists when the scope calls for them.',
       ],
       authorLink: 'Articles and profile of Henrique Pett',

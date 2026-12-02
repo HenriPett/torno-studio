@@ -9,9 +9,13 @@ export function personSchema(origin: URL, locale: Locale) {
     url: new URL(pathFor('author', locale), origin).href,
     jobTitle: locale === 'en' ? 'Founder and technical lead' : 'Fundador e líder técnico',
     description: locale === 'en'
-      ? `Founder and technical lead of ${site.organizationName}, which builds custom AI and software for industrial companies. Background in machine learning engineering and AI product management.`
-      : `Fundador e líder técnico da ${site.organizationName}, que desenvolve IA e software sob medida para a indústria. Experiência em engenharia de machine learning e gestão de produto de IA.`,
+      ? `Founder and technical lead of ${site.organizationName}, which builds custom AI and software for industrial companies. Founding Engineer at Loopt, an AI startup for logistics, where he built the model as a machine learning engineer and then led the AI product.`
+      : `Fundador e líder técnico da ${site.organizationName}, que desenvolve IA e software sob medida para a indústria. Founding Engineer da Loopt, startup de IA para logística, onde construiu o modelo como engenheiro de machine learning e depois liderou o produto de IA.`,
     sameAs: [site.linkedinUrl, site.githubUrl],
-    worksFor: { '@id': new URL('/#organization', origin).href, '@type': 'Organization', name: site.organizationName },
+    // Henrique segue na Loopt como Founding Engineer, por isso ela entra em worksFor ao lado da Torno.
+    worksFor: [
+      { '@id': new URL('/#organization', origin).href, '@type': 'Organization', name: site.organizationName },
+      { '@type': 'Organization', name: 'Loopt', url: 'https://loopt.com.br/' },
+    ],
   };
 }

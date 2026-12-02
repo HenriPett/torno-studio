@@ -59,7 +59,8 @@ test.describe('/diagnostico/', () => {
       ['Studio (fora do domínio tornostudio.com)', /studio(?!\.com)/i, text],
       ['eu/meu (voz da marca é "nós")', word('(eu|meu|minha|meus|minhas|comigo)'), main],
       ['preço', /R\$|US\$|mais barat[oa]|\d+\s?[x×](?![\p{L}\p{N}])/iu, main],
-      ['oferta antiga', /product sprint|production-ready|mvp plus|garantia de 60 dias|founding engineer/i, text],
+      // "como Founding Engineer" é o cargo do Henrique na Loopt; a oferta antiga continua vetada.
+      ['oferta antiga', /product sprint|production-ready|mvp plus|garantia de 60 dias|(?<!como )founding engineer/i, text],
       ['neptune com link', /neptune\.ai\/blog/i, text],
       ['TODO/undefined', /TODO|undefined|NaN/, text],
     ];

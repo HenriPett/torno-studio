@@ -44,7 +44,7 @@ export const pageAnswers: Record<Locale, Record<PageAnswerRoute, PageAnswerCopy>
     },
     caseLoopt: {
       question: 'O que a experiência na Loopt mostra sobre IA na operação industrial?',
-      answer: 'Mostra o caminho de um modelo de IA até o uso diário numa operação pesada. Na Loopt, Henrique Pett, que lidera a Torno, construiu o núcleo de Machine Learning e depois geriu o produto de IA para pátios de contêineres. Segundo a Loopt, a solução da equipe reduziu em 27% os movimentos improdutivos (MundoLogística, 13/01/2026). É experiência anterior à Torno.',
+      answer: 'Mostra o caminho de um modelo de IA até o uso diário numa operação pesada. Na Loopt, onde entrou como Founding Engineer, Henrique Pett, que lidera a Torno, construiu o núcleo de Machine Learning e depois geriu o produto de IA para pátios de contêineres. Segundo a Loopt, a solução da equipe reduziu em 27% os movimentos improdutivos (MundoLogística, 13/01/2026). É experiência anterior à Torno.',
     },
     caseAscende: {
       question: 'O que o projeto Ascende demonstra?',
@@ -86,7 +86,7 @@ export const pageAnswers: Record<Locale, Record<PageAnswerRoute, PageAnswerCopy>
     },
     caseLoopt: {
       question: 'What does the Loopt experience show about AI in industrial operations?',
-      answer: 'It shows the path from an AI model to daily use in a heavy operation. At Loopt, Henrique Pett, who leads Torno, built the core Machine Learning solution and later managed the AI product for container yards. According to Loopt, the team’s solution cut unproductive moves by 27% (MundoLogística, January 13, 2026). This experience predates Torno.',
+      answer: 'It shows the path from an AI model to daily use in a heavy operation. At Loopt, which he joined as a Founding Engineer, Henrique Pett, who leads Torno, built the core Machine Learning solution and later managed the AI product for container yards. According to Loopt, the team’s solution cut unproductive moves by 27% (MundoLogística, January 13, 2026). This experience predates Torno.',
     },
     caseAscende: {
       question: 'What does the Ascende project demonstrate?',
