@@ -120,6 +120,7 @@ const expected = [
   ['torno-artigo-pt-20261201-auditoria-frete-cte-sistema', '/blog/auditoria-frete-cte-conferencia-sistema-aceite/', '00ba3e13ba547385cac11a2e869ce64e9a30c9ecfb4d63c7cd5dc5f876842b05', ['torno-frete-recibo-dissecado.svg', 'torno-frete-genealogia-documentos.svg', 'torno-frete-bandejas-fatura.svg']],
   ['torno-artigo-pt-20261201-locacao-equipamentos-sistema', '/blog/locacao-equipamentos-sistema-contratos-aceite/', 'b18712711547abb2e62dac932aea5f8fe3838d27f4675ee2321046ad01e47747', ['torno-locacao-calendario-ocupacao.svg', 'torno-locacao-etiqueta-vistoria.svg', 'torno-locacao-medicao-modulos-dia.svg']],
   ['torno-artigo-pt-20261202-comprovante-entrega-digital', '/blog/comprovante-entrega-canhoto-digital-sistema-aceite/', 'bb873770986a1a1238c30ccaf4510086360f7c4363cf449c30a13f93494b03a2', ['torno-pod-tela-motorista.svg', 'torno-pod-danfe-canhoto-registro.svg', 'torno-pod-mapa-rota-ocorrencias.svg']],
+  ['torno-artigo-pt-20261202-pagamento-fornecedores-lote', '/blog/pagamento-fornecedores-lote-cnab-pix-sistema-aceite/', '76fe7550e1023b42bb60e853df525963d48bde94b90e1cda7f893a096f0afb5f', ['torno-pagforn-matriz-segregacao.svg', 'torno-pagforn-boleto-legitimo-adulterado.svg', 'torno-pagforn-esteira-lote.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));
