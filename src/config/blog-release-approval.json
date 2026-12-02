@@ -3224,6 +3224,36 @@
           "sha256": "cb1bdfe976ab520686dd7fa5a2755e9763d55432305b7264da80e20544554434"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261202-agendamento-docas",
+      "intentId": "buyer-dock-appointment-scheduling-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/agendamento-docas-recebimento-sistema-aceite/",
+      "contentRevision": "0485c2ea015120f1930b16c00f2db5c5887cdf098b8fb1de9551f426db75cb84",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-02T21:33:48Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-02T21:25:13Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-02-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-02T21:25:13Z; correções: § 9º do art. 11 da Lei 11.442/2007 — informar ao transportador o horário de chegada em campo específico do DT-e; tabela CLT — o tempo de espera deixa de ser excluído da jornada e das horas extras (ADI 5322), em vez de dizer que toda espera vira hora extra; nome do Instituto Paulista do Transporte de Cargas. Integrador: classificações INTERPRETAÇÃO e RECOMENDAÇÃO trocadas por HIPÓTESE (valores aceitos pelo build), sem mudar o texto das afirmações. Fontes reabertas: Lei 11.442/2007 no Planalto (WebFetch, paráfrase), Lei 13.103/2015 e Lei 15.485/2026 na Câmara, ANTT (página Carga e descarga, 13/05/2026, e NT 4102/2026), notícia do STF de 05/07/2023 e acórdão dos embargos na ADI 5322 (cópia do TRT-3), Agência Infra, GS1 DESADV, Senior WMS, Mundo Logística/IPTC, LGPD. Contas e dias da semana refeitos em Python. Revisão final independente: ver ROTINA-2026-12-02-1800-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; não é parecer jurídico, trabalhista nem regulatório (quem paga a estadia, contagem da fração de hora, chegada antes da janela e situação do DT-e ficam para o jurídico); não recomenda fornecedor de YMS, WMS nem ERP; Senior WMS só como exemplo de prática de mercado; Lei 11.442/2007 lida pelo WebFetch no Planalto (curl bloqueado); acórdão de mérito da ADI 5322 e portal do STF não abertos; ato de aprovação do valor da ANTT não lido; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-docas-estados-agendamento.svg",
+          "sha256": "55ed3dc854633a8f7ed9022322d4c1e9d9d168fda55fe792b1d36934ba266ebe"
+        },
+        {
+          "path": "torno-docas-regua-permanencia.svg",
+          "sha256": "dd67403783e4e5632214d80163a3dfdd31d9a7c94460af18f40bd3d635d21dab"
+        },
+        {
+          "path": "torno-docas-grade-janelas.svg",
+          "sha256": "d09c05a374f42fbc935dd7e2826211ebc9d4013ebf5d8e0b96dd7d578931b038"
+        }
+      ]
     }
   ]
 }
