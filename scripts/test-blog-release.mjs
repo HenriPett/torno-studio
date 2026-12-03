@@ -124,6 +124,7 @@ const expected = [
   ['torno-artigo-pt-20261202-agendamento-docas', '/blog/agendamento-docas-recebimento-sistema-aceite/', '0485c2ea015120f1930b16c00f2db5c5887cdf098b8fb1de9551f426db75cb84', ['torno-docas-estados-agendamento.svg', 'torno-docas-regua-permanencia.svg', 'torno-docas-grade-janelas.svg']],
   ['torno-artigo-pt-20261203-balanca-rodoviaria', '/blog/balanca-rodoviaria-pesagem-integracao-sistema-aceite/', '3d3dbc9a228c686e7607823f40e6f338a9258946728dc855f27e6236841aae89', ['torno-balanca-ticket-anotado.svg', 'torno-balanca-integracao-indicador.svg', 'torno-balanca-divergencias-dia.svg']],
   ['torno-artigo-pt-20261203-enderecamento-estoque', '/blog/enderecamento-estoque-armazem-sistema-aceite/', 'ada1d1cbad8c251bde1923b8455aa56d44564379c10f91ea1372e192c24de377', ['torno-enderecamento-planta-codigo.svg', 'torno-enderecamento-predios-capacidade.svg', 'torno-enderecamento-funil-sugestao.svg']],
+  ['torno-artigo-pt-20261203-mdfe-manifesto', '/blog/mdfe-manifesto-emissao-encerramento-sistema-aceite/', '08ca6b4d9ef02afbc3a4d3c3a10cbe984d61244efda8f6c4519f61b44ea65308', ['torno-mdfe-mapa-percurso.svg', 'torno-mdfe-painel-pendencias.svg', 'torno-mdfe-trilho-prazos.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));

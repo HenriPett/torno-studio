@@ -3314,6 +3314,36 @@
           "sha256": "d11598d15284a3d78a93cdc4a861a70f66d05b64e5e74698bcc206295fae59d2"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261203-mdfe-manifesto",
+      "intentId": "buyer-mdfe-manifest-issue-close-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/mdfe-manifesto-emissao-encerramento-sistema-aceite/",
+      "contentRevision": "08ca6b4d9ef02afbc3a4d3c3a10cbe984d61244efda8f6c4519f61b44ea65308",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-03T21:29:37Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-03T21:28:57Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main) e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-03-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-03T21:28:57Z; correções: regra da pré-checagem coerente com o exemplo (mesmo veículo em outra viagem; MDF-e de UFs diferentes da mesma viagem não se bloqueiam), retirada a menção a horário de verão, FAQ de frota própria separa a resposta da Receita RS (carga própria) da RC SEFAZ-SP 33978/2026 (CT-e de carga lotação). Fontes reabertas (Ajuste SINIEF 21/2010 e 5/2026 no LegisWeb, NT 2015/001, Receita RS, RC 33978/2026, Goiás, ANTT CIOT, Lei 11.442/2007, MOC 3.00a); datas, intervalos e pesos refeitos em Python. Revisão final independente: ver ROTINA-2026-12-03-1800-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; não é parecer fiscal, tributário nem jurídico (Ajuste SINIEF 21/2010 lido em reprodução de terceiro; regras de validação lidas na NT 2015/001, de 2014; Portal Nacional do MDF-e e MOC vigente não abertos); não recomenda ERP, TMS, emissor nem fornecedor; Alterdata e TOTVS só como fonte de documentação de terceiro; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-mdfe-mapa-percurso.svg",
+          "sha256": "fd50938f8fbf1fc584e1c012c887543f9cafb2a8b9b38480115e6eaa84021c87"
+        },
+        {
+          "path": "torno-mdfe-painel-pendencias.svg",
+          "sha256": "59d0de8851eec3b5c63ce4ed84a9316ef8ae3b61ee8f88fa004362184debc863"
+        },
+        {
+          "path": "torno-mdfe-trilho-prazos.svg",
+          "sha256": "76c2cc76afa78d7962930b92fcba3adbf2c2a20be9b6a0d8bf36a00b556399bd"
+        }
+      ]
     }
   ]
 }
