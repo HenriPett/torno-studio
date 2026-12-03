@@ -3254,6 +3254,36 @@
           "sha256": "d09c05a374f42fbc935dd7e2826211ebc9d4013ebf5d8e0b96dd7d578931b038"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261203-balanca-rodoviaria",
+      "intentId": "buyer-truck-weighbridge-integration-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/balanca-rodoviaria-pesagem-integracao-sistema-aceite/",
+      "contentRevision": "3d3dbc9a228c686e7607823f40e6f338a9258946728dc855f27e6236841aae89",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-03T11:50:06Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-03T11:49:19Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-03-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-03T11:49:19Z; correções: pesoL/pesoB atribuídos ao esquema reproduzido por site de terceiros e comparação com o bruto do caminhão tratada como recomendação; CTB art. 257 com link ao compilado do Planalto (redação dos §§ 4º–6º conferida em material do DER-PR de 2025); RC Sefaz-SP 33217/2026 com contexto de diferimento e tributação da diferença; CEAGESP e Ipem-MG ajustados à redação das páginas; Senior 5.10.4 em vez de 5.10.3; generalizações sem fonte atenuadas; alt e ponto vazado da OC-502 na figura de divergências. Contas e dia da semana refeitos em Python; números das 3 figuras conferidos. Revisão final independente: ver ROTINA-2026-12-03-0815-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; não é parecer jurídico, fiscal nem metrológico (limites de peso do Contran não citados; tolerâncias do exemplo são escolhas da empresa fictícia); não recomenda fornecedor de balança, indicador nem ERP; Senior só como exemplo de prática de mercado; Portarias Inmetro 157/2022 e 657/2025 lidas em cópia do setor e em agregador (DOU e sistema do Inmetro não abertos); leiaute oficial da NF-e e MOC não abertos; texto oficial do art. 257 do CTB truncado pela ferramenta; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-balanca-ticket-anotado.svg",
+          "sha256": "638cdda5e94988b8f43907847c63e38ee746025f68b36534db69ac745d5e6f4b"
+        },
+        {
+          "path": "torno-balanca-integracao-indicador.svg",
+          "sha256": "f98324331c73e962fe9feb0049449e19dfb677ca7d7713ba8c88f6c402ad453a"
+        },
+        {
+          "path": "torno-balanca-divergencias-dia.svg",
+          "sha256": "d90758453e0d9f70d1d05182f81d062f1753fc5800dcf35bf29ddd0c76ef52e6"
+        }
+      ]
     }
   ]
 }

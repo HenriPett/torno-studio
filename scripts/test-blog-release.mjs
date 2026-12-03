@@ -122,6 +122,7 @@ const expected = [
   ['torno-artigo-pt-20261202-comprovante-entrega-digital', '/blog/comprovante-entrega-canhoto-digital-sistema-aceite/', 'bb873770986a1a1238c30ccaf4510086360f7c4363cf449c30a13f93494b03a2', ['torno-pod-tela-motorista.svg', 'torno-pod-danfe-canhoto-registro.svg', 'torno-pod-mapa-rota-ocorrencias.svg']],
   ['torno-artigo-pt-20261202-pagamento-fornecedores-lote', '/blog/pagamento-fornecedores-lote-cnab-pix-sistema-aceite/', '76fe7550e1023b42bb60e853df525963d48bde94b90e1cda7f893a096f0afb5f', ['torno-pagforn-matriz-segregacao.svg', 'torno-pagforn-boleto-legitimo-adulterado.svg', 'torno-pagforn-esteira-lote.svg']],
   ['torno-artigo-pt-20261202-agendamento-docas', '/blog/agendamento-docas-recebimento-sistema-aceite/', '0485c2ea015120f1930b16c00f2db5c5887cdf098b8fb1de9551f426db75cb84', ['torno-docas-estados-agendamento.svg', 'torno-docas-regua-permanencia.svg', 'torno-docas-grade-janelas.svg']],
+  ['torno-artigo-pt-20261203-balanca-rodoviaria', '/blog/balanca-rodoviaria-pesagem-integracao-sistema-aceite/', '3d3dbc9a228c686e7607823f40e6f338a9258946728dc855f27e6236841aae89', ['torno-balanca-ticket-anotado.svg', 'torno-balanca-integracao-indicador.svg', 'torno-balanca-divergencias-dia.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));
