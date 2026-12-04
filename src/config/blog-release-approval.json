@@ -3344,6 +3344,36 @@
           "sha256": "76c2cc76afa78d7962930b92fcba3adbf2c2a20be9b6a0d8bf36a00b556399bd"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261204-roteirizacao-entregas",
+      "intentId": "buyer-delivery-routing-planning-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/roteirizacao-entregas-rotas-sistema-aceite/",
+      "contentRevision": "51dc5a8b467caf72e05cd3f87942880f753c1d31de49426c4ace9493193b4f95",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-04T11:52:06Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-04T11:51:05Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main) e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-04-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-04T11:51:05Z; correções: frase do OR-Tools sobre tempo de espera alinhada à documentação, 'exceto feriados' e 'fabricado a partir de janeiro de 2005' da Portaria 137/18, alcance da anotação da ADI 5322 (§ 3º do art. 67-C e § 3º do art. 235-C; § 1º do art. 67-C sem anotação), restrição municipal limitada às vias da cidade, indicador 'barrados antes da roteirização', alt do cronograma e dois itens da lista inicial. Fontes reabertas (Lei 13.103/2015 no Planalto, norma atualizada da Câmara, STF sobre a ADI 5322, Decreto SP 56.920/2016, Portaria 137/18-SMT.GAB, página da CET da ZMRC, OR-Tools); horários, jornadas, pesos, volumes e percentuais refeitos em Python. Revisão final independente: ver ROTINA-2026-12-04-0815-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; não é parecer jurídico, trabalhista nem de trânsito (CTB art. 67-C e CLT art. 235-C lidos no Planalto na redação da Lei 13.103/2015, com a anotação da ADI 5322 no portal da Câmara; CTB compilado vigente não aberto; Portaria 137/18-SMT.GAB lida em PDF da CET, sem confirmação de alteração posterior); não recomenda roteirizador, TMS, ERP nem fornecedor; OR-Tools só como documentação técnica de terceiro; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-roteirizacao-bau-carregamento.svg",
+          "sha256": "e64b75106660c634fe3be212201b19fb169bb6ce1d1652679d24b188a449ef13"
+        },
+        {
+          "path": "torno-roteirizacao-cronograma-rotas.svg",
+          "sha256": "e05c1f877cd8cd3887cc9710a94aaec41b0615fdff8ca7e7322577c0dd280b1d"
+        },
+        {
+          "path": "torno-roteirizacao-planejado-realizado.svg",
+          "sha256": "1520260f7fe8f20c86ca56156d6894768c387481d80035eeafd461ae5b095753"
+        }
+      ]
     }
   ]
 }
