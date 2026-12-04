@@ -126,6 +126,7 @@ const expected = [
   ['torno-artigo-pt-20261203-enderecamento-estoque', '/blog/enderecamento-estoque-armazem-sistema-aceite/', 'ada1d1cbad8c251bde1923b8455aa56d44564379c10f91ea1372e192c24de377', ['torno-enderecamento-planta-codigo.svg', 'torno-enderecamento-predios-capacidade.svg', 'torno-enderecamento-funil-sugestao.svg']],
   ['torno-artigo-pt-20261203-mdfe-manifesto', '/blog/mdfe-manifesto-emissao-encerramento-sistema-aceite/', '08ca6b4d9ef02afbc3a4d3c3a10cbe984d61244efda8f6c4519f61b44ea65308', ['torno-mdfe-mapa-percurso.svg', 'torno-mdfe-painel-pendencias.svg', 'torno-mdfe-trilho-prazos.svg']],
   ['torno-artigo-pt-20261204-roteirizacao-entregas', '/blog/roteirizacao-entregas-rotas-sistema-aceite/', '51dc5a8b467caf72e05cd3f87942880f753c1d31de49426c4ace9493193b4f95', ['torno-roteirizacao-bau-carregamento.svg', 'torno-roteirizacao-cronograma-rotas.svg', 'torno-roteirizacao-planejado-realizado.svg']],
+  ['torno-artigo-pt-20261204-controle-paletes', '/blog/controle-paletes-vale-palete-saldo-sistema-aceite/', '2f83f349122a133daf5f2a540d57d703c5139bfc8eb083ffbf12f066a6354f78', ['torno-paletes-extrato-conta.svg', 'torno-paletes-fluxo-fisico-documental.svg', 'torno-paletes-saldos-idade.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));

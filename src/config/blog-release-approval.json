@@ -3374,6 +3374,36 @@
           "sha256": "1520260f7fe8f20c86ca56156d6894768c387481d80035eeafd461ae5b095753"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261204-controle-paletes",
+      "intentId": "buyer-returnable-pallet-balance-control-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/controle-paletes-vale-palete-saldo-sistema-aceite/",
+      "contentRevision": "2f83f349122a133daf5f2a540d57d703c5139bfc8eb083ffbf12f066a6354f78",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-04T21:29:06Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-04T21:28:08Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-04-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-04T21:28:08Z; correções: alt da figura do fluxo alinhado ao desenho (lançamentos abaixo das faixas), frase de experiência do autor sem base na bio do site trocada por opinião, data na ressalva do RICMS/SP Anexo I art. 82 (vigência até 31/12/2026, sem prorrogação encontrada até 04/12/2026), limite da fonte com o Decreto 70.589/2026, seo_description sem orientação de CFOP, horários de created_at/checked_at, títulos do SVG do fluxo. Fontes reabertas (RICMS/SP art. 82, Convênios ICMS 88/91 e 4/99 no LegisWeb, Portaria CAT 38/99, RC 27999/2023, 28713/2023, 32848/2025, 26922/2022 e 30460/2024 da Sefaz-SP, Manual PBR-1 da ABRAS, EPAL, Mundo Logística, Ajuste SINIEF 42/2025); saldos, idades e valores refeitos em Python. Revisão final independente: ver ROTINA-2026-12-04-1800-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; não é parecer fiscal nem jurídico (textos do CONFAZ não abertos, convênios lidos em reprodução do LegisWeb, respostas à consulta da Sefaz-SP vinculam só os consulentes; vigência do art. 82 do Anexo I do RICMS/SP até 31/12/2026 a confirmar com o contador); não recomenda sistema, ERP, WMS, pool de paletes nem fornecedor; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-paletes-extrato-conta.svg",
+          "sha256": "c3ab88db1d7217b7b4f6c394efff94a326160051f4309ca2edd8a8ce54f35ac7"
+        },
+        {
+          "path": "torno-paletes-fluxo-fisico-documental.svg",
+          "sha256": "7a4c5b944d16255d96794adfcb007ce512ea80391356ad806d0ea0d3f86c92f7"
+        },
+        {
+          "path": "torno-paletes-saldos-idade.svg",
+          "sha256": "8614ee54b41f6d708a92532b3ac0a16a0481f2778082f05dc9fdc26fc6ebc1fa"
+        }
+      ]
     }
   ]
 }
