@@ -127,6 +127,7 @@ const expected = [
   ['torno-artigo-pt-20261203-mdfe-manifesto', '/blog/mdfe-manifesto-emissao-encerramento-sistema-aceite/', '08ca6b4d9ef02afbc3a4d3c3a10cbe984d61244efda8f6c4519f61b44ea65308', ['torno-mdfe-mapa-percurso.svg', 'torno-mdfe-painel-pendencias.svg', 'torno-mdfe-trilho-prazos.svg']],
   ['torno-artigo-pt-20261204-roteirizacao-entregas', '/blog/roteirizacao-entregas-rotas-sistema-aceite/', '51dc5a8b467caf72e05cd3f87942880f753c1d31de49426c4ace9493193b4f95', ['torno-roteirizacao-bau-carregamento.svg', 'torno-roteirizacao-cronograma-rotas.svg', 'torno-roteirizacao-planejado-realizado.svg']],
   ['torno-artigo-pt-20261204-controle-paletes', '/blog/controle-paletes-vale-palete-saldo-sistema-aceite/', '2f83f349122a133daf5f2a540d57d703c5139bfc8eb083ffbf12f066a6354f78', ['torno-paletes-extrato-conta.svg', 'torno-paletes-fluxo-fisico-documental.svg', 'torno-paletes-saldos-idade.svg']],
+  ['torno-artigo-pt-20261207-controle-lacres', '/blog/controle-lacres-carga-sistema-aceite/', '42e7bf72d0b7e87f4092fbb3eda883c63828a0abb025c0f4a8337c4ba46d0e46', ['torno-lacres-anatomia-numero.svg', 'torno-lacres-cadeia-custodia.svg', 'torno-lacres-matriz-chegada.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));
