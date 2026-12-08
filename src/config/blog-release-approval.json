@@ -3494,6 +3494,36 @@
           "sha256": "f63e30771983462029846bb6a839bccdb40d2bd1ffeb238a4e721c084e05c591"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261207-controle-ferramentas",
+      "intentId": "buyer-cutting-tool-crib-life-control-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/controle-ferramentas-corte-ferramentaria-sistema-aceite/",
+      "contentRevision": "e09ea578bf8329b6f3390905e664bf2794b46427e1ab373cfaf756490c8ebd60",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-08T15:20:29Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-08T15:18:14Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — meio-dia\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-08-1200-claude (retomada da reserva de 2026-12-07-1200-claude).",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-08T15:18:14Z; correções: experiência removida da voz do autor, estudo Favaretto et al. (2009) qualificado como antigo, regional e pequeno e divergência interna de 40%/10% registrada, reportagem CTE de 2017 qualificada com falas de fornecedores, limite de Paiva et al. (2025) quanto à ISO 3685, clareza da sobrevida e do lote de compra. Fontes reabertas: ISO 3685 e ISO 13399-1 (iso.org), prévia ANSI, material UFPR, Favaretto et al. 2009, Paiva et al. 2025, Seco Tools, Haas UK, CTE, Senior 5.10.4; contas e dias da semana refeitos em Python. Revisão final independente: ver ROTINA-2026-12-08-1200-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; normas ISO citadas só pelas páginas oficiais de catálogo, estudo acadêmico regional de 2009 qualificado, material de fabricantes e documentação de ERP marcados como de fornecedor; sem recomendar fornecedor, máquina dispensadora ou software; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-ferramentas-tela-retirada.svg",
+          "sha256": "73d2788f67d5d65b093148454e228a13eaa1697381ab1088773ffe410e4e1972"
+        },
+        {
+          "path": "torno-ferramentas-ciclo-vida.svg",
+          "sha256": "399ada992e034d46b9522db8a3108812ea34514584987b9277b21e374fecaa8b"
+        },
+        {
+          "path": "torno-ferramentas-reafiacao-custo.svg",
+          "sha256": "08399be9098fe986237ea8c784816f1952feeacb1a7fe5a739b4f8e4271cd8a0"
+        }
+      ]
     }
   ]
 }
