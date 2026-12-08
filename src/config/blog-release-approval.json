@@ -3524,6 +3524,36 @@
           "sha256": "08399be9098fe986237ea8c784816f1952feeacb1a7fe5a739b4f8e4271cd8a0"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261208-estoque-consignacao",
+      "intentId": "buyer-consignment-stock-control-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/estoque-consignacao-saldo-cliente-sistema-aceite/",
+      "contentRevision": "5cffa7bd5528ba87b544a0bc918c0449f93e006d4a44875e7fec8586771c2842",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-08T21:23:56Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-08T21:23:00Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-08-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-08T21:23:00Z; correções: reposição do exemplo descrita como sugestão pelo vendido com quantidade aprovada e alterada por pessoa responsável, FAQ alinhada ao Protocolo ICMS 52/2000 (faturamento até o último dia do mês, podendo ser antes). Fontes reabertas: RICMS/SP arts. 470–474-A, respostas de consulta SEFAZ-SP 34.002/2026, 11.558/2016 e 1.053/2012, informativo SEFAZ-PE, tabela CFOP da Receita Federal, anexo CFOP SEFAZ-PB, Ajuste SINIEF 2/1993 e Protocolo ICMS 52/2000 (reproduções LegisWeb/Normas Brasil; Confaz bloqueado), Senior e Microsoft Learn; contas, idades e dias úteis refeitos em Python. Revisão final independente: ver ROTINA-2026-12-08-1800-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer fiscal (CFOP e ICMS a confirmar com o contador e a UF); legislação lida em fontes oficiais estaduais e em reproduções de terceiros declaradas; documentação de ERP marcada como de fornecedor; sem recomendar software; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-consignacao-raias-ciclo.svg",
+          "sha256": "07fd81ef2cb1131c1b45b673462964648d0e4a518725a9023a4070cf1cbf14f2"
+        },
+        {
+          "path": "torno-consignacao-idade-saldo.svg",
+          "sha256": "5002ed1b63b0ae5c073e12a7d5c020a951c2a26d02cb9a34ebe91f3babb5f94e"
+        },
+        {
+          "path": "torno-consignacao-conciliacao-inventario.svg",
+          "sha256": "32d7724456819d54b5594cd3e9f4d3ee61aab55b2111e18f2025b5edcfc35306"
+        }
+      ]
     }
   ]
 }
