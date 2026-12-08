@@ -129,6 +129,7 @@ const expected = [
   ['torno-artigo-pt-20261204-controle-paletes', '/blog/controle-paletes-vale-palete-saldo-sistema-aceite/', '2f83f349122a133daf5f2a540d57d703c5139bfc8eb083ffbf12f066a6354f78', ['torno-paletes-extrato-conta.svg', 'torno-paletes-fluxo-fisico-documental.svg', 'torno-paletes-saldos-idade.svg']],
   ['torno-artigo-pt-20261207-controle-lacres', '/blog/controle-lacres-carga-sistema-aceite/', '42e7bf72d0b7e87f4092fbb3eda883c63828a0abb025c0f4a8337c4ba46d0e46', ['torno-lacres-anatomia-numero.svg', 'torno-lacres-cadeia-custodia.svg', 'torno-lacres-matriz-chegada.svg']],
   ['torno-artigo-pt-20261207-previsao-demanda', '/blog/previsao-demanda-acuracidade-sistema-aceite/', 'c80af619813d7422c091a0e36a2a19327c6059e04baed7b8477dacd2f2884209', ['torno-previsao-degraus-historico.svg', 'torno-previsao-placar-erro.svg', 'torno-previsao-versoes-novembro.svg']],
+  ['torno-artigo-pt-20261208-bloco-k', '/blog/bloco-k-sped-producao-estoque-sistema-aceite/', '31b7cdc30140f5f483e2368389477b64fa853608da727a968c01d38d4b52f556', ['torno-blocok-balanco-chapa.svg', 'torno-blocok-correcao-periodo.svg', 'torno-blocok-mapa-registros.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));

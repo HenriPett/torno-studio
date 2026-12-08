@@ -3464,6 +3464,36 @@
           "sha256": "a3f1daa8afae634a48f2571d0cb1af68897fefa3d358e50039052f7991587bc0"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261208-bloco-k",
+      "intentId": "buyer-sped-block-k-production-inventory-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/bloco-k-sped-producao-estoque-sistema-aceite/",
+      "contentRevision": "31b7cdc30140f5f483e2368389477b64fa853608da727a968c01d38d4b52f556",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-08T11:41:17Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-08T11:38:49Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-08-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-08T11:38:49Z; correções: divisões 10 a 32 da CNAE nas faixas de R$ 300 e 78 milhões, § 12 (substituição pelo Bloco H para atacadistas) e § 14, citação completa do § 13 (Ajuste SINIEF 25/2022), correções K270/K275/K280 entre dois inventários, cenário do terceiro separado em produto e insumo, FAQ sobre o início do Bloco K, horários dos metadados. Fontes reabertas: Ajuste SINIEF 2/2009 (Normas Legais), Ajuste SINIEF 25/2022, Lei 13.874/2019, NT 2026.001 v1.0 (gov.br/sped), Guia Prático 3.2.3, VRI Consulting (K010, K200, K220, 0210), Senior GO UP (fornecedor), SEFAZ-SP RC 20415/2019 e 13325/2016, Perguntas Frequentes v7.9; contas e dias da semana refeitos em Python. Revisão final independente: ver ROTINA-2026-12-08-0815-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; Bloco K descrito a partir do Ajuste SINIEF 2/2009 e alterações (reproduções de terceiros), NT 2026.001, Guia Prático e documentação de fornecedor marcada como tal, sem parecer fiscal, sem recomendar software e sem prometer conformidade; detalhamento oficial campo a campo e site do CONFAZ não abertos nesta sessão; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-blocok-mapa-registros.svg",
+          "sha256": "583a1908a47f47ab496ec9e12358e614ad776cec790e92f055b9847abdc2961b"
+        },
+        {
+          "path": "torno-blocok-balanco-chapa.svg",
+          "sha256": "91d166faf8bd14fb542d94d2329925d5263f69ff98dc8d056c0fb953b7e3cfcb"
+        },
+        {
+          "path": "torno-blocok-correcao-periodo.svg",
+          "sha256": "f63e30771983462029846bb6a839bccdb40d2bd1ffeb238a4e721c084e05c591"
+        }
+      ]
     }
   ]
 }
