@@ -132,6 +132,7 @@ const expected = [
   ['torno-artigo-pt-20261208-bloco-k', '/blog/bloco-k-sped-producao-estoque-sistema-aceite/', '31b7cdc30140f5f483e2368389477b64fa853608da727a968c01d38d4b52f556', ['torno-blocok-balanco-chapa.svg', 'torno-blocok-correcao-periodo.svg', 'torno-blocok-mapa-registros.svg']],
   ['torno-artigo-pt-20261207-controle-ferramentas', '/blog/controle-ferramentas-corte-ferramentaria-sistema-aceite/', 'e09ea578bf8329b6f3390905e664bf2794b46427e1ab373cfaf756490c8ebd60', ['torno-ferramentas-ciclo-vida.svg', 'torno-ferramentas-reafiacao-custo.svg', 'torno-ferramentas-tela-retirada.svg']],
   ['torno-artigo-pt-20261208-estoque-consignacao', '/blog/estoque-consignacao-saldo-cliente-sistema-aceite/', '5cffa7bd5528ba87b544a0bc918c0449f93e006d4a44875e7fec8586771c2842', ['torno-consignacao-conciliacao-inventario.svg', 'torno-consignacao-idade-saldo.svg', 'torno-consignacao-raias-ciclo.svg']],
+  ['torno-artigo-pt-20261209-limite-credito', '/blog/limite-credito-clientes-bloqueio-pedidos-sistema-aceite/', '21f47dcde804114f8d9ff56e0de0af3381b9679dfd2fd6a484bad5b326a890cc', ['torno-credito-exposicao-limite.svg', 'torno-credito-portoes-bloqueio.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));

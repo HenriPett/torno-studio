@@ -3554,6 +3554,32 @@
           "sha256": "32d7724456819d54b5594cd3e9f4d3ee61aab55b2111e18f2025b5edcfc35306"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261209-limite-credito",
+      "intentId": "buyer-customer-credit-limit-order-block-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/limite-credito-clientes-bloqueio-pedidos-sistema-aceite/",
+      "contentRevision": "21f47dcde804114f8d9ff56e0de0af3381b9679dfd2fd6a484bad5b326a890cc",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-09T11:31:15Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-09T11:30:11Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-09-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-09T11:30:11Z; correções: art. 4º da Lei 12.414/2011 com a redação da LC 166/2019 (abertura de cadastro, comunicação em 30 dias, liberação a consulentes após 60 dias), histórico do art. 20 da LGPD (revisão 'por pessoa natural' retirada; § 3º vetado) e pessoa no caminho da recusa como recomendação, CNPJ e dado pessoal como leitura do autor, termos da Senior e da SAP ajustados, FAQ do saldo disponível, pedido dividido como hipótese. Fontes reabertas: Lei 12.414/2011 e LGPD compiladas (Planalto), Lei 13.853/2019, Senior ERP 5.10.4 e SAP Library; contas e datas refeitas em Python. Revisão final independente: ver ROTINA-2026-12-09-0815-claude.md.",
+        "scope": "somente artigo, dois SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico nem política de crédito pronta; legislação lida no Planalto; documentação de ERP marcada como de fornecedor; sem recomendar software nem birô; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-credito-exposicao-limite.svg",
+          "sha256": "10b1aa368c2957594f11a00342b0aba529085a85c92091652edeb5cdaf546227"
+        },
+        {
+          "path": "torno-credito-portoes-bloqueio.svg",
+          "sha256": "8b6685fd85afdbdb3e76a611d66abff4be1fc6017b1eed1b3ae64b5e4f77c688"
+        }
+      ]
     }
   ]
 }
