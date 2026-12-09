@@ -133,6 +133,7 @@ const expected = [
   ['torno-artigo-pt-20261207-controle-ferramentas', '/blog/controle-ferramentas-corte-ferramentaria-sistema-aceite/', 'e09ea578bf8329b6f3390905e664bf2794b46427e1ab373cfaf756490c8ebd60', ['torno-ferramentas-ciclo-vida.svg', 'torno-ferramentas-reafiacao-custo.svg', 'torno-ferramentas-tela-retirada.svg']],
   ['torno-artigo-pt-20261208-estoque-consignacao', '/blog/estoque-consignacao-saldo-cliente-sistema-aceite/', '5cffa7bd5528ba87b544a0bc918c0449f93e006d4a44875e7fec8586771c2842', ['torno-consignacao-conciliacao-inventario.svg', 'torno-consignacao-idade-saldo.svg', 'torno-consignacao-raias-ciclo.svg']],
   ['torno-artigo-pt-20261209-limite-credito', '/blog/limite-credito-clientes-bloqueio-pedidos-sistema-aceite/', '21f47dcde804114f8d9ff56e0de0af3381b9679dfd2fd6a484bad5b326a890cc', ['torno-credito-exposicao-limite.svg', 'torno-credito-portoes-bloqueio.svg']],
+  ['torno-artigo-pt-20261209-exames-ocupacionais-aso', '/blog/exames-ocupacionais-aso-pcmso-sistema-aceite/', 'd72b9a6080d088e8e3d4a0a0869f31e78bbb45464e5e9293f2b990c00ed2f787', ['torno-aso-calendario-exames.svg', 'torno-aso-camadas-visibilidade.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));
