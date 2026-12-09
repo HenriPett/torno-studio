@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 830" width="960" height="830" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Rateio da energia do mês do quadro geral aos quadros e aos centros de custo, e consumo por peça de uma injetora (exemplo fictício)</title>
+<desc id="d">Exemplo fictício de novembro de 2026: 176.980 kWh medidos no quadro geral se dividem em cinco quadros submedidos e 11.880 kWh não medidos; compressores e chiller são repartidos por regra, o não medido proporcionalmente, e os centros de custo recebem 142.248,6, 27.870,9 e 6.860,5 kWh. A injetora INJ-07 consome 80,0 Wh por peça boa medidos direto e 109,1 Wh com a parcela rateada.</desc>
+<rect width="960" height="830" fill="#ffffff"/>
+<rect x="760" y="18" width="180" height="34" rx="6" fill="#fff4e5" stroke="#b45309" stroke-width="2"/><text x="850" y="41" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">EXEMPLO FICTÍCIO</text>
+<text x="30" y="44" font-size="24" font-weight="700" fill="#111827">De onde vem e para onde vai cada kWh</text>
+<text x="30" y="72" font-size="16" fill="#374151">Exemplo Plásticos Injetados Ltda. · novembro de 2026 · medição própria, em kWh</text>
+<rect x="30" y="110" width="150" height="330.0" rx="6" fill="#1f2937"/>
+<text x="42" y="140" font-size="16" font-weight="700" fill="#ffffff">Quadro geral</text>
+<text x="42" y="162" font-size="15" fill="#ffffff">176.980 kWh</text>
+<text x="42" y="184" font-size="13" fill="#d1d5db">multimedidor</text>
+<text x="42" y="202" font-size="13" fill="#d1d5db">próprio</text>
+<path d="M180,110.0 C270,110.0 260,90.0 350,90.0 L350,284.5 C260,284.5 270,304.5 180,304.5 Z" fill="#2563eb" fill-opacity="0.28"/>
+<rect x="350" y="90.0" width="170" height="194.5" rx="4" fill="#2563eb"/>
+<text x="358" y="109.0" font-size="14" font-weight="700" fill="#ffffff">QD-1 Injetoras</text>
+<text x="358" y="126.0" font-size="13" fill="#ffffff">104.300 kWh</text>
+<path d="M180,304.5 C270,304.5 260,298.5 350,298.5 L350,332.4 C260,332.4 270,338.4 180,338.4 Z" fill="#0891b2" fill-opacity="0.28"/>
+<rect x="350" y="298.5" width="170" height="42.0" rx="4" fill="#0891b2"/>
+<text x="358" y="317.5" font-size="14" font-weight="700" fill="#ffffff">QD-2 Montagem</text>
+<text x="358" y="334.5" font-size="13" fill="#ffffff">18.200 kWh</text>
+<path d="M180,338.4 C270,338.4 260,354.5 350,354.5 L350,403.0 C260,403.0 270,386.9 180,386.9 Z" fill="#7c3aed" fill-opacity="0.28"/>
+<rect x="350" y="354.5" width="170" height="48.5" rx="4" fill="#7c3aed"/>
+<text x="358" y="373.5" font-size="14" font-weight="700" fill="#ffffff">QD-3 Compressores</text>
+<text x="358" y="390.5" font-size="13" fill="#ffffff">26.000 kWh</text>
+<path d="M180,386.9 C270,386.9 260,417.0 350,417.0 L350,436.0 C260,436.0 270,405.9 180,405.9 Z" fill="#9333ea" fill-opacity="0.28"/>
+<rect x="350" y="417.0" width="170" height="42.0" rx="4" fill="#9333ea"/>
+<text x="358" y="436.0" font-size="14" font-weight="700" fill="#ffffff">QD-4 Chiller</text>
+<text x="358" y="453.0" font-size="13" fill="#ffffff">10.200 kWh</text>
+<path d="M180,405.9 C270,405.9 260,473.0 350,473.0 L350,484.9 C260,484.9 270,417.8 180,417.8 Z" fill="#64748b" fill-opacity="0.28"/>
+<rect x="350" y="473.0" width="170" height="42.0" rx="4" fill="#64748b"/>
+<text x="358" y="492.0" font-size="14" font-weight="700" fill="#ffffff">QD-5 Administrativo</text>
+<text x="358" y="509.0" font-size="13" fill="#ffffff">6.400 kWh</text>
+<path d="M180,417.8 C270,417.8 260,529.0 350,529.0 L350,551.1 C260,551.1 270,440.0 180,440.0 Z" fill="#78716c" fill-opacity="0.28"/>
+<rect x="350" y="529.0" width="170" height="42.0" rx="4" fill="#78716c"/>
+<text x="358" y="548.0" font-size="14" font-weight="700" fill="#ffffff">Não medido</text>
+<text x="358" y="565.0" font-size="13" fill="#ffffff">11.880 kWh (6,71%)</text>
+<rect x="690" y="110.0" width="240" height="265.2" rx="6" fill="#111827"/>
+<text x="702" y="130.0" font-size="15" font-weight="700" fill="#ffffff">CC Injeção</text>
+<text x="702" y="148.0" font-size="14" fill="#ffffff">142.248,6 kWh · 80,38%</text>
+<rect x="690" y="415.2" width="240" height="52.0" rx="6" fill="#111827"/>
+<text x="702" y="435.2" font-size="15" font-weight="700" fill="#ffffff">CC Montagem</text>
+<text x="702" y="453.2" font-size="14" fill="#ffffff">27.870,9 kWh · 15,75%</text>
+<rect x="690" y="507.2" width="240" height="44.0" rx="6" fill="#111827"/>
+<text x="702" y="527.2" font-size="15" font-weight="700" fill="#ffffff">CC Administrativo</text>
+<text x="702" y="545.2" font-size="14" fill="#ffffff">6.860,5 kWh · 3,88%</text>
+<path d="M520,90.0 C600,90.0 610,110.0 690,110.0 L690,304.5 C610,304.5 600,284.5 520,284.5 Z" fill="#2563eb" fill-opacity="0.30"/>
+<path d="M520,354.5 C600,354.5 610,304.5 690,304.5 L690,338.4 C610,338.4 600,388.4 520,388.4 Z" fill="#7c3aed" fill-opacity="0.30"/>
+<path d="M520,417.0 C600,417.0 610,338.4 690,338.4 L690,357.4 C610,357.4 600,436.0 520,436.0 Z" fill="#9333ea" fill-opacity="0.30"/>
+<path d="M520,298.5 C600,298.5 610,415.2 690,415.2 L690,449.2 C610,449.2 600,332.4 520,332.4 Z" fill="#0891b2" fill-opacity="0.30"/>
+<path d="M520,388.4 C600,388.4 610,449.2 690,449.2 L690,463.7 C610,463.7 600,403.0 520,403.0 Z" fill="#7c3aed" fill-opacity="0.30"/>
+<path d="M520,473.0 C600,473.0 610,507.2 690,507.2 L690,519.1 C610,519.1 600,484.9 520,484.9 Z" fill="#64748b" fill-opacity="0.30"/>
+<path d="M520,540.0 C600,540.0 610,360.4 690,360.4" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M520,540.0 C600,540.0 610,466.7 690,466.7" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M520,540.0 C600,540.0 610,522.1 690,522.1" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="30" y="610" width="440" height="140" rx="8" fill="#f3f4f6"/>
+<text x="46" y="638" font-size="15" font-weight="700" fill="#111827">Regras de rateio do exemplo</text>
+<text x="46" y="659" font-size="14" font-weight="400" fill="#111827">Compressores: 70% Injeção, 30% Montagem</text>
+<text x="46" y="680" font-size="14" font-weight="400" fill="#111827">Chiller: 100% Injeção</text>
+<text x="46" y="701" font-size="14" font-weight="400" fill="#111827">Não medido: proporcional ao já repartido</text>
+<text x="46" y="722" font-size="14" font-weight="400" fill="#111827">(11.880 ÷ 165.100 = 7,1955%)</text>
+<text x="46" y="743" font-size="14" font-weight="400" fill="#111827">Quem decide: controladoria com a manutenção</text>
+<rect x="490" y="610" width="440" height="140" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="506" y="638" font-size="15" font-weight="700" fill="#111827">Injetora INJ-07 (multimedidor na máquina)</text>
+<text x="506" y="659" font-size="14" font-weight="400" fill="#111827">15.120 kWh ÷ 189.000 peças boas = 80,0 Wh/peça</text>
+<text x="506" y="680" font-size="14" font-weight="400" fill="#111827">÷ 192.000 peças produzidas = 78,75 Wh/peça</text>
+<text x="506" y="701" font-size="14" font-weight="400" fill="#111827">Com a parcela rateada da Injeção (14,50%):</text>
+<text x="506" y="722" font-size="14" font-weight="400" fill="#111827">20.621 kWh ÷ 189.000 = 109,1 Wh/peça boa</text>
+<text x="506" y="743" font-size="14" font-weight="400" fill="#111827">O denominador é decisão escrita, não detalhe</text>
+<text x="30" y="782" font-size="13" fill="#4b5563">Empresa, quadros, consumos, peças e regras de rateio inventados; as regras são do exemplo, não recomendação contábil.</text>
+<text x="30" y="804" font-size="13" fill="#4b5563">Soma dos quadros: 165.100 kWh; quadro geral: 176.980 kWh. Contas conferidas em Python. Ilustração original Torno, 2026.</text>
+</svg>
