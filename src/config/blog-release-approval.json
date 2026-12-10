@@ -3636,6 +3636,36 @@
           "sha256": "73cfa8898807bdb0c55d446e48c35dfb0de0414db775b0ab56d67fd55e2b9b1c"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261210-permissao-trabalho",
+      "intentId": "buyer-work-permit-ptw-hazardous-work-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/permissao-trabalho-pt-risco-sistema-aceite/",
+      "contentRevision": "1a9fabc9d036ad6c9d9e9ee6eb13a9bd49e0d9f08bfe3f4784899e3ac472ca80",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-10T11:36:26Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-10T11:35:58Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-10-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-10T11:35:58Z; correções: Portaria MTE 1.259/2026 com prazo de 1 ano e vigência, NR-10 vigente 10.7.4 (instalações energizadas em AT e SEP) e 10.11.2, nova NR-10 (Portaria MTE 737/2026, vigência 01/06/2027) 10.7.2 a 10.7.2.3 com texto literal, NR-20 20.10.7 literal, NR-33 conferida também no RT Informa nº 29 da CNI, contagem das 24 h e encerramento da PET no almoço como leitura do autor, regra de quem aprova coerente com o supervisor de entrada da NR-33, tabela de permissões e cenário da PT-0415 coerentes com o exemplo, legenda do laranja nas figuras. Texto oficial da NR-33 no gov.br e da Portaria 737 no DOU não abertos (reproduções declaradas). Revisão final independente: ver ROTINA-2026-12-10-0815-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer de SST nem procedimento de segurança pronto; sem recomendar software nem fornecedor; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-pt-linha-tempo-turno.svg",
+          "sha256": "6c21e2cf1747b4b35385787f3c0a055b11bb4299f37358be7726b648e2f452b9"
+        },
+        {
+          "path": "torno-pt-matriz-conflitos.svg",
+          "sha256": "ffff0ca06fa5a6735ca32f676baadab4ba56cefcc67c6a9e0879ce97471ad119"
+        },
+        {
+          "path": "torno-pt-portoes-prerequisitos.svg",
+          "sha256": "db740e1e706355386c20a52a68b1bb123bc96df6dffe963f1bfa5e519e0cd065"
+        }
+      ]
     }
   ]
 }

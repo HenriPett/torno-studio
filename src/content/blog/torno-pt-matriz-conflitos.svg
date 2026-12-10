@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 820" width="960" height="820" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Matriz de conflitos entre permissões na mesma área ou no mesmo equipamento (exemplo fictício)</title>
+<desc id="d">Exemplo fictício: matriz triangular com cinco tipos de atividade (espaço confinado, trabalho a quente, trabalho em altura, serviço em eletricidade e retirada de bloqueio) e, em cada cruzamento, a regra que a empresa do exemplo escreveu para a mesma área ou o mesmo equipamento: bloqueia, exige decisão do responsável pela área ou é permitido com a condição indicada.</desc>
+<rect width="960" height="820" fill="#ffffff"/>
+<rect x="760" y="18" width="180" height="34" rx="6" fill="#fff4e5" stroke="#b45309" stroke-width="2"/><text x="850" y="41" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">EXEMPLO FICTÍCIO</text>
+<text x="30" y="44" font-size="24" font-weight="700" fill="#111827">Duas permissões na mesma área: pode?</text>
+<text x="30" y="72" font-size="16" fill="#374151">Regra escrita pela Exemplo Resinas Industriais Ltda. (SST com manutenção e produção), não regra da norma</text>
+<text x="265.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Espaço</text>
+<text x="265.0" y="130" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">confinado (PET)</text>
+<text x="415.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Trabalho a</text>
+<text x="415.0" y="130" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">quente</text>
+<text x="565.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Trabalho em</text>
+<text x="565.0" y="130" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">altura</text>
+<text x="715.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Serviço em</text>
+<text x="715.0" y="130" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">eletricidade</text>
+<text x="865.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Retirada de</text>
+<text x="865.0" y="130" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">bloqueio</text>
+<text x="30" y="190" font-size="14" font-weight="700" fill="#111827">Espaço confinado</text>
+<text x="30" y="208" font-size="14" font-weight="700" fill="#111827">(PET)</text>
+<rect x="193" y="153" width="144" height="86" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="265.0" y="182" text-anchor="middle" font-size="14" font-weight="700" fill="#b91c1c">BLOQUEIA</text>
+<text x="265.0" y="204" text-anchor="middle" font-size="13" fill="#111827">uma PET por espaço</text>
+<text x="30" y="282" font-size="14" font-weight="700" fill="#111827">Trabalho a quente</text>
+<rect x="193" y="245" width="144" height="86" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="265.0" y="274" text-anchor="middle" font-size="14" font-weight="700" fill="#b91c1c">BLOQUEIA</text>
+<text x="265.0" y="296" text-anchor="middle" font-size="13" fill="#111827">até encerrar a PET</text>
+<text x="265.0" y="313" text-anchor="middle" font-size="13" fill="#111827">e medir de novo</text>
+<rect x="343" y="245" width="144" height="86" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="1.2"/>
+<text x="415.0" y="274" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">DECISÃO</text>
+<text x="415.0" y="296" text-anchor="middle" font-size="13" fill="#111827">responsável pela</text>
+<text x="415.0" y="313" text-anchor="middle" font-size="13" fill="#111827">área</text>
+<text x="30" y="374" font-size="14" font-weight="700" fill="#111827">Trabalho em altura</text>
+<rect x="193" y="337" width="144" height="86" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="1.2"/>
+<text x="265.0" y="366" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">DECISÃO</text>
+<text x="265.0" y="388" text-anchor="middle" font-size="13" fill="#111827">acima da abertura?</text>
+<rect x="343" y="337" width="144" height="86" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="1.2"/>
+<text x="415.0" y="366" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">DECISÃO</text>
+<text x="415.0" y="388" text-anchor="middle" font-size="13" fill="#111827">fagulha cai sobre</text>
+<text x="415.0" y="405" text-anchor="middle" font-size="13" fill="#111827">quem?</text>
+<rect x="493" y="337" width="144" height="86" rx="6" fill="#dcfce7" stroke="#166534" stroke-width="1.2"/>
+<text x="565.0" y="366" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">PERMITIDO</text>
+<text x="565.0" y="388" text-anchor="middle" font-size="13" fill="#111827">sem condição</text>
+<text x="30" y="466" font-size="14" font-weight="700" fill="#111827">Serviço em</text>
+<text x="30" y="484" font-size="14" font-weight="700" fill="#111827">eletricidade</text>
+<rect x="193" y="429" width="144" height="86" rx="6" fill="#dcfce7" stroke="#166534" stroke-width="1.2"/>
+<text x="265.0" y="458" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">PERMITIDO</text>
+<text x="265.0" y="480" text-anchor="middle" font-size="13" fill="#111827">se o bloqueio</text>
+<text x="265.0" y="497" text-anchor="middle" font-size="13" fill="#111827">estiver aplicado</text>
+<rect x="343" y="429" width="144" height="86" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="1.2"/>
+<text x="415.0" y="458" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">DECISÃO</text>
+<text x="415.0" y="480" text-anchor="middle" font-size="13" fill="#111827">responsável pela</text>
+<text x="415.0" y="497" text-anchor="middle" font-size="13" fill="#111827">área</text>
+<rect x="493" y="429" width="144" height="86" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="1.2"/>
+<text x="565.0" y="458" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">DECISÃO</text>
+<text x="565.0" y="480" text-anchor="middle" font-size="13" fill="#111827">responsável pela</text>
+<text x="565.0" y="497" text-anchor="middle" font-size="13" fill="#111827">área</text>
+<rect x="643" y="429" width="144" height="86" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="1.2"/>
+<text x="715.0" y="458" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">DECISÃO</text>
+<text x="715.0" y="480" text-anchor="middle" font-size="13" fill="#111827">mesmo circuito</text>
+<text x="30" y="558" font-size="14" font-weight="700" fill="#111827">Retirada de bloqueio</text>
+<rect x="193" y="521" width="144" height="86" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="265.0" y="550" text-anchor="middle" font-size="14" font-weight="700" fill="#b91c1c">BLOQUEIA</text>
+<text x="265.0" y="572" text-anchor="middle" font-size="13" fill="#111827">enquanto a PET</text>
+<text x="265.0" y="589" text-anchor="middle" font-size="13" fill="#111827">estiver aberta</text>
+<rect x="343" y="521" width="144" height="86" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="415.0" y="550" text-anchor="middle" font-size="14" font-weight="700" fill="#b91c1c">BLOQUEIA</text>
+<text x="415.0" y="572" text-anchor="middle" font-size="13" fill="#111827">no mesmo</text>
+<text x="415.0" y="589" text-anchor="middle" font-size="13" fill="#111827">equipamento</text>
+<rect x="493" y="521" width="144" height="86" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="1.2"/>
+<text x="565.0" y="550" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">DECISÃO</text>
+<text x="565.0" y="572" text-anchor="middle" font-size="13" fill="#111827">responsável pela</text>
+<text x="565.0" y="589" text-anchor="middle" font-size="13" fill="#111827">área</text>
+<rect x="643" y="521" width="144" height="86" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="715.0" y="550" text-anchor="middle" font-size="14" font-weight="700" fill="#b91c1c">BLOQUEIA</text>
+<text x="715.0" y="572" text-anchor="middle" font-size="13" fill="#111827">no mesmo circuito</text>
+<rect x="793" y="521" width="144" height="86" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="865.0" y="550" text-anchor="middle" font-size="14" font-weight="700" fill="#b91c1c">BLOQUEIA</text>
+<text x="865.0" y="572" text-anchor="middle" font-size="13" fill="#111827">cadeado de outra</text>
+<text x="865.0" y="589" text-anchor="middle" font-size="13" fill="#111827">pessoa</text>
+<rect x="191" y="243" width="148" height="90" rx="7" fill="none" stroke="#111827" stroke-width="3"/>
+<rect x="30" y="638" width="900" height="90" rx="8" fill="#f9fafb" stroke="#d1d5db"/>
+<text x="46" y="666" font-size="15" font-weight="700" fill="#111827">Caso do dia 17/12/2026 (contorno preto):</text>
+<text x="46" y="690" font-size="14" fill="#111827">PT-0415, solda a 6 m do bocal do TQ-04, pedida às 09h10 com a PET aberta: não emitida até a PET encerrar</text>
+<text x="46" y="710" font-size="14" fill="#111827">às 14h05; nova medição no ponto da solda às 14h15; liberada às 14h20.</text>
+<text x="30" y="754" font-size="13" fill="#4b5563">Mesma área = área cadastrada no mapa da planta; mesmo equipamento = mesmo TAG. Bloqueia: o sistema não emite.</text>
+<text x="30" y="774" font-size="13" fill="#4b5563">Decisão: o sistema pede a decisão do responsável pela área e registra quem decidiu e por quê. Empresa, áreas e</text>
+<text x="30" y="794" font-size="13" fill="#4b5563">regras inventadas; não é procedimento de segurança. Ilustração original Torno, 2026.</text>
+</svg>

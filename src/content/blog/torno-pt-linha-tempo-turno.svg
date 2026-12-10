@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Um turno com quatro permissões e um bloqueio de energias (exemplo fictício)</title>
+<desc id="d">Exemplo fictício de quinta-feira, 17/12/2026, das 06h30 às 16h00: linha do tempo do bloqueio LOTO-0230, das permissões de entrada PET-0412 e PET-0413 no tanque TQ-04, da permissão de trabalho em altura PT-0414 e da permissão de trabalho a quente PT-0415, com os estados bloqueada por pré-requisito, aguardando: conflito na área, liberada e encerrada, e a janela em que o tablet do vigia ficou sem sinal.</desc>
+<rect width="960" height="700" fill="#ffffff"/>
+<rect x="760" y="18" width="180" height="34" rx="6" fill="#fff4e5" stroke="#b45309" stroke-width="2"/><text x="850" y="41" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">EXEMPLO FICTÍCIO</text>
+<text x="30" y="44" font-size="24" font-weight="700" fill="#111827">Um turno, quatro permissões, um bloqueio</text>
+<text x="30" y="72" font-size="16" fill="#374151">Exemplo Resinas Industriais Ltda. · quinta-feira, 17/12/2026 · jornada das 07h00 às 16h00</text>
+<line x1="247.9" y1="100" x2="247.9" y2="560" stroke="#e5e7eb" stroke-width="1"/>
+<text x="247.9" y="96" text-anchor="middle" font-size="14" fill="#374151">07h</text>
+<line x1="323.7" y1="100" x2="323.7" y2="560" stroke="#e5e7eb" stroke-width="1"/>
+<text x="323.7" y="96" text-anchor="middle" font-size="14" fill="#374151">08h</text>
+<line x1="399.5" y1="100" x2="399.5" y2="560" stroke="#e5e7eb" stroke-width="1"/>
+<text x="399.5" y="96" text-anchor="middle" font-size="14" fill="#374151">09h</text>
+<line x1="475.3" y1="100" x2="475.3" y2="560" stroke="#e5e7eb" stroke-width="1"/>
+<text x="475.3" y="96" text-anchor="middle" font-size="14" fill="#374151">10h</text>
+<line x1="551.1" y1="100" x2="551.1" y2="560" stroke="#e5e7eb" stroke-width="1"/>
+<text x="551.1" y="96" text-anchor="middle" font-size="14" fill="#374151">11h</text>
+<line x1="626.8" y1="100" x2="626.8" y2="560" stroke="#e5e7eb" stroke-width="1"/>
+<text x="626.8" y="96" text-anchor="middle" font-size="14" fill="#374151">12h</text>
+<line x1="702.6" y1="100" x2="702.6" y2="560" stroke="#e5e7eb" stroke-width="1"/>
+<text x="702.6" y="96" text-anchor="middle" font-size="14" fill="#374151">13h</text>
+<line x1="778.4" y1="100" x2="778.4" y2="560" stroke="#e5e7eb" stroke-width="1"/>
+<text x="778.4" y="96" text-anchor="middle" font-size="14" fill="#374151">14h</text>
+<line x1="854.2" y1="100" x2="854.2" y2="560" stroke="#e5e7eb" stroke-width="1"/>
+<text x="854.2" y="96" text-anchor="middle" font-size="14" fill="#374151">15h</text>
+<line x1="930.0" y1="100" x2="930.0" y2="560" stroke="#e5e7eb" stroke-width="1"/>
+<text x="930.0" y="96" text-anchor="middle" font-size="14" fill="#374151">16h</text>
+<text x="20" y="134" font-size="15" font-weight="700" fill="#111827">LOTO-0230</text>
+<text x="20" y="154" font-size="13" fill="#4b5563">agitador M-04, V-11, V-12</text>
+<text x="20" y="234" font-size="15" font-weight="700" fill="#111827">PET-0412 / 0413</text>
+<text x="20" y="254" font-size="13" fill="#4b5563">espaço confinado TQ-04</text>
+<text x="20" y="334" font-size="15" font-weight="700" fill="#111827">PT-0414</text>
+<text x="20" y="354" font-size="13" fill="#4b5563">altura, telhado galpão B</text>
+<text x="20" y="434" font-size="15" font-weight="700" fill="#111827">PT-0415</text>
+<text x="20" y="454" font-size="13" fill="#4b5563">trabalho a quente, área A-2</text>
+<text x="20" y="524" font-size="15" font-weight="700" fill="#111827">Tablet do vigia</text>
+<text x="20" y="544" font-size="13" fill="#4b5563">sinal da rede</text>
+<rect x="241.6" y="118" width="568.4" height="30" rx="4" fill="#1d4ed8"/>
+<text x="525.8" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">bloqueio aplicado: 3 cadeados (Lucas, Carlos, Ana)</text>
+<text x="816.0" y="136" font-size="13" fill="#1d4ed8">14h25 liberado</text>
+<rect x="222.6" y="218" width="19.0" height="30" rx="4" fill="#dc2626"/>
+<text x="210.0" y="262" font-size="13" fill="#b91c1c">06h40 vigia com NR-33 vencida</text>
+<rect x="285.8" y="218" width="267.8" height="30" rx="4" fill="#15803d"/>
+<text x="419.7" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">PET-0412 07h30–11h02</text>
+<rect x="553.6" y="218" width="79.6" height="30" rx="4" fill="#6b7280"/>
+<text x="593.4" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">sem PET</text>
+<rect x="633.2" y="218" width="151.5" height="30" rx="4" fill="#15803d"/>
+<text x="709.0" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">PET-0413</text>
+<text x="633.2" y="262" font-size="13" fill="#166534">12h05–14h05</text>
+<text x="399.5" y="284" font-size="13" fill="#374151">11h02 saída de todos: PET encerrada (NR-33, 33.5.11 c)</text>
+<rect x="323.7" y="318" width="12.6" height="30" rx="4" fill="#dc2626"/>
+<text x="210.0" y="362" font-size="13" fill="#b91c1c">08h00 ASO sem aptidão para altura</text>
+<rect x="336.3" y="318" width="530.5" height="30" rx="4" fill="#15803d"/>
+<text x="601.5" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">PT-0414 liberada 08h10–15h10 (Paulo no lugar de Diego)</text>
+<rect x="412.1" y="418" width="391.6" height="30" rx="4" fill="#d97706"/>
+<text x="607.9" y="438" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">aguardando: PET aberta na mesma área</text>
+<rect x="803.7" y="418" width="101.0" height="30" rx="4" fill="#15803d"/>
+<text x="854.2" y="438" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">14h20–15h40</text>
+<text x="412.1" y="462" font-size="13" fill="#92400e">09h10 pedido; conflito com a PET</text>
+<text x="664.7" y="478" font-size="13" fill="#374151">14h15 nova medição no ponto da solda</text>
+<rect x="247.9" y="508" width="682.1" height="26" rx="4" fill="#ede9fe"/>
+<rect x="450.0" y="508" width="56.8" height="26" rx="4" fill="#7c3aed"/>
+<text x="450.0" y="556" font-size="13" fill="#5b21b6">09h40–10h25 sem sinal</text>
+<text x="513.2" y="528" font-size="13" fill="#5b21b6">PET visível offline; entradas sincronizadas às 10h25</text>
+<rect x="30" y="583" width="18" height="18" rx="3" fill="#dc2626"/><text x="54" y="597" font-size="13" fill="#111827">bloqueada por pré-requisito</text>
+<rect x="250" y="583" width="18" height="18" rx="3" fill="#d97706"/><text x="274" y="597" font-size="13" fill="#111827">aguardando: conflito na área</text>
+<rect x="500" y="583" width="18" height="18" rx="3" fill="#15803d"/><text x="524" y="597" font-size="13" fill="#111827">liberada</text>
+<rect x="600" y="583" width="18" height="18" rx="3" fill="#6b7280"/><text x="624" y="597" font-size="13" fill="#111827">encerrada</text>
+<rect x="720" y="583" width="18" height="18" rx="3" fill="#1d4ed8"/><text x="744" y="597" font-size="13" fill="#111827">bloqueio de energias</text>
+<text x="30" y="632" font-size="13" fill="#4b5563">Empresa, pessoas, equipamentos, horários e regras inventados; as regras de conflito e de validade são escolhas</text>
+<text x="30" y="652" font-size="13" fill="#4b5563">do exemplo, não procedimento de segurança. Tempo de entrada liberada no tanque: 3h32 + 2h00 = 5h32.</text>
+<text x="30" y="672" font-size="13" fill="#4b5563">Contas e datas conferidas em Python. Ilustração original Torno, 2026.</text>
+</svg>

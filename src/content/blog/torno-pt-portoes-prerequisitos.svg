@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 866" width="960" height="866" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Seis portões antes de liberar uma permissão de trabalho (exemplo fictício)</title>
+<desc id="d">Exemplo fictício de 17/12/2026: o pedido de permissão passa por seis portões em sequência (equipe com treinamento válido na data, ASO com a aptidão específica consignada, análise de risco vinculada, bloqueio de energias com cadeado por pessoa, conflito com outras permissões na mesma área e condições medidas no local, assinaturas) antes de ficar liberado. Ao lado, onde cada pedido do exemplo parou.</desc>
+<rect width="960" height="866" fill="#ffffff"/>
+<rect x="760" y="18" width="180" height="34" rx="6" fill="#fff4e5" stroke="#b45309" stroke-width="2"/><text x="850" y="41" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">EXEMPLO FICTÍCIO</text>
+<text x="30" y="44" font-size="24" font-weight="700" fill="#111827">Seis portões antes de liberar</text>
+<text x="30" y="72" font-size="16" fill="#374151">Exemplo Resinas Industriais Ltda. · 17/12/2026 · o sistema confere; quem libera é o responsável no local</text>
+<rect x="30" y="92" width="400" height="40" rx="20" fill="#1f2937"/><text x="230" y="118" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Pedido de permissão (PET ou PT)</text>
+<line x1="230" y1="132" x2="230" y2="150" stroke="#9ca3af" stroke-width="3"/>
+<rect x="30" y="150" width="400" height="74" rx="8" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<circle cx="62" cy="187" r="18" fill="#1d4ed8"/><text x="62" y="193" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">1</text>
+<text x="92" y="180" font-size="15" font-weight="700" fill="#111827">Equipe: treinamento válido na data</text>
+<text x="92" y="204" font-size="13" fill="#4b5563">NR-33 ou NR-35 da função, periódico em dia</text>
+<line x1="430" y1="187" x2="470" y2="187" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="470" y="158" width="470" height="58" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="484" y="182" font-size="14" fill="#111827">Júlia (vigia): periódico NR-33 venceu em 15/12/2026 →</text>
+<text x="484" y="202" font-size="14" fill="#111827">trocada por Marcos</text>
+<line x1="230" y1="228" x2="230" y2="246" stroke="#9ca3af" stroke-width="3"/>
+<rect x="30" y="246" width="400" height="74" rx="8" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<circle cx="62" cy="283" r="18" fill="#1d4ed8"/><text x="62" y="289" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">2</text>
+<text x="92" y="276" font-size="15" font-weight="700" fill="#111827">ASO com a aptidão específica</text>
+<text x="92" y="300" font-size="13" fill="#4b5563">aptidão consignada no ASO (NR-35; NR-33)</text>
+<line x1="430" y1="283" x2="470" y2="283" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="470" y="254" width="470" height="58" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="484" y="278" font-size="14" fill="#111827">Diego: ASO apto, sem aptidão para altura → trocado por</text>
+<text x="484" y="298" font-size="14" fill="#111827">Paulo</text>
+<line x1="230" y1="324" x2="230" y2="342" stroke="#9ca3af" stroke-width="3"/>
+<rect x="30" y="342" width="400" height="74" rx="8" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<circle cx="62" cy="379" r="18" fill="#1d4ed8"/><text x="62" y="385" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">3</text>
+<text x="92" y="372" font-size="15" font-weight="700" fill="#111827">Análise de risco vinculada</text>
+<text x="92" y="396" font-size="13" fill="#4b5563">AR ou APR da tarefa, versão aprovada</text>
+<line x1="430" y1="379" x2="470" y2="379" stroke="#15803d" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="470" y="350" width="470" height="58" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="484" y="374" font-size="14" fill="#111827">Todos os pedidos passaram</text>
+<line x1="230" y1="420" x2="230" y2="438" stroke="#9ca3af" stroke-width="3"/>
+<rect x="30" y="438" width="400" height="74" rx="8" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<circle cx="62" cy="475" r="18" fill="#1d4ed8"/><text x="62" y="481" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">4</text>
+<text x="92" y="468" font-size="15" font-weight="700" fill="#111827">Bloqueio de energias</text>
+<text x="92" y="492" font-size="13" fill="#4b5563">um cadeado por pessoa que intervém; teste de partida</text>
+<line x1="430" y1="475" x2="470" y2="475" stroke="#15803d" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="470" y="446" width="470" height="58" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="484" y="470" font-size="14" fill="#111827">LOTO-0230: 3 cadeados, teste às 07h10</text>
+<line x1="230" y1="516" x2="230" y2="534" stroke="#9ca3af" stroke-width="3"/>
+<rect x="30" y="534" width="400" height="74" rx="8" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<circle cx="62" cy="571" r="18" fill="#1d4ed8"/><text x="62" y="577" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">5</text>
+<text x="92" y="564" font-size="15" font-weight="700" fill="#111827">Conflitos e condições no local</text>
+<text x="92" y="588" font-size="13" fill="#4b5563">outras permissões na área; medição de atmosfera</text>
+<line x1="430" y1="571" x2="470" y2="571" stroke="#d97706" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="470" y="542" width="470" height="58" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+<text x="484" y="566" font-size="14" fill="#111827">PT-0415 (solda) aguardou o fim da PET no TQ-04</text>
+<line x1="230" y1="612" x2="230" y2="630" stroke="#9ca3af" stroke-width="3"/>
+<rect x="30" y="630" width="400" height="74" rx="8" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<circle cx="62" cy="667" r="18" fill="#1d4ed8"/><text x="62" y="673" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">6</text>
+<text x="92" y="660" font-size="15" font-weight="700" fill="#111827">Assinaturas</text>
+<text x="92" y="684" font-size="13" fill="#4b5563">PET: supervisor de entrada e vigia; PT: quem aprova</text>
+<line x1="430" y1="667" x2="470" y2="667" stroke="#15803d" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="470" y="638" width="470" height="58" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="484" y="662" font-size="14" fill="#111827">PET-0412 assinada por Rafael e Marcos às 07h30</text>
+<line x1="230" y1="708" x2="230" y2="726" stroke="#9ca3af" stroke-width="3"/>
+<rect x="30" y="726" width="400" height="44" rx="22" fill="#15803d"/><text x="230" y="754" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">Liberada, com prazo de validade</text>
+<text x="30" y="796" font-size="13" fill="#4b5563">Vermelho: o portão parou o pedido. Laranja: o pedido ficou aguardando. Verde: passou. Nenhum portão tem botão "liberar mesmo assim";</text>
+<text x="30" y="816" font-size="13" fill="#4b5563">corrigir um cadastro errado é outra ação, com motivo e trilha. Empresa, pessoas, datas e regras inventadas; não é procedimento de segurança.</text>
+<text x="30" y="836" font-size="13" fill="#4b5563">Datas conferidas em Python. Ilustração original Torno, 2026.</text>
+</svg>
