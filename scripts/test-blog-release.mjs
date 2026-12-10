@@ -137,6 +137,7 @@ const expected = [
   ['torno-artigo-pt-20261209-gestao-energia-industria', '/blog/gestao-energia-industria-demanda-fatura-sistema-aceite/', '63ce984d568cc74415d83cc78474ab68005274c76f2a13ed7c611eb48b41cbab', ['torno-energia-curva-carga-dia.svg', 'torno-energia-fatura-conferida.svg', 'torno-energia-rateio-centros.svg']],
   ['torno-artigo-pt-20261210-permissao-trabalho', '/blog/permissao-trabalho-pt-risco-sistema-aceite/', '1a9fabc9d036ad6c9d9e9ee6eb13a9bd49e0d9f08bfe3f4784899e3ac472ca80', ['torno-pt-linha-tempo-turno.svg', 'torno-pt-matriz-conflitos.svg', 'torno-pt-portoes-prerequisitos.svg']],
   ['torno-artigo-pt-20261210-portal-b2b-pedidos', '/blog/portal-b2b-pedidos-clientes-sistema-aceite/', 'fcc9d2985d08ae4d627acdb654fdcdae397f6c6e8c43499607866018b573c103', ['torno-b2b-linha-pedido-erp.svg', 'torno-b2b-matriz-papeis-cliente.svg', 'torno-b2b-tela-carrinho.svg']],
+  ['torno-artigo-pt-20261210-admissao-funcionarios', '/blog/admissao-funcionarios-esocial-sistema-aceite/', '41f260e46b3bfacc030efd3000e99910909d2e6f6bb814e8395e8dba5bee9e3d', ['torno-admissao-quadro-etapas.svg', 'torno-admissao-gantt-prazo.svg', 'torno-admissao-ficha-pedir-nao-pedir.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));
