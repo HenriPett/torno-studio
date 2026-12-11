@@ -3756,6 +3756,36 @@
           "sha256": "8bb31af7b0316f1946a50317c14eb7cc0dbccc6da04f796a4650f436a6a38339"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261211-controle-orcamentario",
+      "intentId": "buyer-budget-control-cost-center-committed-actual-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/controle-orcamentario-orcado-realizado-centro-custo-sistema-aceite/",
+      "contentRevision": "42e252a9839b804034b6714bbef6837d3fbd1ccd9279b9dc061fd3f51329f981",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-11T15:26:38Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-11T15:25:54Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — meio-dia\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-11-1200-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-11T15:25:54Z; correções: forecast F1 do exemplo coerente com a requisição RC 5.530 (138.000), generalizações sem fonte reescritas como hipótese ou recomendação, frases que sugeriam experiência própria neutralizadas, COSO rotulado como referência e não norma, SAP Learning rotulado como material de treinamento do fornecedor, limites das reproduções não oficiais do CPC 00 (R2) e da Lei 6.404 declarados. Revisão final independente registrada em ROTINA-2026-12-11-1200-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer contábil, fiscal ou jurídico; sem recomendar software, plataforma nem fornecedor; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-orcamento-verba-cascata.svg",
+          "sha256": "6228d7862fdaccef86d47db5610a462cdaf7061fb0a2703d70f05d71a91651b1"
+        },
+        {
+          "path": "torno-orcamento-verba-termometro.svg",
+          "sha256": "de6752991857ac20a53171fd37545b789087820bd959e4d1d3bcaea4e0c3bf37"
+        },
+        {
+          "path": "torno-orcamento-virada-ano.svg",
+          "sha256": "fd0a00781adf4c0190ceb58496aaecd11759a3c6293650e86405bb04583e3fb1"
+        }
+      ]
     }
   ]
 }
