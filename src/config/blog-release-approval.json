@@ -3786,6 +3786,36 @@
           "sha256": "fd0a00781adf4c0190ceb58496aaecd11759a3c6293650e86405bb04583e3fb1"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261211-fds-produtos-quimicos",
+      "intentId": "buyer-sds-chemical-safety-data-sheet-management-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/fds-fispq-produtos-quimicos-gestao-sistema-aceite/",
+      "contentRevision": "45b9ba5caae6afac74d313925c7bf0de3821a1abf7d613703ca57f0f0f2381a7",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-11T21:27:05Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-11T21:25:58Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-11-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-11T21:25:58Z; correções: item da NR-26 sobre classificação corrigido para 26.4.1.1 e elementos do 26.4.2.2 restritos a produto perigoso, Decreto 10.088/2019 citado pela publicação original na Câmara (Decreto 2.657/1998 revogado e consolidado), fonte acrescentada para a NBR 16725, generalizações sem fonte reescritas como possibilidade ou recomendação, frase com tom de garantia neutralizada, classificação INTERPRETAÇÃO trocada por HIPÓTESE, created_at corrigido. Revisão final independente registrada em ROTINA-2026-12-11-1800-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico, técnico de segurança ou de higiene ocupacional; sem recomendar software, plataforma nem fornecedor; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-fds-ciclo-revisao.svg",
+          "sha256": "885740be8077518b1f211f9cc8e70126fd4736ee5410096c59f9df08625555a1"
+        },
+        {
+          "path": "torno-fds-planta-locais.svg",
+          "sha256": "b25f64515043a8934e4df663edfd07fdc6eeb35ff5b324ed5cb5b47052daeec7"
+        },
+        {
+          "path": "torno-fds-tablet-ponto-uso.svg",
+          "sha256": "c6a3172d358c536cac717a63ff3aa9fa12059668ca92a3093c2249eab29deb69"
+        }
+      ]
     }
   ]
 }

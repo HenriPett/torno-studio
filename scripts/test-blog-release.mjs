@@ -140,6 +140,7 @@ const expected = [
   ['torno-artigo-pt-20261210-admissao-funcionarios', '/blog/admissao-funcionarios-esocial-sistema-aceite/', '41f260e46b3bfacc030efd3000e99910909d2e6f6bb814e8395e8dba5bee9e3d', ['torno-admissao-quadro-etapas.svg', 'torno-admissao-gantt-prazo.svg', 'torno-admissao-ficha-pedir-nao-pedir.svg']],
   ['torno-artigo-pt-20261211-certificado-qualidade-lote', '/blog/certificado-qualidade-lote-cliente-sistema-aceite/', '9bcf0842a24d4a49eacb17402e70c9c8f1b4a8946a8e2c7f4bbde86ab494218d', ['torno-certificado-venn-origem.svg', 'torno-certificado-faixas-cliente.svg', 'torno-certificado-revisao-diff.svg']],
   ['torno-artigo-pt-20261211-controle-orcamentario', '/blog/controle-orcamentario-orcado-realizado-centro-custo-sistema-aceite/', '42e252a9839b804034b6714bbef6837d3fbd1ccd9279b9dc061fd3f51329f981', ['torno-orcamento-verba-termometro.svg', 'torno-orcamento-verba-cascata.svg', 'torno-orcamento-virada-ano.svg']],
+  ['torno-artigo-pt-20261211-fds-produtos-quimicos', '/blog/fds-fispq-produtos-quimicos-gestao-sistema-aceite/', '45b9ba5caae6afac74d313925c7bf0de3821a1abf7d613703ca57f0f0f2381a7', ['torno-fds-planta-locais.svg', 'torno-fds-ciclo-revisao.svg', 'torno-fds-tablet-ponto-uso.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));
