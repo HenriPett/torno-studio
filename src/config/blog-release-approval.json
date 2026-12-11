@@ -3726,6 +3726,36 @@
           "sha256": "cf3c2227dfd4afbab88363317e2b7c9e65898a6ef47b5f56897745d7394cc509"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261211-certificado-qualidade-lote",
+      "intentId": "buyer-batch-quality-certificate-coa-issuance-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/certificado-qualidade-lote-cliente-sistema-aceite/",
+      "contentRevision": "9bcf0842a24d4a49eacb17402e70c9c8f1b4a8946a8e2c7f4bbde86ab494218d",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-11T11:42:28Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-11T11:36:08Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-11-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-11T11:36:08Z; correções: tipo 3.2 da EN 10204 com o representante do fabricante independente do departamento de fabricação, vigência e alteração da RDC 658/2022 (RDC 972/2025 só no art. 372) com limite declarado, verificação do espectrômetro semanal para o exemplo fechar, aprovação da especificação do cliente coerente com a matriz de permissões, regra do carbono sem arredondar, projeto de revisão da EN 10204 no DIN sem data. ISO 9001:2026 publicada; texto das cláusulas não conferido (declarado). Revisão final independente registrada em ROTINA-2026-12-11-0815-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer técnico, regulatório ou jurídico; sem recomendar software, plataforma nem fornecedor; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-certificado-faixas-cliente.svg",
+          "sha256": "baa852e17a59edf2a327a7fae66545a415cec0bb2632396ca688bbbd1b6c3708"
+        },
+        {
+          "path": "torno-certificado-revisao-diff.svg",
+          "sha256": "efb249cbf55773d82fad858cadb3e3691701ab55da9288bc196f610b66e6f2fa"
+        },
+        {
+          "path": "torno-certificado-venn-origem.svg",
+          "sha256": "8bb31af7b0316f1946a50317c14eb7cc0dbccc6da04f796a4650f436a6a38339"
+        }
+      ]
     }
   ]
 }
