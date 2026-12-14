@@ -3816,6 +3816,36 @@
           "sha256": "c6a3172d358c536cac717a63ff3aa9fa12059668ca92a3093c2249eab29deb69"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261214-boletim-medicao-servicos",
+      "intentId": "buyer-service-contract-measurement-bulletin-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/boletim-medicao-servicos-terceiros-sistema-aceite/",
+      "contentRevision": "bfcf286cdab353d8a7f117036bd5a3c6627f4912b26adfc66d22d850810ccc08",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-14T12:02:01Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-14T11:43:12Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-14-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-14T11:43:12Z; correções: referência a empresa real (FAQ de fornecedores) retirada, art. 140, I, b da Lei 14.133 na redação reproduzida pelo TCU, caput do art. 614 do Código Civil corrigido (reprodução privada, declarado), IN RFB 2.289/2025 acrescenta parágrafo único ao art. 167, arts. 110 em diante da IN RFB 2.110/2022 não lidos no texto oficial (declarado, só fonte secundária rotulada), frase sem fonte sobre IR/CSLL/PIS/Cofins retirada, exemplo de glosa por quantidade corrigido, cortes de repetição. Revisão final independente (agente Claude opus, não redigiu nem revisou antes): GO às 2026-12-14T12:01:11Z; três sugestões de redação aplicadas pelo integrador depois do GO. Registro em ROTINA-2026-12-14-0815-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico, tributário, contábil ou trabalhista; sem recomendar software, plataforma nem fornecedor; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-medicao-fita-valores.svg",
+          "sha256": "01fc1898a83704f461774fd453a2cda7a903eb154f57dc8703b1ff4264a610f0"
+        },
+        {
+          "path": "torno-medicao-saldo-colunas.svg",
+          "sha256": "c3ed5fd2a5c8d97721622b41c1574926ec5181356e56aa01a88673b95c56d00d"
+        },
+        {
+          "path": "torno-medicao-tela-boletim.svg",
+          "sha256": "d157ee5918bb0fbbd58746af815b748b8bb7c5c85a86cea007d4cf92c9ae521d"
+        }
+      ]
     }
   ]
 }
