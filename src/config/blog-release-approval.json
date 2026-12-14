@@ -3846,6 +3846,36 @@
           "sha256": "d157ee5918bb0fbbd58746af815b748b8bb7c5c85a86cea007d4cf92c9ae521d"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261214-licencas-ambientais-condicionantes",
+      "intentId": "buyer-environmental-license-conditions-deadlines-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/licencas-ambientais-condicionantes-prazos-sistema-aceite/",
+      "contentRevision": "973359c303bd4e87c287e547b69991de29be4621e98ee2a509a1dd0da09e677e",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-14T15:34:43Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-14T15:27:54Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — meio-dia\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-14-1200-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-14T15:27:54Z; correções: decisão do STF na ADI 4757 descrita por fonte secundária rotulada (acórdão não lido), art. 7º, § 4º, da Lei 15.190/2025 com os incisos da declaração de renovação, âncora do link de datas ajustada, sobreposições em duas figuras corrigidas. Revisão final independente (agente Claude opus, não redigiu nem revisou antes): ver ROTINA-2026-12-14-1200-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico ou ambiental; sem recomendar software, consultoria nem órgão; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-licencas-calendario-obrigacoes.svg",
+          "sha256": "7abd12b4edd7c4f27b1d1d3f62d8866ce088418fee6d75211d8c5b6bacc41f29"
+        },
+        {
+          "path": "torno-licencas-ficha-condicionantes.svg",
+          "sha256": "ca70861192b3ee42a12dbd4a7ec45c15de4179b3d6004900c3de5d7f029e245e"
+        },
+        {
+          "path": "torno-licencas-linha-tempo-renovacao.svg",
+          "sha256": "cd9013fd57aac1c679613b5edb6f4bcf8fed9f7d7053764c6ca1a505bf73d6e8"
+        }
+      ]
     }
   ]
 }
