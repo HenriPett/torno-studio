@@ -3876,6 +3876,36 @@
           "sha256": "cd9013fd57aac1c679613b5edb6f4bcf8fed9f7d7053764c6ca1a505bf73d6e8"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261214-auditoria-interna-qualidade",
+      "intentId": "buyer-internal-audit-program-findings-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/auditoria-interna-iso-9001-programa-constatacoes-sistema-aceite/",
+      "contentRevision": "bdffb6bc19fa937590f8a7c9a6b2a8c523eb12d9fcd3b366baa66201227eb6d3",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-14T21:31:34Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-14T21:24:22Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-14-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-14T21:24:22Z; correções: texto comum do item 9.2 (Anexo SL de 2018) separado do acréscimo da edição de 2015, risco da Manutenção Leste coerente com a regra do programa (texto, alt e figura), transição da ISO 9001:2026 com a divergência DNV × DQS, ISO 45001 em revisão, página da SAP e Advisera rotuladas como fornecedor, escala maior/menor separada da severidade da RNC. Revisão final independente (agente Claude opus, não redigiu nem revisou antes): GO às 2026-12-14T21:30:34Z, sem bloqueantes; ver ROTINA-2026-12-14-1800-claude.md.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer de certificação nem interpretação oficial de norma; sem recomendar software, consultoria nem organismo; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-auditoria-fluxo-constatacoes.svg",
+          "sha256": "0b85c83913f400f0907420b29d036f38ef95f48067f3f15f1bbad0e73b629170"
+        },
+        {
+          "path": "torno-auditoria-mapa-programa.svg",
+          "sha256": "b74336f069b58f56ffe773e184ab5b020bb582aa5ccf03468f4b60610890c937"
+        },
+        {
+          "path": "torno-auditoria-prancheta-evidencias.svg",
+          "sha256": "12e722fa428da0944e01a060482af3121f5e573a5f6df6b9eaf4fa4c44024a4a"
+        }
+      ]
     }
   ]
 }

@@ -143,6 +143,7 @@ const expected = [
   ['torno-artigo-pt-20261211-fds-produtos-quimicos', '/blog/fds-fispq-produtos-quimicos-gestao-sistema-aceite/', '45b9ba5caae6afac74d313925c7bf0de3821a1abf7d613703ca57f0f0f2381a7', ['torno-fds-planta-locais.svg', 'torno-fds-ciclo-revisao.svg', 'torno-fds-tablet-ponto-uso.svg']],
   ['torno-artigo-pt-20261214-boletim-medicao-servicos', '/blog/boletim-medicao-servicos-terceiros-sistema-aceite/', 'bfcf286cdab353d8a7f117036bd5a3c6627f4912b26adfc66d22d850810ccc08', ['torno-medicao-tela-boletim.svg', 'torno-medicao-saldo-colunas.svg', 'torno-medicao-fita-valores.svg']],
   ['torno-artigo-pt-20261214-licencas-ambientais-condicionantes', '/blog/licencas-ambientais-condicionantes-prazos-sistema-aceite/', '973359c303bd4e87c287e547b69991de29be4621e98ee2a509a1dd0da09e677e', ['torno-licencas-ficha-condicionantes.svg', 'torno-licencas-linha-tempo-renovacao.svg', 'torno-licencas-calendario-obrigacoes.svg']],
+  ['torno-artigo-pt-20261214-auditoria-interna-qualidade', '/blog/auditoria-interna-iso-9001-programa-constatacoes-sistema-aceite/', 'bdffb6bc19fa937590f8a7c9a6b2a8c523eb12d9fcd3b366baa66201227eb6d3', ['torno-auditoria-mapa-programa.svg', 'torno-auditoria-prancheta-evidencias.svg', 'torno-auditoria-fluxo-constatacoes.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));
