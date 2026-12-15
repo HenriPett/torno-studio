@@ -3966,6 +3966,36 @@
           "sha256": "b3f745380199dc7511d43a14f206f2dd04f9d19c1555d0fd8e27b8733cb84b34"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261215-nr13-caldeiras-vasos-pressao",
+      "intentId": "buyer-nr13-boiler-pressure-vessel-inspection-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/nr13-caldeiras-vasos-pressao-inspecao-sistema-aceite/",
+      "contentRevision": "025f7e459ff299316c570e88135310e72d723f047782ac239f758f34e08421cb",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-15T21:34:42Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-15T21:27:27Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-15-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-15T21:27:27Z; correções: página da NR-13 no MTE e texto consolidado (última alteração Portaria MTP 4.219/2022) citados; linha de vapor trocada por linha de gás natural (tubulações de vapor fora do campo da NR-13, 13.2.2 q); citações literais de 13.5.4.11, 13.3.6 e 13.4.1.5; prazo de tubulações (13.6.2.2 e 13.6.2.2.1); coerência dos alertas com a data de carga do sistema; título e marca da régua; faixa de alerta de 90 dias; frases que atribuíam ações ao autor. Revisão final independente (agente Claude opus, não redigiu nem revisou antes): NO-GO às 2026-12-15T21:33:37Z por postergação incompleta (13.3.1.1 e 13.3.1.1.1: medidas de contingência, PLH ou grupo multidisciplinar, comunicação ao sindicato); correção aplicada pelo integrador com duas sugestões (pressão de operação; página do MTE ainda lista o nr-13.pdf antigo) e GO final às 2026-12-15T21:34:29Z.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico, de engenharia nem de SST para caso concreto; sem recomendar software, plataforma, organismo de inspeção nem fornecedor; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-nr13-funil-recomendacoes.svg",
+          "sha256": "11d27bc9718dbd09adc5cafcf320913cddd433605ecb4d141abc877cc900900c"
+        },
+        {
+          "path": "torno-nr13-placa-anotada.svg",
+          "sha256": "1a94d3d055e5e5983e9d7f82a618f22fc38829034031b3906ea8eec76ed6a242"
+        },
+        {
+          "path": "torno-nr13-regua-prazos.svg",
+          "sha256": "09c0c8e7aba39c06b6c63fa41c3ff5f658cbd2a34697a2e2ff68f50f7f2dc14c"
+        }
+      ]
     }
   ]
 }
