@@ -3936,6 +3936,36 @@
           "sha256": "cffc7b26f3d348dd94d4f46ae7c22b8823fde2903dc163b3696edd3dffbab358"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261215-acidente-trabalho-cat",
+      "intentId": "buyer-work-accident-cat-s2210-investigation-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/acidente-trabalho-cat-s2210-investigacao-sistema-aceite/",
+      "contentRevision": "fa938087900845aff9c88f3eabe9db5a5f1af5012cfeb520ecb313d4160bdade",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-15T15:34:01Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-15T15:26:31Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — meio-dia\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-15-1200-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-15T15:26:31Z; correções: citação literal da Senior (\"ainda que não haja afastamento\"), art. 1º da Portaria SEPRT/ME 4.334/2021 conforme o texto e divergência entre cópias declarada, página do eSocial descrita como \"versões mais recentes\", citação do manual de Goiás, título da carta de serviço gov.br, coerência de encerramento e da ação A1, traçado do SVG de estados. Revisão final independente (agente Claude opus, não redigiu nem revisou antes): GO às 2026-12-15T15:33:05Z sem bloqueantes; cinco sugestões de redação aplicadas pelo integrador depois do GO (generalização retirada, NBR 14280, CAT do terceirizado com ressalva, limitação da NR-01 no corpo, permissão do dono de ação).",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico nem de SST para caso concreto; sem recomendar software, plataforma nem fornecedor (Senior citada como documentação de fornecedor); sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-acidente-arvore-causas.svg",
+          "sha256": "625f841a0210418b373592579d5c9eea6fecc1ae5a089cba18165693b7394ae2"
+        },
+        {
+          "path": "torno-acidente-cartao-relogio.svg",
+          "sha256": "2f340645713cf27c6c212f4f5c8410236180935f4517435876e1913e3968e87b"
+        },
+        {
+          "path": "torno-acidente-quadro-estados.svg",
+          "sha256": "b3f745380199dc7511d43a14f206f2dd04f9d19c1555d0fd8e27b8733cb84b34"
+        }
+      ]
     }
   ]
 }
