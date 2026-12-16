@@ -4026,6 +4026,36 @@
           "sha256": "66eac7b327907d32c50cd58fa8d3bbeae50c8b91fa540ce1a0478cf2e8f73240"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261216-duimp-importacao",
+      "intentId": "buyer-duimp-import-declaration-system-integration-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/duimp-importacao-catalogo-produtos-sistema-aceite/",
+      "contentRevision": "da7f4fe35587ab544254beb97b20334cb7b6d33a7781d6b473a3589930d1aa90",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-16T15:40:38Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-16T15:29:40Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — meio-dia\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-16-1200-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-16T15:29:40Z; correções: desligamento da DI e da DSI confirmado pelo comunicado Siscomex nº 113/2026 (10/12/2026, só o resumo da lista lido), Siafi com ligamento na Duimp em 06/12/2026, página de atributos NPI datada corretamente (15/04/2025, arquivos de 31/07/2026) e ambiente de treinamento, comunicado nº 018/2026 no contexto do desembaraço sobre águas, Role-Type por perfil, reativação por nova versão (resposta 42), legenda de cores da matriz de prontidão. Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-16T15:37:21Z com um bloqueante corrigido (país de origem obrigatório com fabricante conhecido ou desconhecido, manual do catálogo v17, 3.2.1.3); uma sugestão aplicada pelo integrador depois do GO (LPCO aparece pelo CNPJ e pela NCM e coincide em código e versão do produto); approvedAt gravado depois do GO final.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer aduaneiro, tributário ou jurídico; sem recomendar software, despachante nem fornecedor; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-duimp-mapa-dependencias.svg",
+          "sha256": "393adad317f631f7af9b556234b78403540766c1539869fa1831ba9fcd43a7be"
+        },
+        {
+          "path": "torno-duimp-matriz-prontidao.svg",
+          "sha256": "ace2672aee2ea4b7aa777cd1c07da13909f66ed0bf3e333f793ccd2ae866552e"
+        },
+        {
+          "path": "torno-duimp-sequencia-portal.svg",
+          "sha256": "cde2e90693255169376625a5d74974584c56010d44d9a970c88921963be4ac6f"
+        }
+      ]
     }
   ]
 }

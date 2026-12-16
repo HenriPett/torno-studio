@@ -148,6 +148,7 @@ const expected = [
   ['torno-artigo-pt-20261215-acidente-trabalho-cat', '/blog/acidente-trabalho-cat-s2210-investigacao-sistema-aceite/', 'fa938087900845aff9c88f3eabe9db5a5f1af5012cfeb520ecb313d4160bdade', ['torno-acidente-cartao-relogio.svg', 'torno-acidente-quadro-estados.svg', 'torno-acidente-arvore-causas.svg']],
   ['torno-artigo-pt-20261215-nr13-caldeiras-vasos-pressao', '/blog/nr13-caldeiras-vasos-pressao-inspecao-sistema-aceite/', '025f7e459ff299316c570e88135310e72d723f047782ac239f758f34e08421cb', ['torno-nr13-placa-anotada.svg', 'torno-nr13-regua-prazos.svg', 'torno-nr13-funil-recomendacoes.svg']],
   ['torno-artigo-pt-20261216-efd-reinf-retencoes', '/blog/efd-reinf-retencoes-servicos-tomados-sistema-aceite/', 'c94f38226f83d5cf501c8e28419b434e4b58e372aa28d08cccda43fd4fa4d87b', ['torno-reinf-anatomia-nota.svg', 'torno-reinf-trilho-eventos.svg', 'torno-reinf-arvore-retencoes.svg']],
+  ['torno-artigo-pt-20261216-duimp-importacao', '/blog/duimp-importacao-catalogo-produtos-sistema-aceite/', 'da7f4fe35587ab544254beb97b20334cb7b6d33a7781d6b473a3589930d1aa90', ['torno-duimp-mapa-dependencias.svg', 'torno-duimp-sequencia-portal.svg', 'torno-duimp-matriz-prontidao.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));
