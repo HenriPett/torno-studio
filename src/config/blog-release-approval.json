@@ -1167,15 +1167,15 @@
       "intentId": "buyer-ai-agent-erp-action-permissions-pt",
       "locale": "pt-BR",
       "path": "/blog/agente-ia-erp-permissoes-acoes/",
-      "contentRevision": "bd62a4a62797602e5f4da6abb615b1856789ef16087f3f738c1954d78bc5af0d",
-      "approvedBy": "Integrador editorial (autorização do usuário para publicar)",
-      "approvedAt": "2026-10-30T15:07:46Z",
-      "reviewedBy": "Revisor factual independente do autor (agente Codex)",
-      "reviewedAt": "2026-10-30T15:07:46Z",
+      "contentRevision": "17651af05c4068de5bd19ee6a79d7f83bbc8ce70cb472b85b14577cfac3f7cfe",
+      "approvedBy": "Henrique (decisão de 16/12/2026: reescrever e apontar a canônica para a Monjo; publicação depende do sim no merge)",
+      "approvedAt": "2026-12-16T17:09:29Z",
+      "reviewedBy": "Dev Monjo (conferência técnica; QA pendente)",
+      "reviewedAt": "2026-12-16T17:09:29Z",
       "authorizationEvidence": {
-        "userAuthorization": "Instrução vigente da automação para edição de 30/10/2026, 12h America/Sao_Paulo: commits editoriais e push na main dos dois projetos autorizados após revisão independente.",
-        "review": "Revisão factual, editorial e visual independente do autor GO dos bytes finais de Markdown e dois SVGs em 2026-10-30; diff integrado e testes sujeitos ao gate final antes do push.",
-        "scope": "Somente artigo, dois SVGs e metadados editoriais necessários; sem autoria, revisão ou aprovação pessoal atribuída a Henrique."
+        "userAuthorization": "Decisão do Henrique de 16/12/2026 (seo-blog-1612): reescrever o artigo e apontar a canônica para usemonjo.com. O merge ainda precisa do sim dele.",
+        "review": "Texto igual à versão reescrita para a Monjo (seo-blog-1612), com links e CTA da Torno; conferência técnica por build e teste do blog. Revisão de QA ainda pendente; a revisão anterior não vale para este texto.",
+        "scope": "Somente o texto do artigo e a canônica; SVGs inalterados; sem revisão pessoal atribuída a Henrique."
       },
       "assets": [
         {
@@ -1297,15 +1297,15 @@
       "intentId": "buyer-ocr-pdf-data-review-acceptance-pt",
       "locale": "pt-BR",
       "path": "/blog/ocr-pdf-sistema-revisao-dados-aceite/",
-      "contentRevision": "921f4ca3343ebfbc6facc11869be8fed7d8ca026e2233e8fa8c7a47c2c12d171",
-      "approvedBy": "Integrador editorial (autorização do usuário para publicar)",
-      "approvedAt": "2026-11-03T11:30:00Z",
-      "reviewedBy": "Revisor factual independente do autor (agente Codex)",
-      "reviewedAt": "2026-11-03T11:30:00Z",
+      "contentRevision": "bf5007ff39b08b2b3efebd065ddd28c5259015048da2a3984ecce4cb9dac10ef",
+      "approvedBy": "Henrique (decisão de 16/12/2026: reescrever e apontar a canônica para a Monjo; publicação depende do sim no merge)",
+      "approvedAt": "2026-12-16T17:09:29Z",
+      "reviewedBy": "Dev Monjo (conferência técnica; QA pendente)",
+      "reviewedAt": "2026-12-16T17:09:29Z",
       "authorizationEvidence": {
-        "userAuthorization": "Rotina editorial de 03/11/2026, 08h15 America/Sao_Paulo: commits editoriais e push na main autorizados após revisão independente.",
-        "review": "Revisão factual e editorial independente GO após ajuste de alt; imagens e diff final sujeitos à revisão antes do push.",
-        "scope": "Somente artigo, dois SVGs e metadados editoriais; sem autoria, revisão ou aprovação pessoal atribuída a Henrique."
+        "userAuthorization": "Decisão do Henrique de 16/12/2026 (seo-blog-1612): reescrever o artigo e apontar a canônica para usemonjo.com. O merge ainda precisa do sim dele.",
+        "review": "Texto igual à versão reescrita para a Monjo (seo-blog-1612), com links e CTA da Torno; conferência técnica por build e teste do blog. Revisão de QA ainda pendente; a revisão anterior não vale para este texto.",
+        "scope": "Somente o texto do artigo e a canônica; SVGs inalterados; sem revisão pessoal atribuída a Henrique."
       },
       "assets": [
         {
@@ -2036,15 +2036,15 @@
       "intentId": "buyer-internal-documents-ai-assistant-rag-evaluation-acceptance-pt",
       "locale": "pt-BR",
       "path": "/blog/assistente-ia-documentos-internos-testar-respostas/",
-      "contentRevision": "4182729c32fb08e9363882de5a7d364881711be153264b98e72c867cb1400d67",
-      "approvedBy": "Integrador editorial (autorização do usuário)",
-      "approvedAt": "2026-11-13T11:41:30Z",
-      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
-      "reviewedAt": "2026-11-13T11:35:33Z",
+      "contentRevision": "e0ecafc131296a33929355cbd5a6bfb3a92e088d963b8df4f9dce2e43bd60813",
+      "approvedBy": "Henrique (decisão de 16/12/2026: reescrever e apontar a canônica para a Monjo; publicação depende do sim no merge)",
+      "approvedAt": "2026-12-16T17:09:29Z",
+      "reviewedBy": "Dev Monjo (conferência técnica; QA pendente)",
+      "reviewedAt": "2026-12-16T17:09:29Z",
       "authorizationEvidence": {
-        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main) e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-11-13-0815-claude.",
-        "review": "Revisão factual independente (agente Claude opus, não redator) NO-GO às 2026-11-13T11:35:33Z por dois pontos — classificação dos problemas atribuída ao NIST AI 600-1, que só define confabulation, e campos de aprovação preenchidos antes da revisão — corrigidos (texto pelo autor; manifesto pelo integrador), com sugestões aplicadas (superlativos suavizados, rev. C fora de resposta operacional, meta de fidelidade 30/30, nota da figura 2, referência ISO 62085, currículo como envenenamento de dados no OWASP, repetições cortadas, 17 critérios); correções conferidas pelo integrador; diff final sujeito a revisão final independente. Fontes abertas em 13/11/2026: arXiv 2005.11401 (Lewis et al., RAG); NIST AI 600-1 (Generative AI Profile, 26/07/2024) e notícia do lançamento do AI RMF 1.0 (26/01/2023); OWASP Top 10 for LLM Applications 2025 — lista, LLM01:2025 Prompt Injection e LLM08:2025 Vector and Embedding Weaknesses; Anthropic, documentação de Citations; Microsoft Learn, avaliadores de RAG da Microsoft Foundry (02/06/2026); ISO, página da ISO 9001:2015 e \"ISO 9001 explained\" (texto da cláusula de informação documentada não disponível na fonte pública); Lei 13.709/2018 no texto da publicação original no Senado. Não abriram: página principal do AI RMF no nist.gov (ferramenta recusou o endereço); texto da ISO 9001 (não público). Sem revisão pessoal atribuída a Henrique; não é parecer jurídico.",
-        "scope": "Somente artigo, dois SVGs, registros e metadados editoriais; sem revisão pessoal atribuída a Henrique; não recomenda modelo, ferramenta nem fornecedor; não é parecer jurídico."
+        "userAuthorization": "Decisão do Henrique de 16/12/2026 (seo-blog-1612): reescrever o artigo e apontar a canônica para usemonjo.com. O merge ainda precisa do sim dele.",
+        "review": "Texto igual à versão reescrita para a Monjo (seo-blog-1612), com links e CTA da Torno; conferência técnica por build e teste do blog. Revisão de QA ainda pendente; a revisão anterior não vale para este texto.",
+        "scope": "Somente o texto do artigo e a canônica; SVGs inalterados; sem revisão pessoal atribuída a Henrique."
       },
       "assets": [
         {
@@ -2930,15 +2930,15 @@
       "intentId": "buyer-document-control-quality-system-acceptance-pt",
       "locale": "pt-BR",
       "path": "/blog/controle-documentos-qualidade-lista-mestra-sistema-aceite/",
-      "contentRevision": "d6d256d35cab29d954208e975edc251e3445c5f01b3184a33988dcc24532d8fe",
-      "approvedBy": "Integrador editorial (autorização do usuário)",
-      "approvedAt": "2026-11-27T15:31:38Z",
-      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
-      "reviewedAt": "2026-11-27T15:31:00Z",
+      "contentRevision": "3a3df85ccc4265ee7117713cd296de11988e129e8b2ef074059dfc19874d2cce",
+      "approvedBy": "Henrique (decisão de 16/12/2026: reescrever e apontar a canônica para a Monjo; publicação depende do sim no merge)",
+      "approvedAt": "2026-12-16T17:09:29Z",
+      "reviewedBy": "Dev Monjo (conferência técnica; QA pendente)",
+      "reviewedAt": "2026-12-16T17:09:29Z",
       "authorizationEvidence": {
-        "userAuthorization": "Rotina agendada \"Blogs SEO — meio-dia\" de Henrique (escopo: commit e push editorial na main) e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-11-27-1200-claude.",
-        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-11-27T15:31Z; correções: data da situação do gaveteiro para 07/12/2026 (guarda da rev. 01 só existe após a distribuição do lote em 04/12); folha devolvida em 02/12 sem data de guarda ainda desconhecida; dado de saúde na LGPD remetido aos arts. 5º, II e 11; guia de informação documentada descrito como atribuído ao ISO/TC 176/SC2 (cópia IAQG sem o nome do comitê); alts enxugados e coerentes com as legendas. Fontes (páginas da ISO e edição 2026, reproduções da cláusula 7.5, RDC 665/2022, RDC 658/2022, MP 2.200-2, Lei 14.063/2020, Decreto 10.278/2020, LGPD) reabertas; datas do exemplo refeitas em Python. Revisão final independente: ver registro ROTINA-2026-11-27-1200-claude.md. Sem revisão pessoal atribuída a Henrique.",
-        "scope": "Somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; não recomenda software de GED, de gestão da qualidade nem de assinatura; não é parecer de certificação nem regulatório; ISO 9001 só pelo que é público (páginas da ISO, guia do ISO/TC 176/SC2, reprodução de terceiro); RDCs 665/2022 e 658/2022 como exemplos regulados; sem revisão pessoal atribuída a Henrique."
+        "userAuthorization": "Decisão do Henrique de 16/12/2026 (seo-blog-1612): reescrever o artigo e apontar a canônica para usemonjo.com. O merge ainda precisa do sim dele.",
+        "review": "Texto igual à versão reescrita para a Monjo (seo-blog-1612), com links e CTA da Torno; conferência técnica por build e teste do blog. Revisão de QA ainda pendente; a revisão anterior não vale para este texto.",
+        "scope": "Somente o texto do artigo e a canônica; SVGs inalterados; sem revisão pessoal atribuída a Henrique."
       },
       "assets": [
         {

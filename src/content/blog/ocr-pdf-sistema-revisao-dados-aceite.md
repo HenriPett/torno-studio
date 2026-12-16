@@ -20,12 +20,12 @@ not_scope: Interpretação fiscal ou jurídica, reconhecimento perfeito, process
 author_name: Henrique Pett
 author_basis: Henrique Pett
 created_at: '2026-11-03T11:26:08Z'
-reviewer: Revisor factual independente (agente Codex)
-reviewed_at: '2026-11-03T11:30:00Z'
+reviewer: 'Dev Monjo (conferência técnica; QA pendente)'
+reviewed_at: '2026-12-16T17:09:29Z'
 verified_at: '2026-11-03T11:30:00Z'
-release_approved_by: Integrador editorial (autorização do usuário)
-release_approved_at: '2026-11-03T11:30:00Z'
-release_approval_evidence: Revisão independente factual e editorial concluída; autorização de publicação editorial do usuário, sujeita a revisão visual final.
+release_approved_by: 'Henrique (decisão de 16/12/2026: reescrever e apontar a canônica para a Monjo; publicação depende do sim no merge)'
+release_approved_at: '2026-12-16T17:09:29Z'
+release_approval_evidence: 'Texto igual à versão reescrita para a Monjo (seo-blog-1612), com links e CTA da Torno; conferência técnica por build e teste do blog. Revisão de QA ainda pendente; a revisão anterior não vale para este texto.'
 first_published_at: null
 last_substantive_update_at: null
 evidence_of_publication: null
@@ -33,6 +33,8 @@ indexation_observation: null
 translation_of: null
 translation_status: Sem versão EN.
 internal_links:
+- path: https://tornostudio.com/blog/assistente-ia-documentos-internos-testar-respostas/
+  reason: 'Próximo passo depois dos dados em ordem: testar o assistente que responde sobre eles.'
 - path: https://tornostudio.com/blog/anexos-sistema-envio-consulta-arquivos/
   reason: Distingue guardar o arquivo de interpretar os dados nele contidos.
 - path: https://tornostudio.com/blog/importacao-planilhas-sistema-tratar-erros/
@@ -79,7 +81,7 @@ Defina também o que acontece com um arquivo protegido por senha, ilegível, inc
 
 *O documento ilustrativo mostra que campos de uma mesma página podem pedir tratamentos diferentes. Não representa um pedido real nem resultado de ferramenta. Ilustração original Torno Studio, 2026.*
 
-## Texto encontrado não é campo validado
+## O texto lido já pode ir para o cadastro?
 
 Se um serviço lê “1.800”, o sistema ainda precisa saber se aquilo é quantidade, preço ou número do pedido. Mesmo quando um extrator retorna “valor total”, compare o dado com o contexto necessário: formato, campo obrigatório, fornecedor cadastrado e relação entre itens e total, conforme as regras escolhidas para a operação.
 
@@ -87,11 +89,11 @@ O [Google Document AI descreve pontuações de confiança para entidades extraí
 
 Escreva o destino de cada resultado: **aceito após validação**, **aguardando revisão** ou **não processado**. Escolha quem revisa, o que essa pessoa vê da fonte, quais campos pode corrigir e quando confirma a gravação. Se a operação tiver consequência financeira ou de atendimento, deixe claro qual ação fica bloqueada enquanto houver dúvida. O limiar e as validações devem ser acordados para o caso concreto, sem copiar um número genérico de outro projeto.
 
-## Exemplo fictício: um pedido recebido por PDF
+## Como fica num pedido recebido por PDF?
 
 Uma empresa fictícia recebe um pedido de compra de duas páginas. O sistema identifica número, fornecedor e três itens. O valor total aparece legível, mas um item tem código parecido com outro produto cadastrado. A regra acordada é **não criar o pedido definitivo enquanto esse item estiver pendente**. Uma pessoa compara o trecho do PDF com os candidatos, corrige o código se necessário e confirma a operação.
 
-Depois da confirmação, a tela mostra a versão do arquivo, os campos usados e o estado final. Se o mesmo documento for enviado novamente, a aplicação identifica a referência e informa o que já foi processado antes de criar outro pedido. **Fim do exemplo fictício:** não é um caso de cliente nem uma função já entregue pela Torno.
+Depois da confirmação, a tela mostra a versão do arquivo, os campos usados e o estado final. Se o mesmo documento for enviado novamente, a aplicação identifica a referência e informa o que já foi processado antes de criar outro pedido. **Fim do exemplo fictício:** não é um caso de cliente nem uma função já entregue.
 
 ![Mesa de conferência ilustrada: documento de origem à esquerda e lupa sobre o único campo duvidoso antes do registro definitivo.](./torno-pdf-conferencia.svg)
 
@@ -111,6 +113,8 @@ Use documentos fictícios ou amostras autorizadas sem dados pessoais desnecessá
 
 Combine também o que será medido no piloto: tipos de arquivo aceitos, erros por campo, casos enviados à revisão e tempo gasto na conferência. Esses números só terão sentido quando medidos com amostras do processo; não há taxa de acerto universal a prometer. Se o destino for um ERP, o roteiro de [briefing de integração](https://tornostudio.com/blog/integracao-erp-briefing-orcamento/) ajuda a reunir acessos e regras. Para fontes já estruturadas, a [importação de planilhas](https://tornostudio.com/blog/importacao-planilhas-sistema-tratar-erros/) exige outra forma de validação e tratamento de erros.
 
+Depois que os dados e documentos estiverem em ordem, a equipe também vai querer perguntar sobre eles. Antes de liberar isso, veja [como testar um assistente de IA com documentos internos](https://tornostudio.com/blog/assistente-ia-documentos-internos-testar-respostas/).
+
 Para [conversar com Henrique sobre o escopo](https://tornostudio.com/diagnostico/), leve um tipo de documento, algumas amostras autorizadas, os campos necessários, o sistema de destino e o custo de corrigir um dado errado. A primeira decisão pode ser automatizar só a triagem e a revisão, antes de permitir uma gravação automática.
 
-*Fontes técnicas consultadas em 3 de novembro de 2026. Exemplos e figuras são editoriais; não alegam implantação ou desempenho da Torno.*
+*Fontes técnicas consultadas em 3 de novembro de 2026. Exemplos e figuras são editoriais; não descrevem implantação nem desempenho medido.*

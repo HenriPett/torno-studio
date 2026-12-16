@@ -7,6 +7,7 @@ import {
   assert, attr, baselinePaths, blogIndices, links, metas, origin, page,
   runChecks, schemas, schemaTypes, sitemapUrls, tags, text,
 } from './test-blog-common.mjs';
+import { externalCanonical } from '../src/config/blog-external-canonical.mjs';
 
 const root = resolve(process.argv[2] ?? '.');
 const dist = join(root, 'dist');
@@ -48,7 +49,7 @@ const expected = [
   ['torno-artigo-pt-20261029-eventos-fora-ordem', '/blog/integracao-eventos-fora-ordem/', 'd3db36d1575aba85a547417e0880ce69e80d02f0dc87ae53d645b2ef747aac07', ['torno-eventos-ordem.svg', 'torno-eventos-aceite.svg']],
   ['torno-artigo-pt-20261029-liberacao-gradual', '/blog/liberacao-gradual-funcionalidade-piloto/', '9e19e3ba58ff1a486df37c39728212ca836d149d329be47c693cdc17e4dee71b', ['torno-piloto-escopo.svg', 'torno-piloto-decisao.svg']],
   ['torno-artigo-pt-20261030-sistema-sem-internet', '/blog/sistema-sem-internet-dados-sincronizacao/', '8bcfd94a4508c9d77058d0508d2d3638d0883a7d1cefaac30ee2ec93f0d1c84e', ['torno-offline-mapa.svg', 'torno-registro-passaporte.svg']],
-  ['torno-artigo-pt-20261030-agente-erp-permissoes', '/blog/agente-ia-erp-permissoes-acoes/', 'bd62a4a62797602e5f4da6abb615b1856789ef16087f3f738c1954d78bc5af0d', ['torno-agente-erp-tres-niveis.svg', 'torno-agente-erp-matriz.svg']],
+  ['torno-artigo-pt-20261030-agente-erp-permissoes', '/blog/agente-ia-erp-permissoes-acoes/', '17651af05c4068de5bd19ee6a79d7f83bbc8ce70cb472b85b14577cfac3f7cfe', ['torno-agente-erp-tres-niveis.svg', 'torno-agente-erp-matriz.svg']],
   ['torno-artigo-pt-20261030-mfa-aceite', '/blog/autenticacao-dois-fatores-sistema-requisitos-aceite/', '4a9bf76b592884b84f2620a52d6cc4f38686a8ea0f6b69cc92fc806370615aeb', ['torno-mfa-duas-portas.svg', 'torno-mfa-caderno-ensaios.svg']],
   ['torno-artigo-pt-20261102-isolamento-multiempresa', '/blog/sistema-multiempresa-isolamento-dados-aceite/', '63ce1cc1a12e21ecb8557fb67b979e7c40f868e442ed66e99fa43f2018128187', ['torno-multiempresa-vitrines.svg', 'torno-multiempresa-ensaio.svg']],
   ['torno-artigo-pt-20261104-agendamento-reserva-dupla', '/blog/sistema-agendamento-reserva-dupla-aceite/', '09570877691f5d03639bb9c4332329b802de492895fd677dd152b185a0822838', ['torno-agenda-sobreposicao.svg', 'torno-agenda-duas-tentativas.svg']],
@@ -57,7 +58,7 @@ const expected = [
   ['torno-artigo-pt-20261104-pagamentos-status', '/blog/integracao-pagamentos-status-pedido-aceite/', '7fec1f79d3421976cdce7eb4c769864bf43cc51c81f387ab47cba5d9d208a8cc', ['torno-pagamentos-prancheta.svg', 'torno-pagamentos-ensaio.svg']],
   ['torno-artigo-pt-20261103-whatsapp-avisos', '/blog/whatsapp-sistema-avisos-automaticos-aceite/', '8170ec26a8b6cc6d507528d7bbf6ef606b006d1c68b74eef80cc073b956a5238', ['torno-whatsapp-pedido.svg', 'torno-whatsapp-resposta.svg']],
   ['torno-artigo-pt-20261103-login-unico-sso', '/blog/login-unico-sso-sistema-interno-aceite/', '16be8a7cfdd64e473367d641914368e234d26bcf09f5b3f43a5024d28202c6f9', ['torno-sso-portas.svg', 'torno-sso-saida.svg']],
-  ['torno-artigo-pt-20261103-ocr-pdf-revisao', '/blog/ocr-pdf-sistema-revisao-dados-aceite/', '921f4ca3343ebfbc6facc11869be8fed7d8ca026e2233e8fa8c7a47c2c12d171', ['torno-pdf-campos.svg', 'torno-pdf-conferencia.svg']],
+  ['torno-artigo-pt-20261103-ocr-pdf-revisao', '/blog/ocr-pdf-sistema-revisao-dados-aceite/', 'bf5007ff39b08b2b3efebd065ddd28c5259015048da2a3984ecce4cb9dac10ef', ['torno-pdf-campos.svg', 'torno-pdf-conferencia.svg']],
   ['torno-artigo-pt-20261102-assinatura-status', '/blog/assinatura-eletronica-sistema-status-documento-aceite/', 'e2a17685901aa2f20895a0f5474246bc5b5caa34985dcbc5867d251710dd791f', ['torno-documento-estados.svg', 'torno-assinatura-recibo.svg']],
   ['torno-artigo-pt-20261102-leitor-codigo-barras', '/blog/leitor-codigo-barras-sistema-requisitos-aceite/', 'a8f3632b4d36bcbbfb0cd6510de1b2a294ef41bac738b259bcb00b3975811d6f', ['torno-bancada-leitura.svg', 'torno-etiquetas-ensaio.svg']],
   ['torno-artigo-pt-20261105-substituto-aprovador', '/blog/substituto-aprovador-ausencia-sistema-aceite/', '87130fe0820c72c15715865a2ba570f2a5e8bbc3b3fe8e63cd3268c7343d7108', ['torno-ausencia-agenda.svg', 'torno-substituto-ficha.svg']],
@@ -80,7 +81,7 @@ const expected = [
   ['torno-artigo-pt-20261112-tabela-precos-descontos', '/blog/tabela-precos-cliente-descontos-sistema-aceite/', '326057629f799c012a8610893049e3e06655928befa076986fb3a0184034e4a1', ['torno-precos-pilha-peneiras.svg', 'torno-precos-etiqueta-pedido.svg']],
   ['torno-artigo-pt-20261112-devolucao-troca', '/blog/devolucao-troca-mercadoria-sistema-aceite/', '50b04c228eb83706480e9543e1d714e8e89d5ba0cf935480d66b43c39a9949a0', ['torno-devolucao-bancada-conferencia.svg', 'torno-devolucao-recibo-canhotos.svg']],
   ['torno-artigo-pt-20261112-inventario-contagem', '/blog/inventario-contagem-estoque-sistema-aceite/', '8a1b2a16c399d4a9306e516b34a974c100f45b4dafe39150fab88bbbff70908f', ['torno-inventario-estante-relogio.svg', 'torno-inventario-ficha-cega.svg']],
-  ['torno-artigo-pt-20261113-assistente-ia-documentos', '/blog/assistente-ia-documentos-internos-testar-respostas/', '4182729c32fb08e9363882de5a7d364881711be153264b98e72c867cb1400d67', ['torno-assistente-arquivo-vigente.svg', 'torno-assistente-boletim-prova.svg']],
+  ['torno-artigo-pt-20261113-assistente-ia-documentos', '/blog/assistente-ia-documentos-internos-testar-respostas/', 'e0ecafc131296a33929355cbd5a6bfb3a92e088d963b8df4f9dce2e43bd60813', ['torno-assistente-arquivo-vigente.svg', 'torno-assistente-boletim-prova.svg']],
   ['torno-artigo-pt-20261113-oee-sistema', '/blog/oee-sistema-calculo-definicoes-aceite/', '8ed5607fb42df4393215b6e48cc75a480375428609c8d766001d982b341f22bd', ['torno-oee-manometro-tres-regras.svg', 'torno-oee-ampulheta-turno.svg']],
   ['torno-artigo-pt-20261113-manutencao-preventiva-sistema', '/blog/manutencao-preventiva-sistema-mtbf-mttr-aceite/', '70a3c1a6083a6f8e3e24a8f7729a7bebf9934de61958c231233ded61318c809d', ['torno-preventiva-horimetro-calendario.svg', 'torno-preventiva-linha-tempo-mtbf.svg']],
   ['torno-artigo-pt-20261116-nao-conformidade-sistema', '/blog/nao-conformidade-rnc-sistema-acao-corretiva-aceite/', '8f1e9140350faaa5206842a9aa443dfc4f343d31f842c2fc1c920f457f3ebb4b', ['torno-rnc-etiqueta-segregado.svg', 'torno-rnc-carimbos-disposicao.svg']],
@@ -111,7 +112,7 @@ const expected = [
   ['torno-artigo-pt-20261126-controle-ferias-sistema', '/blog/controle-ferias-periodo-aquisitivo-sistema-aceite/', '8b110922dd06963792a13091d7bde05bb12c1e3cf15d873cba4a49d2c93e4d94', ['torno-ferias-regua-dois-anos.svg', 'torno-ferias-calendario-abril-2027.svg', 'torno-ferias-quebra-cabeca-dias.svg']],
   ['torno-artigo-pt-20261126-reembolso-despesas-sistema', '/blog/reembolso-despesas-funcionarios-sistema-aceite/', 'd892bcd0799f50fc51b25c2d9b09a6688caf193dda07be1911e3606bf508c7c6', ['torno-reembolso-balanca-adiantamento.svg', 'torno-reembolso-cupom-anotado.svg', 'torno-reembolso-mapa-quilometragem.svg']],
   ['torno-artigo-pt-20261127-controle-treinamentos-nr-sistema', '/blog/controle-treinamentos-nr-validade-reciclagem-sistema-aceite/', 'db689256f21024bb6796f691fb658d65fc9e103867c9e114b65f16e7130bdc4c', ['torno-treinamentos-matriz-calor.svg', 'torno-treinamentos-semaforo-escala.svg', 'torno-treinamentos-cracha-habilitacoes.svg']],
-  ['torno-artigo-pt-20261127-controle-documentos-sistema', '/blog/controle-documentos-qualidade-lista-mestra-sistema-aceite/', 'd6d256d35cab29d954208e975edc251e3445c5f01b3184a33988dcc24532d8fe', ['torno-documentos-arvore-revisoes.svg', 'torno-documentos-carimbos-copias.svg', 'torno-documentos-gaveteiro-estados.svg']],
+  ['torno-artigo-pt-20261127-controle-documentos-sistema', '/blog/controle-documentos-qualidade-lista-mestra-sistema-aceite/', '3a3df85ccc4265ee7117713cd296de11988e129e8b2ef074059dfc19874d2cce', ['torno-documentos-arvore-revisoes.svg', 'torno-documentos-carimbos-copias.svg', 'torno-documentos-gaveteiro-estados.svg']],
   ['torno-artigo-pt-20261127-gestao-contratos-vencimento', '/blog/gestao-contratos-vencimento-renovacao-sistema-aceite/', '8fe8a6e495f26b1aa6e3ef6723cd689a9eda2023f81db948d7dcb1c9f66b04bc', ['torno-contratos-trilho-renovacao.svg', 'torno-contratos-despertadores-aviso.svg', 'torno-contratos-pasta-sanfonada.svg']],
   ['torno-artigo-pt-20261130-gestao-residuos-mtr-sistema', '/blog/gestao-residuos-mtr-sinir-cdf-sistema-aceite/', '046b2ad98cdff78a97a45343c4c1c80b31c07303f84dbe12033418f43abd0620', ['torno-residuos-corte-patio.svg', 'torno-residuos-espeto-conciliacao.svg', 'torno-residuos-grafico-cdf-pendente.svg']],
   ['torno-artigo-pt-20261130-controle-visitantes-portaria-sistema', '/blog/controle-visitantes-prestadores-portaria-sistema-aceite/', 'd8d868984e90cfc1c7cedc66c22b939d1f6b47fdceef259b29e169a13ebe7681', ['torno-visitantes-aneis-zonas.svg', 'torno-visitantes-quadro-evacuacao.svg', 'torno-visitantes-faixas-retencao.svg']],
@@ -151,7 +152,7 @@ const expected = [
   ['torno-artigo-pt-20261216-duimp-importacao', '/blog/duimp-importacao-catalogo-produtos-sistema-aceite/', 'da7f4fe35587ab544254beb97b20334cb7b6d33a7781d6b473a3589930d1aa90', ['torno-duimp-mapa-dependencias.svg', 'torno-duimp-sequencia-portal.svg', 'torno-duimp-matriz-prontidao.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
-const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path));
+const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));
 const checks = [];
 
 checks.push([`manifesto inclui exatamente ${expected.length} artigos autorizados e suas aprovações`, async () => {
@@ -164,7 +165,7 @@ checks.push([`manifesto inclui exatamente ${expected.length} artigos autorizados
   }
 }]);
 
-checks.push([`sitemap contém ${expectedUrls.size} URLs únicas, incluindo ${expected.length} artigos PT`, async () => {
+checks.push([`sitemap contém ${expectedUrls.size} URLs únicas, incluindo ${expected.length - externalCanonical.size} artigos PT`, async () => {
   const index = await readFile(join(dist, 'sitemap-index.xml'), 'utf8');
   const maps = [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => new URL(match[1]).pathname);
   const entries = (await Promise.all(maps.map(async (path) => sitemapUrls(await readFile(join(dist, path.slice(1)), 'utf8'))))).flat();
@@ -188,7 +189,7 @@ for (const [id, path, contentHash, assetNames] of expected) {
     const { html, doc } = await page(dist, path);
     const entry = manifest.entries.find((item) => item.id === id);
     assert(entry?.contentHash === contentHash, 'content hash fora da aprovação');
-    assert(attr(links(doc, 'canonical')[0], 'href') === origin + path, 'canonical não é self');
+    assert(attr(links(doc, 'canonical')[0], 'href') === (externalCanonical.get(origin + path) ?? origin + path), 'canonical diverge (self ou Monjo)');
     assert(!metas(doc, 'name', 'robots').some((node) => /noindex/i.test(attr(node, 'content') ?? '')), 'artigo marcado noindex');
     assert(tags(doc, 'h1').length === 1, 'deve existir um H1');
     assert((attr(metas(doc, 'name', 'description')[0], 'content') ?? '').length > 30, 'description ausente/curta');
