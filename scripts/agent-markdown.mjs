@@ -48,7 +48,8 @@ export default function agentMarkdown() {
         const html = await readFile(join(root, file), 'utf8');
         const tree = parser.parse(html);
         const canonical = find(tree, n => n.tagName === 'link' && n.properties?.rel?.includes('canonical'))?.properties?.href;
-        const pageUrl = canonical || `https://tornostudio.com/${file.endsWith('index.html') ? file.slice(0, -10) : file}`;
+        // Canônica em outro domínio (blog-external-canonical): os links relativos continuam sendo da Torno.
+        const pageUrl = canonical?.startsWith('https://tornostudio.com/') ? canonical : `https://tornostudio.com/${file.endsWith('index.html') ? file.slice(0, -10) : file}`;
         const body = mainMarkdown(html, pageUrl);
         if (body.trim().length < 20) throw new Error(`Empty Markdown: ${file}`);
         await writeFile(join(root, file.replace(/\.html$/, '.md')), body);

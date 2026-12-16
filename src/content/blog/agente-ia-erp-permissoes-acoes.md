@@ -33,8 +33,6 @@ indexation_observation: null
 translation_of: null
 translation_status: Sem versão EN.
 internal_links:
-- path: https://tornostudio.com/blog/permissoes-acesso-software-regras-negocio/
-  reason: Regras gerais de permissão para usuários humanos.
 - path: https://tornostudio.com/blog/trilha-auditoria-sistema-requisitos-negocio/
   reason: Evidência de quem fez ou aprovou uma ação.
 - path: https://tornostudio.com/diagnostico/
@@ -63,9 +61,9 @@ claims_and_sources:
 
 **Antes de integrar um agente de IA ao ERP, defina uma lista curta de ações permitidas.** Separar consulta, preparação de um rascunho e execução de uma mudança evita que “acessar o ERP” vire uma autorização genérica. Para cada ação, registre quais dados o agente enxerga, em nome de quem atua, quem aprova e como o resultado será conferido.
 
-Isso vale tanto para um assistente interno quanto para um agente que recebe pedidos externos. O desenho depende do ERP, da operação e do impacto de cada ação; este artigo é um roteiro de contratação, não uma arquitetura pronta.
+Isso vale tanto para um assistente interno quanto para um agente que recebe pedidos externos. O desenho depende do ERP, da operação e do impacto de cada ação; este texto é um roteiro para quem vai contratar. O desenho técnico vem depois.
 
-## Três níveis de ação que não devem ser confundidos
+## Quais são os três níveis de ação?
 
 **Consultar** é ler um registro autorizado e devolver uma resposta. **Preparar** é montar uma proposta ou rascunho para revisão. **Executar** é criar, alterar, aprovar ou enviar algo que passa a valer no sistema. Uma pergunta simples pode exigir uma resposta; ela não autoriza automaticamente o terceiro nível.
 
@@ -81,7 +79,7 @@ Os exemplos são fictícios. O terceiro pode simplesmente ficar fora do escopo i
 
 *Comparação editorial de níveis de ação; não representa uma interface ou implantação real. Ilustração original Torno Studio, 2026.*
 
-## Faça uma ficha para cada ação
+## O que registrar para cada ação?
 
 Em vez de conceder “acesso ao ERP”, descreva uma operação por vez. Uma ficha curta deve responder:
 
@@ -96,7 +94,7 @@ O [guia de privilégio mínimo da Microsoft para agentes](https://learn.microsof
 
 Uma conta técnica com permissão para alterar todos os clientes pode ultrapassar a autorização de quem fez o pedido. A implementação precisa verificar o usuário, o recurso e a ação no momento da execução. Se não for possível fazê-lo, reduza o escopo e documente o limite.
 
-## Use impacto e reversibilidade para decidir aprovação
+## Quando uma ação precisa de aprovação?
 
 Um rascunho de texto e a mudança de um dado fiscal não pedem a mesma autonomia. Classifique cada ação pelo impacto de um erro e pela possibilidade de desfazê-la. A matriz abaixo é uma ferramenta de discussão, não uma regra universal de liberação.
 
@@ -106,7 +104,7 @@ Um rascunho de texto e a mudança de um dado fiscal não pedem a mesma autonomia
 
 Para ações sensíveis, decida quem aprova, o que essa pessoa verá e por quanto tempo a aprovação vale. Uma autorização para “atualizar o pedido 123” não deveria liberar a alteração de outro pedido ou uma operação diferente. A trilha deve registrar o que foi solicitado, o que foi efetivamente enviado ao ERP e a resposta obtida. Veja também [o que definir para uma trilha de auditoria útil](https://tornostudio.com/blog/trilha-auditoria-sistema-requisitos-negocio/).
 
-## Como testar antes de colocar em operação
+## Como testar antes de colocar em operação?
 
 No ambiente autorizado, execute casos normais e tentativas fora do escopo. Teste com usuários de perfis diferentes, registros de clientes diferentes e uma ação que exija aprovação. Confira o ERP de destino, não apenas o texto devolvido pelo agente. Um “concluído” na conversa sem mudança confirmada não atende ao aceite; uma mudança realizada sem autorização também não.
 

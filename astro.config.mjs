@@ -13,6 +13,7 @@ import { loadEnv } from 'vite';
 import { blogCriteriaFigure, blogScrollableBlocks, BLOG_ORIGIN, prepareBlogManifest, validateBlogOutput } from './src/config/blog.mjs';
 
 import { campaignRoutes, routes, locales, defaultLocale } from './src/config/routes.mjs';
+import { externalCanonical } from './src/config/blog-external-canonical.mjs';
 
 const env = { ...loadEnv(process.env.NODE_ENV ?? 'production', process.cwd(), ''), ...process.env };
 
@@ -118,7 +119,7 @@ for (const [url, alternates] of [...links]) {
 }
 // Persisted before collection loading: no getCollection or process-local publication state here.
 const blogManifest = await prepareBlogManifest(process.cwd(), env.BLOG_BUILD_AT || new Date().toISOString());
-for (const entry of blogManifest.entries) links.set(entry.data.canonical_url, entry.alternates.map(a => ({ lang: a.hreflang, url: a.href })));
+for (const entry of blogManifest.entries) if (!externalCanonical.has(entry.data.canonical_url)) links.set(entry.data.canonical_url, entry.alternates.map(a => ({ lang: a.hreflang, url: a.href })));
 const blogDates = new Map(blogManifest.entries.map(e => [e.data.canonical_url, e.data.last_substantive_update_at || e.data.first_published_at]));
 
 export default defineConfig({

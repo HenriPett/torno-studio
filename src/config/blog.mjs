@@ -306,7 +306,7 @@ const RELEASE_ALLOWLIST = [
   {
     content_id: 'torno-artigo-pt-20261030-agente-erp-permissoes', intent_id: 'buyer-ai-agent-erp-action-permissions-pt', locale: 'pt-BR',
     path: '/blog/agente-ia-erp-permissoes-acoes/', canonical_url: `${BLOG_ORIGIN}/blog/agente-ia-erp-permissoes-acoes/`,
-    digest: 'bd62a4a62797602e5f4da6abb615b1856789ef16087f3f738c1954d78bc5af0d', digestScope: 'file',
+    digest: '17651af05c4068de5bd19ee6a79d7f83bbc8ce70cb472b85b14577cfac3f7cfe', digestScope: 'file',
     assets: [
       { path: 'torno-agente-erp-tres-niveis.svg', digest: '18ee3daf4e48c11ddd2d8e3e083279e1b191474eb7b992d0cb683e50d77c893f' },
       { path: 'torno-agente-erp-matriz.svg', digest: '9182dfd7b60a43d64882ab50b43b8b0691ef278dc63f7cebfe212605d5cfdff1' },
@@ -351,7 +351,7 @@ const RELEASE_ALLOWLIST = [
   {
     content_id: 'torno-artigo-pt-20261103-ocr-pdf-revisao', intent_id: 'buyer-ocr-pdf-data-review-acceptance-pt', locale: 'pt-BR',
     path: '/blog/ocr-pdf-sistema-revisao-dados-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/ocr-pdf-sistema-revisao-dados-aceite/`,
-    digest: '921f4ca3343ebfbc6facc11869be8fed7d8ca026e2233e8fa8c7a47c2c12d171', digestScope: 'file',
+    digest: 'bf5007ff39b08b2b3efebd065ddd28c5259015048da2a3984ecce4cb9dac10ef', digestScope: 'file',
     assets: [
       { path: 'torno-pdf-campos.svg', digest: '2f5dabb668ee6ee5b6f18e5a599eba21c2655b66f36540e9ad7ef4a108328805' },
       { path: 'torno-pdf-conferencia.svg', digest: '703e2c4047801753dd7f534a0f9c21fb54d725821f37e57a1e2c8fa8a6805912' },
@@ -594,7 +594,7 @@ const RELEASE_ALLOWLIST = [
   {
     content_id: 'torno-artigo-pt-20261113-assistente-ia-documentos', intent_id: 'buyer-internal-documents-ai-assistant-rag-evaluation-acceptance-pt', locale: 'pt-BR',
     path: '/blog/assistente-ia-documentos-internos-testar-respostas/', canonical_url: `${BLOG_ORIGIN}/blog/assistente-ia-documentos-internos-testar-respostas/`,
-    digest: '4182729c32fb08e9363882de5a7d364881711be153264b98e72c867cb1400d67', digestScope: 'file',
+    digest: 'e0ecafc131296a33929355cbd5a6bfb3a92e088d963b8df4f9dce2e43bd60813', digestScope: 'file',
     assets: [
       { path: 'torno-assistente-arquivo-vigente.svg', digest: '39301d0ef9aaaf4bcd02c72ac8cf0b67bd2ea1810d49cec906283678483e7acc' },
       { path: 'torno-assistente-boletim-prova.svg', digest: 'cd4d37aba5b66d0be5d00b45872df202e1921df0a42ac0298d1c0f4d920de8b5' },
@@ -895,7 +895,7 @@ const RELEASE_ALLOWLIST = [
   {
     content_id: 'torno-artigo-pt-20261127-controle-documentos-sistema', intent_id: 'buyer-document-control-quality-system-acceptance-pt', locale: 'pt-BR',
     path: '/blog/controle-documentos-qualidade-lista-mestra-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/controle-documentos-qualidade-lista-mestra-sistema-aceite/`,
-    digest: 'd6d256d35cab29d954208e975edc251e3445c5f01b3184a33988dcc24532d8fe', digestScope: 'file',
+    digest: '3a3df85ccc4265ee7117713cd296de11988e129e8b2ef074059dfc19874d2cce', digestScope: 'file',
     assets: [
       { path: 'torno-documentos-arvore-revisoes.svg', digest: 'b16a992171c05ff9d5f4ed0d9df0d05b86425767df073605b57ce724f8113ebf' },
       { path: 'torno-documentos-carimbos-copias.svg', digest: 'c950e7febe787662cdd7d7e6dfacee014ff6b19d56cf7d4f29226c280a12460d' },

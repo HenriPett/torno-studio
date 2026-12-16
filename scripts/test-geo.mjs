@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
 import { all, attr, tags, text, schemas, page, links, metas, runChecks, baselinePaths, blogIndices, origin } from './test-blog-common.mjs';
 
+import { externalCanonical } from '../src/config/blog-external-canonical.mjs';
+
 const manifest = JSON.parse(await readFile('.astro/blog-manifest.json', 'utf8'));
 const attestation = JSON.parse(await readFile('src/config/blog-authorship.json', 'utf8'));
 const checks = [];
@@ -18,7 +20,7 @@ checks.push(['all current articles have an explicit, dated author attestation', 
 for (const path of publicPaths) checks.push([`${path}: complete discoverable identity and public content`, async () => {
   const { doc } = await page('dist', path);
   const canonical = origin + path;
-  assert.equal(attr(links(doc, 'canonical')[0], 'href'), canonical);
+  assert.equal(attr(links(doc, 'canonical')[0], 'href'), externalCanonical.get(canonical) ?? canonical);
   assert.equal(tags(doc, 'h1').length, 1);
   assert(!metas(doc, 'name', 'robots').some(n => /noindex/.test(attr(n, 'content'))));
   const entities = flatten(doc);

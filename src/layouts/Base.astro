@@ -9,6 +9,7 @@ import { personSchema } from '../lib/person';
 import { organizationSchema, websiteDescription } from '../lib/organization';
 import { defaultOgImage } from '../lib/og-image-text';
 import { BLOG_ORIGIN } from '../config/blog.mjs';
+import { externalCanonical } from '../config/blog-external-canonical.mjs';
 import '../styles/reset.css';
 import '../styles/tokens.css';
 import '../styles/global.css';
@@ -47,7 +48,9 @@ const ogDescriptionText = fill(ogDescription ?? description);
 const campaign = routeId ? isCampaignRoute(routeId) : false;
 if (editorial && routeId) throw new Error('[blog] editorial and routeId are mutually exclusive');
 const canonical = editorial?.canonical ?? (routeId && !campaign ? new URL(pathFor(routeId, locale), siteUrl).href : null);
-const alternates = editorial?.alternates ?? (routeId ? alternatesFor(routeId, siteUrl) : []);
+// Canônica em outro domínio: só o <link rel="canonical"> muda, e a página não declara hreflang próprio.
+const externalUrl = editorial ? externalCanonical.get(editorial.canonical) : undefined;
+const alternates = externalUrl ? [] : (editorial?.alternates ?? (routeId ? alternatesFor(routeId, siteUrl) : []));
 // Landing de campanha: sempre "noindex, follow" (DIAGNOSTICO-SPEC). Demais: noindex,nofollow fora de produção.
 const robots = campaign ? 'noindex, follow' : !site.allowIndexing || noindex || (!routeId && !editorial) ? 'noindex, nofollow' : null;
 
@@ -141,7 +144,7 @@ const fontFace = `@font-face{font-family:'Inter Variable';font-style:normal;font
     <title>{pageTitle}</title>
     <meta name="description" content={pageDescription} />
     {robots && <meta name="robots" content={robots} />}
-    {canonical && <link rel="canonical" href={canonical} />}
+    {canonical && <link rel="canonical" href={externalUrl ?? canonical} />}
     {alternates.map((alt) => <link rel="alternate" hreflang={alt.hreflang} href={alt.href} />)}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
