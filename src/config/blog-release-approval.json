@@ -3996,6 +3996,36 @@
           "sha256": "09c0c8e7aba39c06b6c63fa41c3ff5f658cbd2a34697a2e2ff68f50f7f2dc14c"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261216-efd-reinf-retencoes",
+      "intentId": "buyer-efd-reinf-service-withholding-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/efd-reinf-retencoes-servicos-tomados-sistema-aceite/",
+      "contentRevision": "c94f38226f83d5cf501c8e28419b434e4b58e372aa28d08cccda43fd4fa4d87b",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-16T11:52:25Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-16T11:43:47Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-16-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-16T11:43:47Z; correções: pergunta 1.19 (DARF igual ou maior que R$ 10,00), lista do § 4º do art. 31 da Lei 8.212 lida e citada, prazo do dia 15 não útil com as duas leituras (IN RFB 2.163/2023 em três reproduções privadas e notícia COAD × manual 2.1.2.1 e perguntas 1.12 e 2.3.4), reenvio de evento conforme manual do desenvolvedor v2.8 (MS0022), retificadora da DCTFWeb pela pergunta 2.9, R-2099 em lote exclusivo como recomendação, natureza 15008 com a exceção, rodapé da árvore (PIS e Cofins extintos com a CBS em 2027). Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-16T11:49:12Z, sem bloqueantes; cinco sugestões de redação aplicadas depois do GO (leitura do prazo sem afirmar prevalência, frase da fonte secundária sobre 2027 retirada, DCTFWeb 'eSocial ou EFD-Reinf', links junto à multa e ao art. 32); approvedAt gravado depois do GO final.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer tributário, contábil ou jurídico; sem recomendar software, plataforma nem fornecedor; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-reinf-anatomia-nota.svg",
+          "sha256": "17d399fe5dc776decade94a6b31b3bf173c3381d9f5012c168b5b01d5e6efbe0"
+        },
+        {
+          "path": "torno-reinf-arvore-retencoes.svg",
+          "sha256": "68f038bafc8d87fb8488a48cbcd754398d10054bbeaf150a5fce2c65dc42d725"
+        },
+        {
+          "path": "torno-reinf-trilho-eventos.svg",
+          "sha256": "66eac7b327907d32c50cd58fa8d3bbeae50c8b91fa540ce1a0478cf2e8f73240"
+        }
+      ]
     }
   ]
 }
