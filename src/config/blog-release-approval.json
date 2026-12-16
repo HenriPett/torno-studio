@@ -4056,6 +4056,36 @@
           "sha256": "cde2e90693255169376625a5d74974584c56010d44d9a970c88921963be4ac6f"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261216-s2240-ppp-eletronico",
+      "intentId": "buyer-esocial-s2240-ppp-environmental-conditions-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/s2240-ppp-eletronico-condicoes-ambientais-sistema-aceite/",
+      "contentRevision": "1aeb9873648def952105396f029b065ab2c65d8dc606774498cb5f7757c0b049",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-16T21:37:14Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-16T21:30:59Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-16-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-16T21:30:59Z; correções: exclusão pelo S-3000 permitida pela regra oficial do leiaute (faixa S-2190 a S-2420), com a divergência de fornecedor registrada; prazo em dia não útil como parâmetro, com o item 10.3.2 do MOS restrito aos periódicos e a reprodução não oficial do capítulo do S-2240 declarada; prazo contado da admissão; envio com 09.01.001 atribuído à reprodução do MOS; avulso confirmado na regra REGRA_AMBIENTE_TRABALHO; Decreto 3.048 art. 68 §§ 8º e 9º por cópia do DOU do Decreto 10.410/2020; perguntas de EPI pelos nomes dos campos; leitura do § 3º da Lei 8.213 rotulada. Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-16T21:35:17Z, sem bloqueantes; fontes reabertas (INSS PPP eletrônico, Lei 8.213 art. 58, Portaria Consolidada MTE 1/2025 art. 13, regras do leiaute S-1.3, reprodução VRi, MOS cap. I); contas e dias refeitos; HTML e Chromium 390/1280 px conferidos. Uma sugestão aplicada pelo integrador depois do GO (coluna 'O que testar no aceite'); approvedAt gravado depois do GO final.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico, previdenciário ou técnico de SST; sem recomendar software nem fornecedor; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-s2240-funil-laudo-evento.svg",
+          "sha256": "cc40522c393c3e118eabdb0b350cc9cc5f6e560711d827a58f4088a4f738eba9"
+        },
+        {
+          "path": "torno-s2240-linha-tempo-versoes.svg",
+          "sha256": "443f95ea5b993c1e26e9e8571e4a9e55e7d601f5721b4aa1ff4a8dc626787e26"
+        },
+        {
+          "path": "torno-s2240-planta-ambientes.svg",
+          "sha256": "c8b5c12e5b654257d1db9a9dfcc68ae290e1a39fc9fe35b9ea99f7ef38af0218"
+        }
+      ]
     }
   ]
 }
