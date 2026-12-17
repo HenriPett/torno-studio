@@ -4146,6 +4146,36 @@
           "sha256": "455c496e0051f4719ecf596394e8e884c2d785c38e77740962eb7589d06abd55"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261217-drawback-suspensao-ato-concessorio",
+      "intentId": "buyer-drawback-suspension-concession-act-balance-export-commitment-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/drawback-suspensao-ato-concessorio-controle-sistema-aceite/",
+      "contentRevision": "28403dd2e3f219841a6354b1c081875b7c12ce959feabfa501bcd7af88ba8295",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-17T21:37:16Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-17T21:30:20Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-17-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-17T21:30:20Z; correções: nome da aba \"Exportações Não Vinculadas / Atualizadas\" do manual; tolerância de 20% sobre as quantidades previstas (Portaria Secex 44/2020, art. 43, § 1º, I); situação da MP nº 1.309/2025 (vigência encerrada em 11/12/2025) acrescentada com fonte; motivo da prorrogação na MP 1.309 como \"medidas unilaterais\". Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-17T21:36:06Z, sem bloqueantes e sem edições; fontes reabertas (Portaria Secex 44/2020 consolidada até a Portaria 555/2026, Portaria Conjunta 76/2022, MP 1.386/2026 e tramitação no Congresso, MP 1.309/2025, páginas e perguntas frequentes de drawback no Siscomex); contas e datas refeitas; HTML em cópia temporária com H1 único, canonical absoluta, sem noindex, BlogPosting com author Person Henrique Pett, 3 figuras com alt e figcaption, links internos resolvendo em dist, URL no sitemap; Chromium 390/1280 px sem rolagem horizontal e figuras carregando.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer aduaneiro, tributário nem jurídico; sem recomendar software nem fornecedor; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-drawback-extrato-saldo-ato.svg",
+          "sha256": "139e5b0b66191679fa0c4b94534941c0c048d56b450b84873030d4db4940e5a4"
+        },
+        {
+          "path": "torno-drawback-linha-tempo-prazos.svg",
+          "sha256": "acc76db687c309972a537c2c84e787bb25af19e1d0aebcb86b55a6735cddf661"
+        },
+        {
+          "path": "torno-drawback-vinculos-documentos.svg",
+          "sha256": "f69f37bfae9b04370042770ee18de3c2ca234fefba2a2736ca0a5e983927b19a"
+        }
+      ]
     }
   ]
 }
