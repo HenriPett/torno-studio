@@ -4086,6 +4086,36 @@
           "sha256": "c8b5c12e5b654257d1db9a9dfcc68ae290e1a39fc9fe35b9ea99f7ef38af0218"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261217-siproquim-produtos-quimicos-controlados",
+      "intentId": "buyer-federal-police-controlled-chemicals-siproquim-monthly-maps-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/siproquim-produtos-quimicos-controlados-mapas-sistema-aceite/",
+      "contentRevision": "971304780d610c8885982bb363e030d58f0395033f5cfd36882e989d6d06ea3a",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-17T11:43:13Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-17T11:37:20Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-17-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-17T11:37:20Z; correções: furto, roubo e extravio pela IN 338/2026 art. 27, VII, e art. 28, II; página do Siscomex como lista dos principais atos; densidade com até duas casas (art. 35 da Portaria 204/2022, reprodução); concentração máxima declarada pela NT 1/2025; isenções dos arts. 57 e 58 com análise no exemplo; mês da nota para fornecedor e comprador; densidade do produto composto como ponto a confirmar; exemplo de retificação desambiguado; rótulo de entradas no SVG do tanque; cortes de repetição. Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-17T11:42:40Z, sem bloqueantes; fontes reabertas (IN 338/2026, Lei 10.357/2001, Portaria 204/2022 em cópia da FURG, página Mapas de Controle da PF, manual técnico do Siproquim 2 v1.1); contas e datas refeitas; HTML e Chromium 390/1280 px conferidos. Uma sugestão aplicada pelo integrador depois do GO (ressalva do art. 25, IV); approvedAt gravado depois do GO final.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico nem regulatório; sem recomendar software nem fornecedor; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-siproquim-fluxo-documentos-mapa.svg",
+          "sha256": "89c1e06ba32a423d1bf5d6e29824776ab61a0559900a9d7afb72417e68eed3cc"
+        },
+        {
+          "path": "torno-siproquim-frasco-cadastro.svg",
+          "sha256": "d0bb4f04a4a7b8a6c5e141de8c7c1656cdcb0839602c2274ba9f21082265608b"
+        },
+        {
+          "path": "torno-siproquim-tanque-balanco-mes.svg",
+          "sha256": "507490f5f862b5cc1d229f646a948dd09553ca359b3479c06140dcd69569002e"
+        }
+      ]
     }
   ]
 }
