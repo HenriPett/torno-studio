@@ -4116,6 +4116,36 @@
           "sha256": "507490f5f862b5cc1d229f646a948dd09553ca359b3479c06140dcd69569002e"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261217-rapp-ibama-relatorio-anual",
+      "intentId": "buyer-ibama-rapp-annual-report-ctf-app-system-data-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/rapp-ibama-relatorio-anual-dados-sistema-aceite/",
+      "contentRevision": "3d88674650b5c882bcecb26e4f90b34457092150da625b46a076494384e456ca",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-17T15:31:48Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-17T15:22:54Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — meio-dia\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-17-1200-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-17T15:22:54Z; correções: IN Ibama nº 6/2026 (prorrogação até 31/05/2026 só para o RAPP 2026, ano-base 2025) acrescentada e prazo tratado como parâmetro por ano-base; IN 13/2021 lida no PDF do Ibama já com a redação da IN 23/2025; citações literais da IN 22/2021 e do guia 2026 corrigidas; destinadores e armazenadores (não transportadores) com geradores pré-carregados; afirmação de frequência sem base suavizada; art. 37, parágrafo único, da IN 13/2021. Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-17T15:31:06Z, sem bloqueantes além de um ajuste aplicado pelo revisor (status Retificando/Não enviado restrito aos formulários do Sisfauna; nos industriais a edição exige pedir a retificação); fontes reabertas (Lei 6.938/1981, IN 22/2021 consolidada, guia RAPP 2026, páginas do RAPP no Ibama e no gov.br, IN 6/2026 e comunicado, IN 13/2021, Decreto 6.514/2008, nota da consulta pública); contas e datas refeitas; HTML com H1 único, canonical absoluta, sem noindex, BlogPosting com author Person Henrique Pett, 3 figuras com alt e figcaption, links internos resolvendo em dist, URL no sitemap; Chromium 390/1280 px sem rolagem horizontal e figuras carregando. Duas sugestões aplicadas pelo integrador depois do GO (só destinadores recebem geradores pré-carregados; justificativa por formulário sem afirmar ausência de opção geral).",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico nem regulatório; sem recomendar software nem fornecedor; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-rapp-balanco-massa-aco.svg",
+          "sha256": "77e0183d2396b97653c71088ad892861cc8491b6dcf783a71c35be6922d2b4a7"
+        },
+        {
+          "path": "torno-rapp-calendario-ano-base.svg",
+          "sha256": "849a00d89049e538c83ded267a2cf56a5f08857068de173f2eebdde5e80c5987"
+        },
+        {
+          "path": "torno-rapp-formulario-origem-campos.svg",
+          "sha256": "455c496e0051f4719ecf596394e8e884c2d785c38e77740962eb7589d06abd55"
+        }
+      ]
     }
   ]
 }

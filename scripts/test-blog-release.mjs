@@ -152,6 +152,7 @@ const expected = [
   ['torno-artigo-pt-20261216-duimp-importacao', '/blog/duimp-importacao-catalogo-produtos-sistema-aceite/', 'da7f4fe35587ab544254beb97b20334cb7b6d33a7781d6b473a3589930d1aa90', ['torno-duimp-mapa-dependencias.svg', 'torno-duimp-sequencia-portal.svg', 'torno-duimp-matriz-prontidao.svg']],
   ['torno-artigo-pt-20261216-s2240-ppp-eletronico', '/blog/s2240-ppp-eletronico-condicoes-ambientais-sistema-aceite/', '1aeb9873648def952105396f029b065ab2c65d8dc606774498cb5f7757c0b049', ['torno-s2240-funil-laudo-evento.svg', 'torno-s2240-planta-ambientes.svg', 'torno-s2240-linha-tempo-versoes.svg']],
   ['torno-artigo-pt-20261217-siproquim-produtos-quimicos-controlados', '/blog/siproquim-produtos-quimicos-controlados-mapas-sistema-aceite/', '971304780d610c8885982bb363e030d58f0395033f5cfd36882e989d6d06ea3a', ['torno-siproquim-frasco-cadastro.svg', 'torno-siproquim-fluxo-documentos-mapa.svg', 'torno-siproquim-tanque-balanco-mes.svg']],
+  ['torno-artigo-pt-20261217-rapp-ibama-relatorio-anual', '/blog/rapp-ibama-relatorio-anual-dados-sistema-aceite/', '3d88674650b5c882bcecb26e4f90b34457092150da625b46a076494384e456ca', ['torno-rapp-formulario-origem-campos.svg', 'torno-rapp-calendario-ano-base.svg', 'torno-rapp-balanco-massa-aco.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));
