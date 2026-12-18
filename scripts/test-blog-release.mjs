@@ -156,6 +156,7 @@ const expected = [
   ['torno-artigo-pt-20261217-drawback-suspensao-ato-concessorio', '/blog/drawback-suspensao-ato-concessorio-controle-sistema-aceite/', '28403dd2e3f219841a6354b1c081875b7c12ce959feabfa501bcd7af88ba8295', ['torno-drawback-extrato-saldo-ato.svg', 'torno-drawback-vinculos-documentos.svg', 'torno-drawback-linha-tempo-prazos.svg']],
   ['torno-artigo-pt-20261218-inventario-emissoes-gee-dados-atividade', '/blog/inventario-emissoes-gee-dados-atividade-sistema-aceite/', '425f775d9e38fe38869d28bf78f408a9fe28d732cc0792d3bec29cffdea474d1', ['torno-gee-mapa-documento-tco2e.svg', 'torno-gee-ficha-fator-emissao.svg', 'torno-gee-barras-escopos-fontes.svg']],
   ['torno-artigo-pt-20261218-ppap-aprovacao-peca-producao', '/blog/ppap-aprovacao-peca-producao-sistema-aceite/', '44d30f2e9ee9cebf1601128501bd6674c7ab7422f07b7fb848bc3ccc9de954d4', ['torno-ppap-dossie-abas.svg', 'torno-ppap-psw-anotado.svg', 'torno-ppap-estados-submissao.svg']],
+  ['torno-artigo-pt-20261218-plr-participacao-lucros-resultados', '/blog/plr-participacao-lucros-resultados-calculo-sistema-aceite/', '58a347e64911e61e34664b4771f62bbb435211e88a351efc9e0958eee4c3e172', ['torno-plr-cascata-fator.svg', 'torno-plr-regua-ano-civil.svg', 'torno-plr-memoria-calculo.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));

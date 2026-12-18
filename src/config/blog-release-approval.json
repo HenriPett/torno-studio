@@ -4236,6 +4236,36 @@
           "sha256": "e83fcdb4c1c8fb75c0670855dfd109055b43ce78b05650652dd8f68232d50f92"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261218-plr-participacao-lucros-resultados",
+      "intentId": "buyer-plr-profit-sharing-program-calculation-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/plr-participacao-lucros-resultados-calculo-sistema-aceite/",
+      "contentRevision": "58a347e64911e61e34664b4771f62bbb435211e88a351efc9e0958eee4c3e172",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-18T21:28:38Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-18T21:23:39Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-18-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-18T21:23:39Z; correções: exceção da PLR paga após o desligamento no eSocial descrita como restrição com exceções; condição do art. 2º §4º da Lei 10.101 para metas de saúde e segurança; \"ano do recebimento ou crédito\" (art. 3º §5º); §10 (pensão alimentícia) com a lista completa de títulos; §3º do art. 3º-A da Lei 15.270 (13º) para sustentar a leitura sobre a PLR; complemento de junho de 2027 como 3º pagamento só se a antecipação prevista ocorrer; \"dentro da faixa de isenção\". Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-18T21:28:08Z.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico, trabalhista nem tributário; sem recomendar software nem consultoria; sem empresa real como exemplo; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-plr-cascata-fator.svg",
+          "sha256": "1546c9d57d508c74793552abb61f5623a1e45dc3a9401f5ad6217761a1d24fd1"
+        },
+        {
+          "path": "torno-plr-memoria-calculo.svg",
+          "sha256": "f1bc49c2851f75e368526dc1a5e6112bed9253e4f449df139bb7076f8472c60c"
+        },
+        {
+          "path": "torno-plr-regua-ano-civil.svg",
+          "sha256": "bb5fe45065d9958059eb2096def8e54cbb864a783500e4da45fddfa52c68369d"
+        }
+      ]
     }
   ]
 }
