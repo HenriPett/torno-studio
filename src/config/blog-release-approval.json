@@ -4176,6 +4176,36 @@
           "sha256": "f69f37bfae9b04370042770ee18de3c2ca234fefba2a2736ca0a5e983927b19a"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261218-inventario-emissoes-gee-dados-atividade",
+      "intentId": "buyer-ghg-emissions-inventory-activity-data-emission-factors-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/inventario-emissoes-gee-dados-atividade-sistema-aceite/",
+      "contentRevision": "425f775d9e38fe38869d28bf78f408a9fe28d732cc0792d3bec29cffdea474d1",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-18T11:47:32Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-18T11:38:07Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-18-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-18T11:38:07Z; correções: consulta do MME de 16/12/2026 restrita a fatores de emissão do setor elétrico (margens), sem afirmar mudança do fator médio; consultas do Programa Brasileiro de MRV e do PBCE abertas em 07/12/2026 até 05/02/2027 (fontes secundárias); data da atualização do escopo 2 do GHG Protocol (outubro de 2026); paráfrase da página da FGV; limite da DD CETESB 083/2024/A. Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-18T11:44:31Z, sem bloqueantes e sem edições.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer regulatório, ambiental nem contábil; sem recomendar software nem fornecedor; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-gee-barras-escopos-fontes.svg",
+          "sha256": "da483cdab89ed95428b4148e4e65c75216eb08f79d0f8fbcab647bfd5ad3e647"
+        },
+        {
+          "path": "torno-gee-ficha-fator-emissao.svg",
+          "sha256": "bad38f123421812ad70ee3c8b0391e3c7b89ef03b2222545b7b77c7607284e68"
+        },
+        {
+          "path": "torno-gee-mapa-documento-tco2e.svg",
+          "sha256": "7493ad58bf0231af6a1751e3c5b8e9341802eba3b0e8e4bae9d048e4c637636e"
+        }
+      ]
     }
   ]
 }
