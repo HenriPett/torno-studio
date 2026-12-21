@@ -158,6 +158,7 @@ const expected = [
   ['torno-artigo-pt-20261218-ppap-aprovacao-peca-producao', '/blog/ppap-aprovacao-peca-producao-sistema-aceite/', '44d30f2e9ee9cebf1601128501bd6674c7ab7422f07b7fb848bc3ccc9de954d4', ['torno-ppap-dossie-abas.svg', 'torno-ppap-psw-anotado.svg', 'torno-ppap-estados-submissao.svg']],
   ['torno-artigo-pt-20261218-plr-participacao-lucros-resultados', '/blog/plr-participacao-lucros-resultados-calculo-sistema-aceite/', '58a347e64911e61e34664b4771f62bbb435211e88a351efc9e0958eee4c3e172', ['torno-plr-cascata-fator.svg', 'torno-plr-regua-ano-civil.svg', 'torno-plr-memoria-calculo.svg']],
   ['torno-artigo-pt-20261221-expedicao-produtos-perigosos', '/blog/expedicao-produtos-perigosos-transporte-sistema-aceite/', '3a9d520e8bd31be3ce1fb967fa94b32f1620ff197bb4d473ce7b711bf674efe6', ['torno-perigosos-matriz-carregamento.svg', 'torno-perigosos-carga-limite.svg', 'torno-perigosos-cancela-liberacao.svg']],
+  ['torno-artigo-pt-20261221-gestao-mudancas-moc', '/blog/gestao-mudancas-moc-processo-industrial-sistema-aceite/', '5b280d760003d30f4eda10c6d6fc5bfed8bb97804172fbaef7e5aba574d53403', ['torno-moc-formulario-pedido.svg', 'torno-moc-raias-disciplinas.svg', 'torno-moc-temporarias-semaforo.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));

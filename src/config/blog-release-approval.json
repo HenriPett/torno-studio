@@ -4296,6 +4296,36 @@
           "sha256": "0fd854ce5818e0ffcebf8394f241653e1291671f334ebf953b35ccac6cdd1237"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261221-gestao-mudancas-moc",
+      "intentId": "buyer-management-of-change-moc-industrial-process-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/gestao-mudancas-moc-processo-industrial-sistema-aceite/",
+      "contentRevision": "5b280d760003d30f4eda10c6d6fc5bfed8bb97804172fbaef7e5aba574d53403",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-21T15:29:22Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-21T15:22:46Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — meio-dia\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-21-1200-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-21T15:22:46Z; correções: definição completa do glossário da NR-20 e menção no Anexo I; item 20.9.1.1 a restrito a classes II e III com unidades de processo; 20.14.2 b com derramamentos; NR-13 com itens de tubulação e tanques (13.6.1.4 c e 13.7.1.4 c); NR-1 1.5.4.2.1 com 'perigos e riscos' e escopo; OSHA como vocabulário que circula, não origem; generalização retirada; Apêndice D da minuta da ANP declarado não lido; datas da CP 21/2026 e republicação da Resolução ANP 5/2014. Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-21T15:28:58Z, sem bloqueantes e sem edições.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer técnico, jurídico nem regulatório; sem recomendar software nem consultoria; sem empresa real como exemplo; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-moc-formulario-pedido.svg",
+          "sha256": "9e884695850a9a48ee895cc015d86cb9d6d0ad9df7f65c7867d3ce276dafa798"
+        },
+        {
+          "path": "torno-moc-raias-disciplinas.svg",
+          "sha256": "97c9d5334ddbca1b0fad46c1311bcf218ebc1bea937aa709287f8ab18b1eddc2"
+        },
+        {
+          "path": "torno-moc-temporarias-semaforo.svg",
+          "sha256": "1df98102fd0db7730d0d3ee5c4ed2e8170d22bf12062bd5db22e993eadeaf10c"
+        }
+      ]
     }
   ]
 }
