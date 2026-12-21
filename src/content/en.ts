@@ -90,11 +90,11 @@ export const en: SiteCopy = {
   privacy: {
     title: 'Privacy',
     updatedLabel: 'Last updated',
-    updated: '2026-10-09',
+    updated: '2026-11-29',
     sections: [
       {
         title: "Summary",
-        body: "This site presents Torno's work. It has no sign-up and no forms. We use measurement and advertising cookies only if you accept them in the cookie notice; declining changes nothing on the site. This policy follows the EU General Data Protection Regulation (GDPR) and Brazil's data protection law (LGPD).",
+        body: "This site presents Torno's work. It has no sign-up and no forms. We use measurement and advertising cookies only if you accept them in the cookie notice; declining changes nothing on the site. The \"Business outreach\" section explains how we use professional contact details when we write to companies. This policy follows the EU General Data Protection Regulation (GDPR) and Brazil's data protection law (LGPD).",
       },
       {
         title: "Who handles your data",
@@ -107,6 +107,10 @@ export const en: SiteCopy = {
       {
         title: "Why, and on what legal basis",
         body: "Technical logs keep the site running and secure: legitimate interests (GDPR Art. 6(1)(f); LGPD Art. 7, IX). Booking and email data, including your answer to the Calendly question, let us schedule and hold the call and prepare a proposal at your request: steps prior to entering a contract (GDPR Art. 6(1)(b); LGPD Art. 7, V). The embedded Calendly scheduler, passing on where your visit came from, advertising cookies and the conversion notice to Google Ads rely on your consent (GDPR Art. 6(1)(a); LGPD Art. 7, I), which you can withdraw at any time. Where Brazilian law requires us to keep something, such as tax records, the basis is legal obligation under the LGPD (Art. 7, II) and, under the GDPR, our legitimate interest in complying with it (Art. 6(1)(f)).",
+      },
+      {
+        title: "Business outreach",
+        body: "Beyond the site, Torno emails managers at manufacturing companies to introduce its services. We use only professional contact details: name, job title, company and work email, plus the source and date we found them. They come from public sources tied to the person's work, such as the company's website and professional LinkedIn profiles viewed one at a time. When the email isn't published, it may be built from the company's address pattern (for example, firstname.lastname), and the message says so. We don't use personal emails or phone numbers, sensitive data or purchased lists, and we don't sell or pass on this data. The legal basis is our legitimate interest in presenting Torno's work (LGPD Art. 7, IX, and Art. 10, I; GDPR Art. 6(1)(f)). We send at most 3 emails per person and stop when they reply. The data stays in our email and in a contact spreadsheet, with access restricted to Torno; a sending or address-verification tool, if used, acts only on our behalf. With no reply, we delete the data 90 days after the last email. To opt out, reply \"stop\" to any message or write to the contact at the end of this page, which reaches the controller: we stop the same day, delete your data and keep only the email and date on a block list so we don't write again. Through the same contact you can ask where your data came from and exercise the other rights described under \"Your rights\".",
       },
       {
         title: "Cookies and browser storage",
