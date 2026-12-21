@@ -4266,6 +4266,36 @@
           "sha256": "bb5fe45065d9958059eb2096def8e54cbb864a783500e4da45fddfa52c68369d"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261221-expedicao-produtos-perigosos",
+      "intentId": "buyer-dangerous-goods-road-shipment-onu-data-strpp-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/expedicao-produtos-perigosos-transporte-sistema-aceite/",
+      "contentRevision": "3a9d520e8bd31be3ce1fb967fa94b32f1620ff197bb4d473ce7b711bf674efe6",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-21T11:48:31Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-21T11:42:09Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-21-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-21T11:42:09Z; correções: objeto da AP 7/2026 da ANTT (revisão da 5.998, contribuições de 15/05 a 28/06/2026, sem vigência definida); leiaute 3.00b do MDF-e mantém o grupo peri; dispensa da ficha de emergência atribuída às perguntas frequentes; dispensa do STRPP descrita pelo item 3.4.3 com ressalva da correspondência na 5.998. Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-21T11:46:57Z, sem bloqueantes; edições: condição do art. 29, VI (sinalização quando o transportador não a possuir) no lead, na lista e na seção; bastidor da sessão retirado do corpo e da nota de fontes; \"Resolução 5.998\" em vez de \"Lei\" na tabela; integrador alinhou o claim do frontmatter ao art. 29, VI.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer técnico, jurídico nem regulatório; sem classificar produto; sem recomendar software nem consultoria; sem empresa real como exemplo; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-perigosos-cancela-liberacao.svg",
+          "sha256": "8d049458e838d31eeb902024b54ba1f37ded3b0ed8413678ae644bd4b708f561"
+        },
+        {
+          "path": "torno-perigosos-carga-limite.svg",
+          "sha256": "73e181300913356c34432f187b0fbedd97efc7c82c7dbd981df1bd589050d157"
+        },
+        {
+          "path": "torno-perigosos-matriz-carregamento.svg",
+          "sha256": "0fd854ce5818e0ffcebf8394f241653e1291671f334ebf953b35ccac6cdd1237"
+        }
+      ]
     }
   ]
 }
