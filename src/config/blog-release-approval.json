@@ -4326,6 +4326,36 @@
           "sha256": "1df98102fd0db7730d0d3ee5c4ed2e8170d22bf12062bd5db22e993eadeaf10c"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261221-fmea-processo-plano-controle",
+      "intentId": "buyer-process-fmea-action-priority-control-plan-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/fmea-processo-plano-controle-sistema-aceite/",
+      "contentRevision": "973d8e31d1aff26e96d580f02e63cd00c384cd912fb361254162b45772f0f32c",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-21T21:29:44Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-21T21:19:06Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste\") e autorização permanente registrada em 04/11/2026, atualizada em 07/11/2026; execução 2026-12-21-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-21T21:19:06Z; correções: idioma das edições na página da AIAG para o Brasil; FMEA-4 só mencionado; cadeia de falha do passo 4; trecho final da matriz da DNV lido; 'comum em planilhas' retirado e simulação de Barsalou completada (AP Alta e Média, 5.275) com a ressalva do autor; 'muitas empresas' trocado; gatilhos marcados como interpretação; linha 20.4 retirada da RNC de 18/03; papéis de carga da tabela de AP coerentes com a matriz de permissões; 'ação não exigida' na AP Baixa. Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-21T21:28:01Z, sem bloqueantes; uma edição de concordância ('a AP sai da tabela cadastrada').",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer técnico, de certificação nem de auditoria; sem reproduzir a tabela de prioridade de ação do manual; sem recomendar software nem consultoria; sem empresa real como exemplo; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-fmea-mesmo-npr-ap-oposto.svg",
+          "sha256": "a3e8108694c07a947aceae4031bd35127f53deb044a99620873c0ffda99eda98"
+        },
+        {
+          "path": "torno-fmea-cadeia-plano-instrucao.svg",
+          "sha256": "afd7d31c0005964b4adefc16a976ccf0f09cd9b186d6ca3a833c70c5a410ef50"
+        },
+        {
+          "path": "torno-fmea-linha-tempo-gatilhos.svg",
+          "sha256": "edfd822eb053356c32c429e563c732130af2db56e8dd3cc6e081191006f6dd0c"
+        }
+      ]
     }
   ]
 }
