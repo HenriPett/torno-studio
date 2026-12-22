@@ -1390,6 +1390,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-cbs-cascata-diferencas.svg', digest: 'be4b6849851617a271ccb8897294a2e3204f382337bc1e7abbaaa257607cb915' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261222-documentacao-terceirizados', intent_id: 'buyer-contractor-labor-documents-monthly-check-payment-release-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/controle-documentacao-terceirizados-pagamento-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/controle-documentacao-terceirizados-pagamento-sistema-aceite/`,
+    digest: '1f52061c552b98559977f3351cd69d9443c8c3cba659eb9cf0f0613911ba8c21', digestScope: 'file',
+    assets: [
+      { path: 'torno-terceiros-folha-chamada.svg', digest: 'ead56d32ff9bdaaa5c6c938fa228cbbc5339851bef1ec7263bd1450d70e15895' },
+      { path: 'torno-terceiros-regua-certidao.svg', digest: '7fe9d2fdb1dd25deea71bf77ebbbf727798b81e66abad0f58ee76ab3e5f31069' },
+      { path: 'torno-terceiros-fluxo-pendencia.svg', digest: 'f81110f30f5902a281821f946ac2c0fa1d59e6a51818d15c75cee93bbed3df15' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1618,6 +1628,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261222-documentacao-terceirizados": [
+        {"asset": "./torno-terceiros-folha-chamada.svg", "alt": "Folha de chamada em uma prancheta, com o selo exemplo fictício, intitulada CT-102, competência 11/2026: a guia está paga e falta uma pessoa. Seis linhas, Ana, Bruno, Carlos, Daniela, Eduardo e Fátima, e três colunas de carimbo: no contrato, na folha e na guia paga. Todas as linhas têm os três carimbos, exceto Carlos, que tem contrato e folha e um espaço vazio contornado em vermelho na guia paga. Totais no rodapé: 6 no contrato, 6 na folha, 5 na guia. Etiqueta abaixo do nome de Carlos: FGTS esperado, R$ 280.", "caption": "Exemplo fictício: contrato, pessoas e valores inventados. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-terceiros-regua-certidao.svg", "alt": "Régua do mês de dezembro de 2026, do dia 15 ao dia 31, com o selo exemplo fictício, intitulada A certidão acaba antes do pagamento. Três marcas na régua: sexta 18, vencimento do FGTS de novembro; segunda 21, conferência; segunda 28, pagamento. Uma fita azul representa a certidão federal da Gama, emitida em 27/06/2026, e termina cortada na quinta 24. Entre 25 e 28 há um trecho vermelho vazio com a legenda 4 dias sem cobertura até o pagamento. Uma segunda fita, verde, começa na segunda 28 e segue além da régua: nova certidão, válida até 26/06/2027.", "caption": "Exemplo fictício, com validade de 180 dias contada da emissão. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-terceiros-fluxo-pendencia.svg", "alt": "Fluxo de decisão vertical, com o selo modelo da Torno, intitulado Faltou um documento: o que o sistema faz. Primeira pergunta: o prazo do documento já passou? Se não, a situação é ainda no prazo. Se sim, segunda pergunta: existe regra aprovada pelo jurídico para este contrato? Se não, o sistema não retém e pede decisão. Se sim, aplica o efeito escrito na regra: avisar, pedir decisão ou suspender o valor previsto. Os dois caminhos chegam a uma caixa final: registro com pessoa, valor, motivo, alçada e data. Faixa lateral: a decisão sai antes do vencimento da nota.", "caption": "Modelo de recomendação. O efeito de cada pendência é definido no contrato, com o jurídico. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261222-apuracao-assistida-cbs": [
         {"asset": "./torno-cbs-calendario-abril.svg", "alt": "Página de calendário de parede de abril de 2027 com o selo exemplo condicional, intitulada Competência março: o mês da conferência. Quinta 15 está marcada como apuração disponível; terça 20, como limite para quem entrega DeRE; quarta 21, como feriado de Tiradentes; sexta 30, em vermelho, como último dia para ajustar e para recolher o saldo estimado. Os dez dias úteis entre 16 e 30 estão sombreados como janela de conferência. Uma aba lateral de maio mostra segunda 31, vencimento do saldo a recolher. Rodapé: vale se o início em 01/03/2027 se mantiver; situação em 22/12/2026.", "caption": "Exemplo condicional, calculado com o Decreto 12.955/2026 e o Ato Conjunto nº 15/2026, considerando só feriados nacionais. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-cbs-mesa-triagem.svg", "alt": "Mesa de triagem vista de cima com os selos modelo da Torno e exemplo fictício, intitulada Cada documento cai em uma caixa. Seis escaninhos, cada um com a causa e o dono: bate, sem dono, só registra; só na Receita, fiscal; só no ERP, fiscal com TI; valor ou período diferente, fiscal; cancelamento ou devolução, faturamento; crédito a apropriar, compras e financeiro. Cinco fichas fictícias aparecem nos escaninhos: NF-e 207 em só na Receita; NF-e 4533 em só no ERP; NF-e 990 em valor ou período diferente; NF-e 4512 em cancelamento ou devolução; NF-e 881 em crédito a apropriar.", "caption": "Documentos fictícios. As caixas e os donos são recomendação da Torno. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},

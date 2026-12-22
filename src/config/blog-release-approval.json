@@ -4416,6 +4416,36 @@
           "sha256": "be4b6849851617a271ccb8897294a2e3204f382337bc1e7abbaaa257607cb915"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261222-documentacao-terceirizados",
+      "intentId": "buyer-contractor-labor-documents-monthly-check-payment-release-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/controle-documentacao-terceirizados-pagamento-sistema-aceite/",
+      "contentRevision": "1f52061c552b98559977f3351cd69d9443c8c3cba659eb9cf0f0613911ba8c21",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-22T21:23:03Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-22T21:19:51Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\"); execução 2026-12-22-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-22T21:19:51Z; correções: guia do FGTS por tomador, 13º em novembro, alcance da CNDT, atribuição das decisões do STJ e do TJSP, link do manual do FGTS Digital. Depois dela, o integrador ajustou uma expressão do alt da figura 1. Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-22T21:22:33Z, sem bloqueantes e sem edições.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico; sem recomendar software; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-terceiros-folha-chamada.svg",
+          "sha256": "ead56d32ff9bdaaa5c6c938fa228cbbc5339851bef1ec7263bd1450d70e15895"
+        },
+        {
+          "path": "torno-terceiros-regua-certidao.svg",
+          "sha256": "7fe9d2fdb1dd25deea71bf77ebbbf727798b81e66abad0f58ee76ab3e5f31069"
+        },
+        {
+          "path": "torno-terceiros-fluxo-pendencia.svg",
+          "sha256": "f81110f30f5902a281821f946ac2c0fa1d59e6a51818d15c75cee93bbed3df15"
+        }
+      ]
     }
   ]
 }
