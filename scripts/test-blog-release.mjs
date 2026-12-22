@@ -161,6 +161,7 @@ const expected = [
   ['torno-artigo-pt-20261221-gestao-mudancas-moc', '/blog/gestao-mudancas-moc-processo-industrial-sistema-aceite/', '5b280d760003d30f4eda10c6d6fc5bfed8bb97804172fbaef7e5aba574d53403', ['torno-moc-formulario-pedido.svg', 'torno-moc-raias-disciplinas.svg', 'torno-moc-temporarias-semaforo.svg']],
   ['torno-artigo-pt-20261221-fmea-processo-plano-controle', '/blog/fmea-processo-plano-controle-sistema-aceite/', '973d8e31d1aff26e96d580f02e63cd00c384cd912fb361254162b45772f0f32c', ['torno-fmea-mesmo-npr-ap-oposto.svg', 'torno-fmea-cadeia-plano-instrucao.svg', 'torno-fmea-linha-tempo-gatilhos.svg']],
   ['torno-artigo-pt-20261222-pgr-inventario-riscos-plano-acao', '/blog/pgr-inventario-riscos-plano-acao-nr-1-sistema-aceite/', '0403e18a3ce3d62c2f9ebe394948da3e9514c42084e9ff3dc80ce2452a211bf2', ['torno-pgr-linha-inventario-aninhada.svg', 'torno-pgr-gatilhos-radial.svg', 'torno-pgr-supressao-grupo-pequeno.svg']],
+  ['torno-artigo-pt-20261222-apuracao-assistida-cbs', '/blog/apuracao-assistida-cbs-conferencia-erp-sistema-aceite/', '8124081c1bcbe992f91335087312170f45d1ab9d1482991c09d1db01525a2f68', ['torno-cbs-calendario-abril.svg', 'torno-cbs-mesa-triagem.svg', 'torno-cbs-cascata-diferencas.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));
