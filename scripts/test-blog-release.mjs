@@ -163,6 +163,7 @@ const expected = [
   ['torno-artigo-pt-20261222-pgr-inventario-riscos-plano-acao', '/blog/pgr-inventario-riscos-plano-acao-nr-1-sistema-aceite/', '0403e18a3ce3d62c2f9ebe394948da3e9514c42084e9ff3dc80ce2452a211bf2', ['torno-pgr-linha-inventario-aninhada.svg', 'torno-pgr-gatilhos-radial.svg', 'torno-pgr-supressao-grupo-pequeno.svg']],
   ['torno-artigo-pt-20261222-apuracao-assistida-cbs', '/blog/apuracao-assistida-cbs-conferencia-erp-sistema-aceite/', '8124081c1bcbe992f91335087312170f45d1ab9d1482991c09d1db01525a2f68', ['torno-cbs-calendario-abril.svg', 'torno-cbs-mesa-triagem.svg', 'torno-cbs-cascata-diferencas.svg']],
   ['torno-artigo-pt-20261222-documentacao-terceirizados', '/blog/controle-documentacao-terceirizados-pagamento-sistema-aceite/', '1f52061c552b98559977f3351cd69d9443c8c3cba659eb9cf0f0613911ba8c21', ['torno-terceiros-folha-chamada.svg', 'torno-terceiros-regua-certidao.svg', 'torno-terceiros-fluxo-pendencia.svg']],
+  ['torno-artigo-pt-20261223-ciot-piso-minimo-vale-pedagio', '/blog/ciot-piso-minimo-frete-vale-pedagio-sistema-aceite/', 'f37f495c4417fecc73ca290df07025b67ed23069fbfb22ee4f3d0dee9ec57359', ['torno-ciot-placa-quem-gera.svg', 'torno-ciot-pedagio-embutido.svg', 'torno-ciot-regua-viagem.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));

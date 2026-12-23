@@ -4446,6 +4446,36 @@
           "sha256": "f81110f30f5902a281821f946ac2c0fa1d59e6a51818d15c75cee93bbed3df15"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261223-ciot-piso-minimo-vale-pedagio",
+      "intentId": "buyer-freight-hiring-ciot-minimum-floor-toll-voucher-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/ciot-piso-minimo-frete-vale-pedagio-sistema-aceite/",
+      "contentRevision": "f37f495c4417fecc73ca290df07025b67ed23069fbfb22ee4f3d0dee9ec57359",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-23T11:29:34Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-23T11:27:58Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\"); execução 2026-12-23-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-23T11:27:58Z; correções: delegação do CIOT, ETC equiparada, data da tabela na contingência, cancelamento, conta do TAC, exceções do vale-pedágio, revisão da metodologia do piso e fontes. Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às ~2026-12-23T11:29Z, sem bloqueantes; edições: uma vírgula, nota sob os critérios de aceite e posição de um rótulo na figura do pedágio.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico; sem recomendar software; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-ciot-placa-quem-gera.svg",
+          "sha256": "e3f1c61f26e41c8eff9d58c9ace3cad699156476bb3cc7e8c8702e27f253fe4e"
+        },
+        {
+          "path": "torno-ciot-pedagio-embutido.svg",
+          "sha256": "6fcf91f2319d853b600bdf0a8242e8de4cda13a2f8ab33cf01ccd96cd988ca48"
+        },
+        {
+          "path": "torno-ciot-regua-viagem.svg",
+          "sha256": "4c40cf319e508e751e689426f252363cd0df30360dba5fddc6082d3404cc1085"
+        }
+      ]
     }
   ]
 }

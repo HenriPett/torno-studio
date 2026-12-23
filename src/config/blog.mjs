@@ -1400,6 +1400,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-terceiros-fluxo-pendencia.svg', digest: 'f81110f30f5902a281821f946ac2c0fa1d59e6a51818d15c75cee93bbed3df15' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261223-ciot-piso-minimo-vale-pedagio', intent_id: 'buyer-freight-hiring-ciot-minimum-floor-toll-voucher-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/ciot-piso-minimo-frete-vale-pedagio-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/ciot-piso-minimo-frete-vale-pedagio-sistema-aceite/`,
+    digest: 'f37f495c4417fecc73ca290df07025b67ed23069fbfb22ee4f3d0dee9ec57359', digestScope: 'file',
+    assets: [
+      { path: 'torno-ciot-placa-quem-gera.svg', digest: 'e3f1c61f26e41c8eff9d58c9ace3cad699156476bb3cc7e8c8702e27f253fe4e' },
+      { path: 'torno-ciot-pedagio-embutido.svg', digest: '6fcf91f2319d853b600bdf0a8242e8de4cda13a2f8ab33cf01ccd96cd988ca48' },
+      { path: 'torno-ciot-regua-viagem.svg', digest: '4c40cf319e508e751e689426f252363cd0df30360dba5fddc6082d3404cc1085' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1628,6 +1638,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261223-ciot-piso-minimo-vale-pedagio": [
+        {"asset": "./torno-ciot-placa-quem-gera.svg", "alt": "Placa rodoviária verde intitulada Quem gera o CIOT, com uma estrada que se divide em quatro saídas. Saída 1: embarcador contrata TAC ou equiparado; gera o embarcador, por instituição de pagamento. Saída 2: embarcador contrata ETC, que executa; gera a ETC, pelo sistema da ANTT ou por instituição de pagamento. Saída 3: ETC subcontrata TAC; gera a ETC que subcontratou, por instituição de pagamento. Saída 4: ETC subcontrata outra ETC; gera a ETC que executa, pelo sistema da ANTT ou por instituição de pagamento. Placa menor abaixo: empresa pequena pode ser equiparada a TAC; confira a frota no RNTRC.", "caption": "Resumo da Lei 13.703/2018, art. 7º, e da Portaria SUROC 6/2026, art. 3º. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-ciot-pedagio-embutido.svg", "alt": "Barra horizontal com o selo exemplo fictício, intitulada R$ 4.600,00 com pedágio incluso não alcança o piso. A barra da proposta soma R$ 4.600,00 e se divide em frete, R$ 4.280,00, e pedágio, R$ 320,00. Abaixo, a barra do piso mede R$ 4.439,28, formada por deslocamento, 500 km vezes 7,5347, R$ 3.767,35, e carga e descarga, R$ 671,93. Uma linha vertical marca o piso e cruza o trecho do pedágio. Entre o fim do frete e a linha, a diferença destacada em vermelho: faltam R$ 159,28. Duas notas: comparação ingênua, 4.600,00 contra 4.439,28, passa com folga de R$ 160,72; comparação correta, 4.280,00 contra 4.439,28, bloqueia. Rodapé: tabela A, carga geral, 6 eixos, Portaria SUROC 22/2026.", "caption": "Exemplo fictício: rota, proposta e pedágio inventados; coeficientes da Portaria SUROC 22/2026. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-ciot-regua-viagem.svg", "alt": "Linha do tempo da viagem, com o selo exemplo fictício, intitulada Depois de segunda, 8h, não dá mais para cancelar. Sete marcos em janeiro de 2027. Quinta 07/01, 10h: validar arranjo, eixos, piso e pedágio. Sexta 08/01, 14h: gerar o CIOT. Segunda 11/01, 8h: limite de cancelamento, 24 h antes do início. Segunda 11/01, 15h: vale-pedágio fornecido; o limite é o embarque. Terça 12/01, 7h30: MDF-e autorizado com o CIOT; início da viagem às 8h. Quarta 13/01, 18h: término previsto. Segunda 18/01: limite para encerrar, 5 dias após o término previsto. O trecho entre sexta 14h e segunda 8h aparece em verde, com a legenda ainda cancela. O trecho entre segunda 8h e terça 8h aparece em vermelho, com a legenda erro sem cancelamento no prazo.", "caption": "Exemplo fictício, com prazos da Portaria SUROC 6/2026 para lotação, contados em horas e dias corridos. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261222-documentacao-terceirizados": [
         {"asset": "./torno-terceiros-folha-chamada.svg", "alt": "Folha de chamada em uma prancheta, com o selo exemplo fictício, intitulada CT-102, competência 11/2026: a guia está paga e falta uma pessoa. Seis linhas, Ana, Bruno, Carlos, Daniela, Eduardo e Fátima, e três colunas de carimbo: no contrato, na folha e na guia paga. Todas as linhas têm os três carimbos, exceto Carlos, que tem contrato e folha e um espaço vazio contornado em vermelho na guia paga. Totais no rodapé: 6 no contrato, 6 na folha, 5 na guia. Etiqueta abaixo do nome de Carlos: FGTS esperado, R$ 280.", "caption": "Exemplo fictício: contrato, pessoas e valores inventados. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-terceiros-regua-certidao.svg", "alt": "Régua do mês de dezembro de 2026, do dia 15 ao dia 31, com o selo exemplo fictício, intitulada A certidão acaba antes do pagamento. Três marcas na régua: sexta 18, vencimento do FGTS de novembro; segunda 21, conferência; segunda 28, pagamento. Uma fita azul representa a certidão federal da Gama, emitida em 27/06/2026, e termina cortada na quinta 24. Entre 25 e 28 há um trecho vermelho vazio com a legenda 4 dias sem cobertura até o pagamento. Uma segunda fita, verde, começa na segunda 28 e segue além da régua: nova certidão, válida até 26/06/2027.", "caption": "Exemplo fictício, com validade de 180 dias contada da emissão. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
