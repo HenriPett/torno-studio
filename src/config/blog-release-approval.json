@@ -4506,6 +4506,36 @@
           "sha256": "3ae3a1e154720958d0e7f9f5e187953c08851c235d7a8dd0f1ab5fe0e5020f99"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261223-campanha-recall",
+      "intentId": "buyer-recall-campaign-affected-units-contact-completion-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/campanha-recall-produto-sistema-aceite/",
+      "contentRevision": "561c93ff8f27b6fe5c6199e81e32951e6410d2e51cdc84d2500b242c100ef43b",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-23T21:25:14Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-23T21:18:00Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\"); execução 2026-12-23-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-23T21:18Z; correções: lógica do índice no boletim, tabela do MJ, prazo de 15 dias úteis, campanha em etapas, art. 131 do CTB, ressalva dos percentuais e datas da OCDE. Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-23T21:23Z, sem bloqueantes, com uma edição de clareza; depois dela, o integrador só trocou no alt da terceira figura \"Entre as folhas\" por \"Acima das folhas\", ressalva do próprio revisor.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico; sem recomendar software; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-recall-painel-unidades.svg",
+          "sha256": "fe61ed85c0f7b4e3495b7275c65702d33187787d0d8ab73b92ee2c3934c5a1e2"
+        },
+        {
+          "path": "torno-recall-jarras-indice.svg",
+          "sha256": "12ec71e330e6dbf005683bbe2b78e07aac21e13c8a7bc270a45a08bb49511ecf"
+        },
+        {
+          "path": "torno-recall-folhas-versao.svg",
+          "sha256": "3cf413ddc1cac47246fdc5ddf5ce755e9e3e8b44adff899050835985e2f677f1"
+        }
+      ]
     }
   ]
 }
