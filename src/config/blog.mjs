@@ -1440,6 +1440,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-otif-cascata-conciliacao.svg', digest: '661182596d18ce561575bb120481374dd81aa71d5ad844284cb0899e4e528a08' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261204-demurrage-detention', intent_id: 'buyer-container-demurrage-detention-control-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/demurrage-detention-conteiner-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/demurrage-detention-conteiner-sistema-aceite/`,
+    digest: '38d1cb7f0fb60f70829f0a392827ddb6bb310ae678e1d7124214910265ccc9c4', digestScope: 'file',
+    assets: [
+      { path: 'torno-demurrage-calendario-contagem.svg', digest: '221b9e3db8cdd465c4fca9ef5b3160397b842629f33e4df003c4e3d390639f9d' },
+      { path: 'torno-demurrage-dia-um-regras.svg', digest: '90297c348f74681b9a768f7f098048d4e8537d07ec607f8089b64bdf2c0c588b' },
+      { path: 'torno-demurrage-fatura-conferida.svg', digest: 'b6e71ea096de96d841dd407bab64190323c4d0e05236d9fe9e72ba56c567057d' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1668,6 +1678,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261204-demurrage-detention": [
+        {"asset": "./torno-demurrage-calendario-contagem.svg", "alt": "Exemplo fictício. Dois calendários de 10/12/2026 a 08/01/2027, de segunda a domingo, para o mesmo contêiner, marcados com letra e padrão. Contagem da empresa: 10/12, quinta-feira, é a descarga, fora da contagem; dias livres de 11/12 a 20/12; US$ 80 por dia de 21/12 a 25/12; US$ 120 de 26/12 a 30/12; US$ 160 de 31/12 a 04/01 e em 08/01; suspensos 05, 06 e 07/01. São 16 dias cobrados, US$ 1.960. Contagem da fatura: dias livres de 10/12 a 19/12; US$ 80 de 20/12 a 24/12; US$ 120 de 25/12 a 29/12; US$ 160 de 30/12 a 08/01, sem suspensão. São 20 dias cobrados, US$ 2.600.", "caption": "No exemplo fictício, o dia inicial e a suspensão mudam a conta de US$ 1.960 para US$ 2.600. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-demurrage-dia-um-regras.svg", "alt": "Exemplo fictício. Três trilhos de datas, de 09/12 a 20/12/2026, para o mesmo contêiner, com 10 dias livres: o navio chega em 09/12 e a descarga é em 10/12. Regra 1, chegada do navio: o dia 1 é 09/12 e o último dia livre é 18/12. Regra 2, descarga: o dia 1 é 10/12 e o último livre é 19/12. Regra 3, dia seguinte à descarga: o dia 1 é 11/12 e o último livre é 20/12.", "caption": "A regra que define o dia 1 desloca o último dia livre; vale a que estiver no contrato. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-demurrage-fatura-conferida.svg", "alt": "Ilustração de folha de conferência, exemplo fictício. Faixa de US$ 80 por dia: empresa 5 dias, US$ 400; fatura 5 dias, US$ 400; confere. Faixa de US$ 120: empresa 5 dias, US$ 600; fatura 5 dias, US$ 600; confere. Faixa de US$ 160: empresa 6 dias, US$ 960; fatura 10 dias, US$ 1.600; diverge. Total: empresa 16 dias, US$ 1.960; fatura 20 dias, US$ 2.600; diverge. A diferença de US$ 640 soma US$ 160 do dia inicial adiantado, que leva 1 dia a mais à faixa de US$ 160, e US$ 480 da suspensão não aplicada, 3 dias de US$ 160.", "caption": "Conferir faixa a faixa mostra onde está a diferença de US$ 640 do exemplo fictício. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261224-otif-entregas": [
         {"asset": "./torno-otif-circulos-formulas.svg", "alt": "Dois diagramas de círculos sobrepostos com o selo exemplo fictício, intitulados Mesmas taxas, OTIF diferente. Nos dois, um círculo se chama No prazo e o outro, Completo. Diagrama 1, falhas em pedidos diferentes: B só no círculo No prazo, C só no círculo Completo, A, D e E na área comum; contagem conjunta 3 de 5, 60,0%. Diagrama 2, falhas no mesmo pedido: A, C, D e E na área comum, B fora dos dois círculos; contagem conjunta 4 de 5, 80,0%. Faixa abaixo dos dois diagramas: no prazo 80%, completo 80%, multiplicação 64,0% nos dois casos.", "caption": "Exemplo fictício: o diagrama 1 usa os cinco pedidos do artigo; o diagrama 2 supõe que B concentrou as duas falhas. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-otif-relogios-chegada.svg", "alt": "Quatro mostradores de relógio em duas fileiras, ligados em sequência, com o selo exemplo fictício, intitulados Pedido D: qual horário entra na conta. Sob o título, janela de 08:00 a 12:00 em 17/11/2026. Relógio 1, chegada à portaria, 11:50, etiqueta verde no prazo. Relógio 2, check-in, 12:05, etiqueta laranja fora do prazo. Relógio 3, fim da descarga, 14:00, etiqueta laranja fora do prazo. Relógio 4, aceite do recebimento, 14:20, etiqueta laranja fora do prazo. Rodapé: com a chegada, o OTIF dos cinco pedidos é 60,0%; com qualquer um dos outros três eventos, é 40,0%.", "caption": "Exemplo fictício: horários inventados; nos pedidos A, B e E, os quatro eventos ocorreram dentro da janela. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
