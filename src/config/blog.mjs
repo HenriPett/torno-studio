@@ -1450,6 +1450,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-demurrage-fatura-conferida.svg', digest: 'b6e71ea096de96d841dd407bab64190323c4d0e05236d9fe9e72ba56c567057d' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261224-cbam-dados-emissoes', intent_id: 'buyer-cbam-embedded-emissions-data-exporter-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/cbam-exportacao-dados-emissoes-incorporadas-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/cbam-exportacao-dados-emissoes-incorporadas-sistema-aceite/`,
+    digest: 'e1dc858bf56713b15c232e6074f8cad24f2c1d1a1b541ac295223eaef8a8b08e', digestScope: 'file',
+    assets: [
+      { path: 'torno-cbam-fluxo-massa-precursor.svg', digest: 'ba6df71d57a7a8d13c5319a29ed0cc08f1005bc2643d2b478a7536ab0a166594' },
+      { path: 'torno-cbam-pilha-parcelas.svg', digest: 'fb4dd82b6593902a598dc408648915fb827bdf00f0cab45efc1e0b75fe8254e4' },
+      { path: 'torno-cbam-linha-prazos.svg', digest: 'd70e8bc13c870a5d58c148e979e62dbd16bcfb632f033d1f9e9547b510c9253e' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1678,6 +1688,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261224-cbam-dados-emissoes": [
+        {"asset": "./torno-cbam-fluxo-massa-precursor.svg", "alt": "Diagrama de fluxo de massa com o selo exemplo fictício, intitulado 5.000 t de aço entram, 4.000 t de produto saem. No alto, duas faixas entram na fábrica: fornecedor F1, 3.000 t, valor real verificado, 1,50 tCO2e por tonelada, 4.500 t de emissões; fornecedor F2, 2.000 t, valor padrão fictício com acréscimo, 1,76 tCO2e por tonelada, 3.520 t de emissões. As faixas se juntam em 5.000 t de aço consumido. Ao lado, uma seta traz o gás natural, 14.000 GJ, 785,4 t de emissões. Embaixo, três faixas saem: item A, 3.000 t; item B, 1.000 t; sucata, 1.000 t, com emissão zero. Rodapé: 4.500 mais 3.520 mais 785,4 é igual a 8.805,4 t, divididas por 4.000 t de produto: 2,20135 tCO2e por tonelada.", "caption": "Exemplo fictício: a conta usa as 5.000 t consumidas; a emissão do aço que virou sucata fica no produto. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-cbam-pilha-parcelas.svg", "alt": "Cinco pilhas de blocos na mesma escala, em tCO2e por tonelada, com o selo exemplo fictício, intituladas Um campo errado muda a pilha. Cada pilha soma gás natural, aço de F1 e aço de F2. Pilha 1, correta: 0,19635 mais 1,12500 mais 0,88000, total 2,20135. Pilha 2, massa do produto no lugar da consumida: 0,19635 mais 0,90000 mais 0,70400, total 1,80035, menos 18,2%. Pilha 3, F2 sem o acréscimo: 0,19635 mais 1,12500 mais 0,80000, total 2,12135, menos 3,6%. Pilha 4, só o gás da fábrica: 0,19635, menos 91,1%. Pilha 5, F1 sem relatório válido, resultado correto nesse cenário: 0,19635 mais 1,32000 mais 0,88000, total 2,39635, mais 8,9%.", "caption": "Exemplo fictício: as pilhas 2, 3 e 4 são erros; a pilha 5 é o resultado certo quando F1 perde o relatório válido. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-cbam-linha-prazos.svg", "alt": "Linha do tempo vertical intitulada Do fim de 2026 ao fim da guarda, com três tipos de marca. Marcas cheias, regra: 31/12/2026, fecha o primeiro período do fabricante; 01/02/2027, começa a venda de certificados ao importador; 30/09/2027, prazo da primeira declaração do importador; 31/12/2031, fim da guarda do declarante para importações de 2026; 31/12/2032, fim da guarda mínima do fabricante pela metodologia. Marcas vazadas, exemplo da Comissão: fim de junho de 2027, relatório pronto; fim de julho, verificação pronta; meados de agosto, no máximo com o importador. Marca tracejada, acordo ainda não aprovado: 01/01/2028, inclusão de 417 linhas tarifárias.", "caption": "Regra, exemplo da Comissão e acordo pendente aparecem com marcas diferentes; situação em 24/12/2026. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261204-demurrage-detention": [
         {"asset": "./torno-demurrage-calendario-contagem.svg", "alt": "Exemplo fictício. Dois calendários de 10/12/2026 a 08/01/2027, de segunda a domingo, para o mesmo contêiner, marcados com letra e padrão. Contagem da empresa: 10/12, quinta-feira, é a descarga, fora da contagem; dias livres de 11/12 a 20/12; US$ 80 por dia de 21/12 a 25/12; US$ 120 de 26/12 a 30/12; US$ 160 de 31/12 a 04/01 e em 08/01; suspensos 05, 06 e 07/01. São 16 dias cobrados, US$ 1.960. Contagem da fatura: dias livres de 10/12 a 19/12; US$ 80 de 20/12 a 24/12; US$ 120 de 25/12 a 29/12; US$ 160 de 30/12 a 08/01, sem suspensão. São 20 dias cobrados, US$ 2.600.", "caption": "No exemplo fictício, o dia inicial e a suspensão mudam a conta de US$ 1.960 para US$ 2.600. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-demurrage-dia-um-regras.svg", "alt": "Exemplo fictício. Três trilhos de datas, de 09/12 a 20/12/2026, para o mesmo contêiner, com 10 dias livres: o navio chega em 09/12 e a descarga é em 10/12. Regra 1, chegada do navio: o dia 1 é 09/12 e o último dia livre é 18/12. Regra 2, descarga: o dia 1 é 10/12 e o último livre é 19/12. Regra 3, dia seguinte à descarga: o dia 1 é 11/12 e o último livre é 20/12.", "caption": "A regra que define o dia 1 desloca o último dia livre; vale a que estiver no contrato. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},

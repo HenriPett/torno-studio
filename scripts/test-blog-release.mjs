@@ -168,6 +168,7 @@ const expected = [
   ['torno-artigo-pt-20261223-campanha-recall', '/blog/campanha-recall-produto-sistema-aceite/', '561c93ff8f27b6fe5c6199e81e32951e6410d2e51cdc84d2500b242c100ef43b', ['torno-recall-painel-unidades.svg', 'torno-recall-jarras-indice.svg', 'torno-recall-folhas-versao.svg']],
   ['torno-artigo-pt-20261224-otif-entregas', '/blog/otif-calculo-entregas-prazo-completas-sistema-aceite/', '33ab3498d7039d14d6de65d1a7eb642b0b8cc8b9ea5852cdcfc27ad456cd4e2a', ['torno-otif-circulos-formulas.svg', 'torno-otif-relogios-chegada.svg', 'torno-otif-cascata-conciliacao.svg']],
   ['torno-artigo-pt-20261204-demurrage-detention', '/blog/demurrage-detention-conteiner-sistema-aceite/', '38d1cb7f0fb60f70829f0a392827ddb6bb310ae678e1d7124214910265ccc9c4', ['torno-demurrage-calendario-contagem.svg', 'torno-demurrage-dia-um-regras.svg', 'torno-demurrage-fatura-conferida.svg']],
+  ['torno-artigo-pt-20261224-cbam-dados-emissoes', '/blog/cbam-exportacao-dados-emissoes-incorporadas-sistema-aceite/', 'e1dc858bf56713b15c232e6074f8cad24f2c1d1a1b541ac295223eaef8a8b08e', ['torno-cbam-fluxo-massa-precursor.svg', 'torno-cbam-linha-prazos.svg', 'torno-cbam-pilha-parcelas.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));

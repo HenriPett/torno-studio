@@ -4596,6 +4596,36 @@
           "sha256": "b6e71ea096de96d841dd407bab64190323c4d0e05236d9fe9e72ba56c567057d"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261224-cbam-dados-emissoes",
+      "intentId": "buyer-cbam-embedded-emissions-data-exporter-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/cbam-exportacao-dados-emissoes-incorporadas-sistema-aceite/",
+      "contentRevision": "e1dc858bf56713b15c232e6074f8cad24f2c1d1a1b541ac295223eaef8a8b08e",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-24T21:20:08Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-24T21:17:20Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\"); execução 2026-12-24-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-24T21:17Z, com correções (galvanização dentro do limite do processo, plano e relatório só para quem informa valor real, modelo oficial, datas dos atos). Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual), às 2026-12-24T21:19Z: GO condicionado a um bloqueante (arredondamento por lote), corrigido pelo integrador com a redação que o revisor sugeriu; o integrador também aplicou três sugestões opcionais (tempo de leitura, vírgula na figura, inclusão de 417 linhas).",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem parecer jurídico; sem recomendar software; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-cbam-fluxo-massa-precursor.svg",
+          "sha256": "ba6df71d57a7a8d13c5319a29ed0cc08f1005bc2643d2b478a7536ab0a166594"
+        },
+        {
+          "path": "torno-cbam-linha-prazos.svg",
+          "sha256": "d70e8bc13c870a5d58c148e979e62dbd16bcfb632f033d1f9e9547b510c9253e"
+        },
+        {
+          "path": "torno-cbam-pilha-parcelas.svg",
+          "sha256": "fb4dd82b6593902a598dc408648915fb827bdf00f0cab45efc1e0b75fe8254e4"
+        }
+      ]
     }
   ]
 }
