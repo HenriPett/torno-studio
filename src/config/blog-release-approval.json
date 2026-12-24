@@ -4536,6 +4536,36 @@
           "sha256": "3cf413ddc1cac47246fdc5ddf5ce755e9e3e8b44adff899050835985e2f677f1"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261224-otif-entregas",
+      "intentId": "buyer-otif-on-time-in-full-calculation-definitions-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/otif-calculo-entregas-prazo-completas-sistema-aceite/",
+      "contentRevision": "33ab3498d7039d14d6de65d1a7eb642b0b8cc8b9ea5852cdcfc27ad456cd4e2a",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-24T11:32:42Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-24T11:26:00Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\"); execução 2026-12-24-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-24T11:26Z, com correções de atribuição (ASCM, McKinsey, dissertação, comprovante do CT-e) e de coerência; depois dela, o integrador só trocou no alt e na descrição da segunda figura \"em linha\" por \"em duas fileiras, ligados em sequência\". Revisão final independente (agente Claude opus, não redigiu nem fez a revisão factual): GO às 2026-12-24T11:28Z, sem bloqueantes e sem edições neste artigo.",
+        "scope": "somente artigo, três SVGs, registros e metadados editoriais; exemplo fictício; sem recomendar software; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-otif-circulos-formulas.svg",
+          "sha256": "9854281cd5642c525755e14caff1ae8b4f1f7c77b6472665fd1cdf439abd9f3f"
+        },
+        {
+          "path": "torno-otif-relogios-chegada.svg",
+          "sha256": "632ae5e1713ae0e08f0923586d511dac16b49be150e10c796937747745d7a601"
+        },
+        {
+          "path": "torno-otif-cascata-conciliacao.svg",
+          "sha256": "661182596d18ce561575bb120481374dd81aa71d5ad844284cb0899e4e528a08"
+        }
+      ]
     }
   ]
 }

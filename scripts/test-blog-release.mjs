@@ -166,6 +166,7 @@ const expected = [
   ['torno-artigo-pt-20261223-ciot-piso-minimo-vale-pedagio', '/blog/ciot-piso-minimo-frete-vale-pedagio-sistema-aceite/', 'f37f495c4417fecc73ca290df07025b67ed23069fbfb22ee4f3d0dee9ec57359', ['torno-ciot-placa-quem-gera.svg', 'torno-ciot-pedagio-embutido.svg', 'torno-ciot-regua-viagem.svg']],
   ['torno-artigo-pt-20261223-eudr-rastreabilidade', '/blog/eudr-rastreabilidade-geolocalizacao-exportacao-sistema-aceite/', '06bcffdbae5738edd873eb1d7d2509a4d0553c49206c4b548be13a6be342f6a9', ['torno-eudr-mapa-talhoes.svg', 'torno-eudr-coordenada-invertida.svg', 'torno-eudr-lote-misto.svg']],
   ['torno-artigo-pt-20261223-campanha-recall', '/blog/campanha-recall-produto-sistema-aceite/', '561c93ff8f27b6fe5c6199e81e32951e6410d2e51cdc84d2500b242c100ef43b', ['torno-recall-painel-unidades.svg', 'torno-recall-jarras-indice.svg', 'torno-recall-folhas-versao.svg']],
+  ['torno-artigo-pt-20261224-otif-entregas', '/blog/otif-calculo-entregas-prazo-completas-sistema-aceite/', '33ab3498d7039d14d6de65d1a7eb642b0b8cc8b9ea5852cdcfc27ad456cd4e2a', ['torno-otif-circulos-formulas.svg', 'torno-otif-relogios-chegada.svg', 'torno-otif-cascata-conciliacao.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));

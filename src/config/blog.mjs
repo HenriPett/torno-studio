@@ -1430,6 +1430,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-recall-folhas-versao.svg', digest: '3cf413ddc1cac47246fdc5ddf5ce755e9e3e8b44adff899050835985e2f677f1' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261224-otif-entregas', intent_id: 'buyer-otif-on-time-in-full-calculation-definitions-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/otif-calculo-entregas-prazo-completas-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/otif-calculo-entregas-prazo-completas-sistema-aceite/`,
+    digest: '33ab3498d7039d14d6de65d1a7eb642b0b8cc8b9ea5852cdcfc27ad456cd4e2a', digestScope: 'file',
+    assets: [
+      { path: 'torno-otif-circulos-formulas.svg', digest: '9854281cd5642c525755e14caff1ae8b4f1f7c77b6472665fd1cdf439abd9f3f' },
+      { path: 'torno-otif-relogios-chegada.svg', digest: '632ae5e1713ae0e08f0923586d511dac16b49be150e10c796937747745d7a601' },
+      { path: 'torno-otif-cascata-conciliacao.svg', digest: '661182596d18ce561575bb120481374dd81aa71d5ad844284cb0899e4e528a08' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1658,6 +1668,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261224-otif-entregas": [
+        {"asset": "./torno-otif-circulos-formulas.svg", "alt": "Dois diagramas de círculos sobrepostos com o selo exemplo fictício, intitulados Mesmas taxas, OTIF diferente. Nos dois, um círculo se chama No prazo e o outro, Completo. Diagrama 1, falhas em pedidos diferentes: B só no círculo No prazo, C só no círculo Completo, A, D e E na área comum; contagem conjunta 3 de 5, 60,0%. Diagrama 2, falhas no mesmo pedido: A, C, D e E na área comum, B fora dos dois círculos; contagem conjunta 4 de 5, 80,0%. Faixa abaixo dos dois diagramas: no prazo 80%, completo 80%, multiplicação 64,0% nos dois casos.", "caption": "Exemplo fictício: o diagrama 1 usa os cinco pedidos do artigo; o diagrama 2 supõe que B concentrou as duas falhas. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-otif-relogios-chegada.svg", "alt": "Quatro mostradores de relógio em duas fileiras, ligados em sequência, com o selo exemplo fictício, intitulados Pedido D: qual horário entra na conta. Sob o título, janela de 08:00 a 12:00 em 17/11/2026. Relógio 1, chegada à portaria, 11:50, etiqueta verde no prazo. Relógio 2, check-in, 12:05, etiqueta laranja fora do prazo. Relógio 3, fim da descarga, 14:00, etiqueta laranja fora do prazo. Relógio 4, aceite do recebimento, 14:20, etiqueta laranja fora do prazo. Rodapé: com a chegada, o OTIF dos cinco pedidos é 60,0%; com qualquer um dos outros três eventos, é 40,0%.", "caption": "Exemplo fictício: horários inventados; nos pedidos A, B e E, os quatro eventos ocorreram dentro da janela. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-otif-cascata-conciliacao.svg", "alt": "Gráfico de cascata com o selo exemplo fictício, intitulado Do nosso número ao número do cliente. Eixo vertical de 0% a 100%. Barra 1, nosso OTIF, por pedido e primeira promessa: 60,0%. Barra 2, descendente, trocar para a data solicitada: menos 20,0 pontos, porque o pedido E passa a falhar, chegando a 40,0%. Barra 3, ascendente, trocar pedido por caixa: mais 48,0 pontos, chegando a 88,0%. Barra 4, OTIF do cliente, por caixa e data solicitada: 88,0%, com a conta 880 dividido por 1.000. Rodapé: mesmos cinco pedidos, nenhuma entrega alterada.", "caption": "Exemplo fictício: a ordem das trocas muda o tamanho de cada degrau, e o ponto final é o mesmo. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261223-campanha-recall": [
         {"asset": "./torno-recall-painel-unidades.svg", "alt": "Painel de 1.040 quadradinhos com o selo exemplo fictício, intitulado Onde estão as 10.400 chaleiras vendidas no país. Cada quadradinho vale 10 unidades. Bloco verde: 468 quadradinhos, 4.680 unidades atendidas. Bloco azul: 143 quadradinhos, 1.430 unidades com contato confirmado e sem atendimento. Bloco amarelo: 89 quadradinhos, 890 unidades localizadas sem contato confirmado. Bloco cinza hachurado: 340 quadradinhos, 3.400 unidades não localizadas. Uma chave reúne azul, amarelo e cinza: 5.720 unidades ainda em aberto. Rodapé: situação em 31/10/2026, lista na versão 2; estoque e exportadas ficam fora deste painel.", "caption": "Exemplo fictício: produto, quantidades e situações inventados; cada quadradinho equivale a 10 unidades. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-recall-jarras-indice.svg", "alt": "Três jarras graduadas de mesma altura com o selo exemplo fictício, intituladas A mesma campanha, três índices. Jarra 1, só campo: cheia até 45,0%, com a conta 4.680 dividido por 10.400. Jarra 2, campo mais estoque: cheia até 50,7%, com a conta 5.880 dividido por 11.600. Jarra 3, total afetado: cheia até 43,9%, com a conta 5.880 dividido por 13.400, que inclui 1.800 exportadas. Rodapé: escreva a fórmula ao lado do número.", "caption": "Exemplo fictício: quantidades inventadas; as três fórmulas são recortes propostos no artigo, não definição oficial. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
