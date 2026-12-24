@@ -3,7 +3,9 @@
 # quando existe privacidade/index.html, e serve dist/404.html como página 404.
 
 [build]
-  command = "npm run build"
+  # commit.txt marca o commit publicado; o ignore compara com ele.
+  command = "npm run build && printf %s \"$COMMIT_REF\" > dist/commit.txt"
+  ignore = "bash ./scripts/netlify-ignore.sh"
   publish = "dist"
 
 [build.environment]
