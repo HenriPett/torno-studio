@@ -1480,6 +1480,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-cadeia-fria-ficha-decisao.svg', digest: 'f98ef4345c30bfb76f6e0db91f837a67b05b016e7657072692de3f130eab8659' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261225-edi-automotivo', intent_id: 'buyer-automotive-edi-delivery-schedule-asn-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/edi-automotivo-programacao-entregas-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/edi-automotivo-programacao-entregas-sistema-aceite/`,
+    digest: 'e97082a327af766d19fc572209d2a48dd5a48a315fd63390a5e4c7227dd0ae8a', digestScope: 'file',
+    assets: [
+      { path: 'torno-edi-regua-acumulado.svg', digest: 'f3115ed7a650cd2cbbf89ecbe3751bd2d248aa30de86f736f3ac3d7c95b8cbb1' },
+      { path: 'torno-edi-mesmo-embarque-tres-documentos.svg', digest: 'cb5e209d489a9e1ae3dee98d2cae0dcbc02b1575d139653a19aa37c58d86555c' },
+      { path: 'torno-edi-quatro-estados.svg', digest: '62c04b3ab5a8a81cb3c418c12dc304d565980478c3c910d1878a4e78ded65ca9' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1708,6 +1718,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261225-edi-automotivo": [
+        {"asset": "./torno-edi-regua-acumulado.svg", "alt": "Exemplo fictício, intitulado Pedido de 1.000, embarque de 600. Régua vertical do acumulado do suporte SP-40, graduada de 48.000 a 49.800 peças, com três marcas. Em 48.600, recebido pela montadora, última nota contada 4102. Em 49.000, embarcado pelo fornecedor, que inclui a NF 4103: um caminhão entre as duas marcas leva 400 peças em trânsito. Em 49.600, necessário até 09/03. A chave entre 49.000 e 49.600 indica embarcar 600. Rodapé: 49.600 menos 49.000 são 600 a embarcar; sem contar o trânsito seriam 1.000, com sobra de 400.", "caption": "Exemplo fictício: o que falta embarcar sai do acumulado embarcado, que já conta a nota a caminho. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-edi-mesmo-embarque-tres-documentos.svg", "alt": "Exemplo fictício do embarque de 05/03/2027, intitulado Um embarque, três documentos. Um palete leva 4 embalagens do SP-40 com 100 peças cada, de IDs V-701 a V-704. Abaixo, quatro etiquetas com código de barras desenhado, cada uma com SP-40, NF 4103, 100 peças e um ID. Depois, o ASN e a NF 4103 lado a lado. Precisa bater, com marcadores numerados: 1, a peça SP-40; 2, a quantidade de 400 peças; 3, o número da nota 4103; 4, os IDs das embalagens, que aparecem na etiqueta e no ASN, não na nota.", "caption": "Exemplo fictício: leia a etiqueta e procure o mesmo ID no ASN antes de o caminhão sair. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-edi-quatro-estados.svg", "alt": "Esquema intitulado Transmitido ainda não é aceito: um caminho tracejado vai do fornecedor ao cliente passando por quatro marcos numerados, e cada um pode falhar. 1, transmitida: recibo de transporte, por exemplo o EERP do OFTP2; falha se não chegou e não há recibo. 2, sintaxe aceita: CONTRL ou 997; pode ser rejeitada por erro de formato. 3, aplicação aceitou: APERAK ou 824, quando o cliente usa; pode ser recusada por erro de conteúdo. 4, material contado: a nota aparece no programa seguinte; pode não aparecer ou vir com outra quantidade. Um passo confirmado não garante o seguinte.", "caption": "Cada confirmação responde a uma pergunta diferente, e o aviso só se fecha quando o material é contado. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261225-cadeia-fria-temperatura": [
         {"asset": "./torno-cadeia-fria-bau-corte.svg", "alt": "Baú de caminhão refrigerado em corte lateral, com o selo exemplo fictício, intitulado Três sensores, três temperaturas, às 11h30. À esquerda, o equipamento de frio; à direita, a porta traseira mal fechada. TL-29, no retorno de ar junto ao equipamento, marca 5,9 °C, dentro da faixa. TL-28, em uma caixa no meio da carga, marca 7,6 °C, dentro da faixa. TL-27, em uma caixa no alto, perto da porta, marca 11,2 °C, fora da faixa. O painel do equipamento repete 5,9 °C. Rodapé: faixa do produto, de 2 a 8 °C; cada sensor tem número de série, posição e calibração registrados.", "caption": "Exemplo fictício: o painel do equipamento mostra um valor aceitável enquanto a caixa perto da porta está fora da faixa. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-cadeia-fria-fita-registrador.svg", "alt": "Fita de registrador de temperatura com o selo exemplo fictício, intitulada Embarque E-0417, sensor TL-27, 19/01/2027. Eixo de 08h00 a 16h00, com a faixa de 2 a 8 °C sombreada. A curva fica entre 4,8 e 5,2 °C até 10h00, chega a 8,0 às 10h30 e passa do limite às 11h00, com 9,4, às 11h30, com 11,2, e às 12h00, com 9,0. Volta a 7,1 às 12h30. Entre 13h00 e 14h00 a fita está em branco: lacuna de 60 minutos. Retorna com 5,4 às 14h00 e 3,2 às 14h30, cai a 1,1 às 15h00, volta a 4,0 às 15h30 e termina em 5,2 às 16h00. Uma chave marca as quatro leituras de 11h00 a 12h30 recebidas só às 12h41. Rodapé: 300 minutos dentro, 120 fora, 60 sem medição, total de 480.", "caption": "Exemplo fictício: a carga chegou a 5,2 °C depois de dois episódios e de uma hora sem medição. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
