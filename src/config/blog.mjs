@@ -1460,6 +1460,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-cbam-linha-prazos.svg', digest: 'd70e8bc13c870a5d58c148e979e62dbd16bcfb632f033d1f9e9547b510c9253e' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261225-passagem-turno', intent_id: 'buyer-shift-handover-log-pending-items-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/passagem-de-turno-industria-registro-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/passagem-de-turno-industria-registro-sistema-aceite/`,
+    digest: 'a60e2920b1fcfad26a4a95e2a9c271274ebc2dafd007123bf38f854a2ce2ac47', digestScope: 'file',
+    assets: [
+      { path: 'torno-turno-planta-pendencias.svg', digest: '13fcaac3b4d6096ec3ba7e8e37eab599927139677eb9759b2023a3f5655bc113' },
+      { path: 'torno-turno-livro-aberto.svg', digest: '332300d03193b398c061adbdb609303016a20fddf31c1d0dae74c277388bed0b' },
+      { path: 'torno-turno-quadro-chaves.svg', digest: '1eeeb573ef318a0c759be2643bba22cd13a3bb198546a189105c165ab95abead' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1688,6 +1698,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261225-passagem-turno": [
+        {"asset": "./torno-turno-planta-pendencias.svg", "alt": "Planta baixa vista de cima com o selo exemplo fictício, intitulada Sete pendências, seis lugares, às 22h00 de 12/01/2027. Casa de bombas: P-101, bomba B-07 fora de serviço. Quarentena: P-103, lote L-2207 retido. Tanque TQ-5, com dois pinos: P-104, terceiro na área até 23h00, e P-106, alarme LAH-5 com defeito. Tanque TQ-3: P-105, bypass que vence às 23h20. Doca: P-107, PT-0412 vencida às 22h00. Linha 2: P-108, lote L-2208 com 2.400 de 6.000 kg. Ao lado do TQ-3, um losango tracejado marca a válvula XV-31 em manual, vista em campo e ausente do registro.", "caption": "Exemplo fictício: área, tanques e pendências inventados; o losango mostra o que só a conferência em campo revelou. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-turno-livro-aberto.svg", "alt": "Livro de turno aberto em duas páginas, com o selo exemplo fictício, intitulado A mesma pendência, dois registros. Página esquerda, anotação vaga: Nível ok. Bypass no TQ-3. Nas margens, quatro perguntas sem resposta: qual função, quem autorizou, até quando, o que fazer. Página direita, P-105, versão 2, 22h19: função afetada, corte da entrada por nível alto; autorização, supervisor do turno B, às 15h20, por 8 horas; vencimento, 23h20; condição encontrada, XV-31 em manual; medida provisória, leitura local do nível a cada 30 minutos; próxima ação, testar o retorno antes das 23h20; dono, Davi, após o aceite.", "caption": "Exemplo fictício: os dois textos falam do mesmo bypass; só o segundo permite agir. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-turno-quadro-chaves.svg", "alt": "Quadro de chaves com dois painéis de ganchos e o selo exemplo fictício, intitulado 22h11: seis chaves mudam de lado, uma fica. Painel da esquerda, Marta, turno B: uma chave com etiqueta P-105, contestada, motivo XV-31 em manual, e seis ganchos vazios. Painel da direita, Davi, turno C: seis chaves com etiquetas P-101, P-103, P-104, P-106, P-107 e P-108, assumidas, e um gancho vazio reservado para P-105. Rodapé: 6 assumidas mais 1 contestada é igual a 7 entregues; às 22h19, com a versão 2, P-105 passa para Davi.", "caption": "Exemplo fictício: a pendência contestada continua com quem sai até a correção. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261224-cbam-dados-emissoes": [
         {"asset": "./torno-cbam-fluxo-massa-precursor.svg", "alt": "Diagrama de fluxo de massa com o selo exemplo fictício, intitulado 5.000 t de aço entram, 4.000 t de produto saem. No alto, duas faixas entram na fábrica: fornecedor F1, 3.000 t, valor real verificado, 1,50 tCO2e por tonelada, 4.500 t de emissões; fornecedor F2, 2.000 t, valor padrão fictício com acréscimo, 1,76 tCO2e por tonelada, 3.520 t de emissões. As faixas se juntam em 5.000 t de aço consumido. Ao lado, uma seta traz o gás natural, 14.000 GJ, 785,4 t de emissões. Embaixo, três faixas saem: item A, 3.000 t; item B, 1.000 t; sucata, 1.000 t, com emissão zero. Rodapé: 4.500 mais 3.520 mais 785,4 é igual a 8.805,4 t, divididas por 4.000 t de produto: 2,20135 tCO2e por tonelada.", "caption": "Exemplo fictício: a conta usa as 5.000 t consumidas; a emissão do aço que virou sucata fica no produto. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-cbam-pilha-parcelas.svg", "alt": "Cinco pilhas de blocos na mesma escala, em tCO2e por tonelada, com o selo exemplo fictício, intituladas Um campo errado muda a pilha. Cada pilha soma gás natural, aço de F1 e aço de F2. Pilha 1, correta: 0,19635 mais 1,12500 mais 0,88000, total 2,20135. Pilha 2, massa do produto no lugar da consumida: 0,19635 mais 0,90000 mais 0,70400, total 1,80035, menos 18,2%. Pilha 3, F2 sem o acréscimo: 0,19635 mais 1,12500 mais 0,80000, total 2,12135, menos 3,6%. Pilha 4, só o gás da fábrica: 0,19635, menos 91,1%. Pilha 5, F1 sem relatório válido, resultado correto nesse cenário: 0,19635 mais 1,32000 mais 0,88000, total 2,39635, mais 8,9%.", "caption": "Exemplo fictício: as pilhas 2, 3 e 4 são erros; a pilha 5 é o resultado certo quando F1 perde o relatório válido. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
