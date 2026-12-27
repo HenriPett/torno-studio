@@ -5,7 +5,7 @@
 import { handle } from '../../demo/server/router.mjs';
 import { BlobsStore } from '../../demo/server/store.mjs';
 
-export default async (req) => {
+export default async (req, context) => {
   let store;
   try {
     store = await BlobsStore.criar('torno-demos'); // por requisição: o contexto dos Blobs vem de cada invocação
@@ -16,7 +16,7 @@ export default async (req) => {
       headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' },
     });
   }
-  return handle(req, { env: process.env, store });
+  return handle(req, { env: process.env, store, ip: context?.ip }); // ip informado pela Netlify
 };
 
 export const config = { path: ['/api/demo/*', '/api/admin/*'] };

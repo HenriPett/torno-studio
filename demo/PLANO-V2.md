@@ -61,7 +61,7 @@ netlify/functions/demo-api.mjs   export default (req, context) => handle(req, ..
 
 - `demo/<id>` → `{ id, nome, setor, empresa_nome, modulos:{id:bool}, senha:{salt,hash}, ativo, criado_em, expira_em|null, nota, acessos, ultimo_acesso }`
 - `aprendizado/<id>/<ts>-<rand>` → `{ id, demo, tipo: "saber"|"ocorrencia"|"documento"|"nota", titulo, texto, area, maquina|null, autor, origem: "formulario"|"conversa", criado_em }`
-- `uso/<id>/<AAAA-MM-DD>` → `{ mensagens }` (teto diário)
+- `uso/<id>/<AAAA-MM-DD>/<mensagens|chamadas>/<aleatório>` → `{ em }` (teto diário)
 
 Aprendizado nunca sai da demo dele. Apagar a demo apaga o aprendizado.
 

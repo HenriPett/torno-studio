@@ -63,6 +63,7 @@ export function renderEntrar(alvo, {
         const status = err && typeof err.status === 'number' ? err.status : 0;
         erro.textContent = status === 401 || status === 404 || status === 403
           ? erroInvalido
+          : status === 429 ? err.mensagem // limite de tentativas: o servidor diz quanto esperar
           : 'Não conseguimos abrir a demonstração agora. Tente de novo em instantes.';
         // só a senha recusada (401/403) some quando a dica de senha aparece (styles.css); rede/5xx fica
         erro.classList.toggle('auth__error--senha', status === 401 || status === 403);

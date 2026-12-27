@@ -20,6 +20,8 @@ const TTL_DEMO = 12 * 3600 * 1000;
 const TTL_ADMIN = 8 * 3600 * 1000;
 const ATRASO_FALHA = 400;
 const MAX_FALHAS_HORA = 20;
+const MAX_FALHAS_ADMIN_IP = 10;
+const MAX_FALHAS_ADMIN = 100;
 const INVALIDO = 'Link ou senha inválidos';
 const DESATIVADO = 'Este link foi desativado ou expirou.';
 
@@ -96,6 +98,27 @@ async function sessaoDeDemoIndisponivel(request, segredo, store, id) {
 }
 
 /* ------------------------------------------------------------------ */
+/* Limite de tentativas                                                */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Uma chave por tentativa em <prefixo><hora>…, gravada antes de contar. Devolve a chave gravada e as
+ * da hora atual (com ela). As janelas de horas anteriores não contam mais: são apagadas aqui mesmo.
+ * `meio` separa as tentativas dentro da hora (o IP, no admin).
+ */
+async function registraTentativa(store, prefixo, meio = '') {
+  const hora = Math.floor(Date.now() / 3600e3);
+  const nome = randomBytes(6).toString('hex');
+  const chave = meio ? `${prefixo}${hora}/${meio}/${nome}` : `${prefixo}${hora}-${nome}`;
+  await store.set(chave, { em: new Date().toISOString() });
+  const chaves = await store.list(prefixo);
+  const daHora = (k) => parseInt(k.slice(prefixo.length), 10);
+  const velhas = chaves.filter((k) => daHora(k) < hora);
+  if (velhas.length) await Promise.all(velhas.map((k) => store.delete(k).catch(() => {})));
+  return { chave, chaves: chaves.filter((k) => daHora(k) >= hora) };
+}
+
+/* ------------------------------------------------------------------ */
 /* Rotas                                                               */
 /* ------------------------------------------------------------------ */
 
@@ -109,25 +132,20 @@ async function rotaDemo(request, env, store, partes, deps) {
     const body = await leCorpo(request, LIMITE_CORPO);
     const d = ID_RE.test(id) ? await getDemo(store, id) : null;
     // Limite de tentativas erradas por demo e por hora (a senha legível tem ~21 bits): passou do
-    // limite, responde igual a senha errada. Cada falha é uma chave própria (sem corrida de
-    // ler-somar-gravar entre requisições paralelas). Id inexistente não grava nada. As janelas de
-    // horas anteriores não contam mais: são apagadas aqui mesmo.
-    const hora = Math.floor(Date.now() / 3600e3);
-    let falhas = 0;
+    // limite, responde igual a senha errada. Id inexistente não grava nada. Quem entra apaga a sua.
+    let chave = null, bloqueado = false;
     if (d) {
-      const chaves = await store.list(`tentativas/${id}/`);
-      const daHora = (k) => Number(k.split('/')[2]?.split('-')[0]);
-      const velhas = chaves.filter((k) => daHora(k) < hora);
-      falhas = chaves.filter((k) => daHora(k) >= hora).length;
-      if (velhas.length) await Promise.all(velhas.map((k) => store.delete(k).catch(() => {})));
+      const t = await registraTentativa(store, `tentativas/${id}/`);
+      chave = t.chave;
+      bloqueado = t.chaves.length > MAX_FALHAS_HORA;
     }
     const ok = await confereSenha(typeof body.senha === 'string' ? body.senha.slice(0, 200) : '', d?.senha);
-    if (!ok || !disponivel(d) || falhas >= MAX_FALHAS_HORA) {
-      if (d && !ok) await store.set(`tentativas/${id}/${hora}-${randomBytes(6).toString('hex')}`, { em: new Date().toISOString() });
+    if (chave && ok && !bloqueado) await store.delete(chave).catch(() => {});
+    if (!ok || !disponivel(d) || bloqueado) {
       await espera(ATRASO_FALHA);
       // Senha certa, fora do limite de tentativas, mas a demo foi desativada ou expirou: 410, para a tela
       // dizer isso (e não "senha errada"). Só quem sabe a senha descobre que o link existiu.
-      if (ok && falhas < MAX_FALHAS_HORA) return erro(410, DESATIVADO);
+      if (ok && !bloqueado) return erro(410, DESATIVADO);
       return erro(401, INVALIDO);
     }
     // sid: identifica a sessão na contagem de acessos (um acesso por sessão a cada 10 min)
@@ -176,7 +194,7 @@ async function rotaDemo(request, env, store, partes, deps) {
   return erro(404, 'Rota não encontrada');
 }
 
-async function rotaAdmin(request, env, store, partes) {
+async function rotaAdmin(request, env, store, partes, deps) {
   const m = request.method;
   const segredo = segredoDe(env);
   if (!env.DEMO_ADMIN_PASSWORD) return erro(503, 'Configure DEMO_ADMIN_PASSWORD na Netlify');
@@ -186,7 +204,17 @@ async function rotaAdmin(request, env, store, partes) {
   if (r0 === 'entrar' && m === 'POST' && !r1) {
     const body = await leCorpo(request, LIMITE_CORPO);
     const senha = typeof body.senha === 'string' ? body.senha.slice(0, 300) : '';
+    // Limite por hora, por IP e no total.
+    const ip = impressao(segredo, `ip:${deps.ip || 'local'}`);
+    const { chave, chaves } = await registraTentativa(store, 'tentativas-admin/', ip);
+    const doIp = chaves.filter((k) => k.split('/')[2] === ip).length;
+    if (doIp > MAX_FALHAS_ADMIN_IP || chaves.length > MAX_FALHAS_ADMIN) {
+      await store.delete(chave).catch(() => {});
+      await espera(ATRASO_FALHA);
+      return erro(429, 'Muitas tentativas. Tente de novo em até uma hora.');
+    }
     if (!igualConstante(senha, env.DEMO_ADMIN_PASSWORD)) { await espera(ATRASO_FALHA); return erro(401, 'Senha inválida'); }
+    await store.delete(chave).catch(() => {});
     const token = assina({ t: 'admin', ph: impressao(segredo, env.DEMO_ADMIN_PASSWORD) }, segredo, TTL_ADMIN);
     return json({ ok: true, ia: iaInfo(env) }, 200, { 'set-cookie': cookie(request, 'ta', token, TTL_ADMIN / 1000) });
   }
@@ -232,7 +260,7 @@ async function rotaAdmin(request, env, store, partes) {
  * @param request  Request (Fetch API)
  * @param o {env, store, fetch?}  env: variáveis (process.env); store: FileStore/BlobsStore; fetch: injeção para testes
  */
-export async function handle(request, { env = process.env, store, fetch } = {}) {
+export async function handle(request, { env = process.env, store, fetch, ip } = {}) {
   try {
     const url = new URL(request.url);
     const partes = url.pathname.split('/').filter(Boolean).map((p) => { try { return decodeURIComponent(p); } catch { return '\u0000'; } });
@@ -245,7 +273,7 @@ export async function handle(request, { env = process.env, store, fetch } = {}) 
       if (!partes[2]) return erro(404, 'Rota não encontrada');
       return await rotaDemo(request, env, store, partes.slice(2), { fetch });
     }
-    return await rotaAdmin(request, env, store, partes.slice(2));
+    return await rotaAdmin(request, env, store, partes.slice(2), { ip });
   } catch (e) {
     if (e instanceof ErroHttp) return erro(e.status, e.message);
     if (e instanceof ErroValidacao || e instanceof ErroConversa) return erro(400, e.message);
