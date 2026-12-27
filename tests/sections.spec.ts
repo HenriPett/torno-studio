@@ -226,6 +226,17 @@ test.describe('header', () => {
     }
   });
 
+  test('1280 px sem menu: o botão de agendar fica à direita', async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    for (const path of ['/diagnostico/', '/para/alimentos/']) {
+      await page.goto(path);
+      const header = page.locator('header.site-header');
+      const botao = (await header.locator('.site-header__cta').boundingBox())!;
+      const faixa = (await header.locator('.site-header__inner').boundingBox())!;
+      expect(botao.x + botao.width, path).toBeGreaterThan(faixa.x + faixa.width * 0.9);
+    }
+  });
+
   test('390 px com texto a 200%: marca, CTA e Menu inteiros e sem sobreposição', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 700 });
     await page.goto('/');
