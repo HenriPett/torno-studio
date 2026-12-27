@@ -203,7 +203,7 @@ const navItems = t.nav
   /* O painel aberto fica no top layer: ocupa a tela abaixo da barra. */
   .site-header__panel {
     position: fixed;
-    inset: var(--header-height) 0 0 0;
+    inset: var(--header-alto, var(--header-height)) 0 0 0;
     inline-size: 100%;
     max-inline-size: none;
     block-size: auto;

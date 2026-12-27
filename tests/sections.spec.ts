@@ -206,6 +206,26 @@ test.describe('header', () => {
     await expect(header.locator('.site-header__links a').first()).toBeHidden();
   });
 
+  test('texto ampliado: o menu abre abaixo do header e o botão Menu fecha', async ({ page }) => {
+    for (const [width, zoom] of [[320, 150], [320, 200], [390, 200]] as const) {
+      await page.setViewportSize({ width, height: 700 });
+      for (const [path, locale] of [['/', 'pt-BR'], ['/en/', 'en']] as const) {
+        await page.goto(path);
+        await page.addStyleTag({ content: `html { font-size: ${zoom}% !important }` });
+        const header = page.locator('header.site-header');
+        const botao = header.getByRole('button', { name: chrome[locale].header.menuOpen, exact: true });
+        const painel = header.locator('.site-header__panel');
+        await botao.click();
+        await expect(painel).toBeVisible();
+        const base = await header.evaluate((h) => h.getBoundingClientRect().bottom);
+        // offsetTop ignora a animação de entrada do painel.
+        expect(await painel.evaluate((p) => (p as HTMLElement).offsetTop), `${path} ${width} ${zoom}%`).toBeGreaterThanOrEqual(Math.floor(base));
+        await botao.click();
+        await expect(painel).toBeHidden();
+      }
+    }
+  });
+
   test('390 px com texto a 200%: marca, CTA e Menu inteiros e sem sobreposição', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 700 });
     await page.goto('/');
