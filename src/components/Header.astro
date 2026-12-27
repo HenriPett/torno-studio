@@ -126,8 +126,10 @@ const navItems = t.nav
     }
   }
 
+  /* Com o texto ampliado os controles descem para a linha de baixo em vez de sair da tela. */
   .site-header__inner {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: var(--space-2);
     min-block-size: var(--header-height);
@@ -143,6 +145,7 @@ const navItems = t.nav
   /* CTA md (alvo de 44 px, WCAG/tests K4) com respiro lateral de botão pequeno. */
   :global(.site-header__cta) {
     flex: none;
+    margin-inline-start: auto;
     white-space: nowrap;
     padding-inline: var(--space-4);
   }
@@ -168,6 +171,7 @@ const navItems = t.nav
     order: 3;
     display: flex;
     flex: none;
+    margin-inline-start: auto;
   }
 
   .site-header__menu-btn {
@@ -314,7 +318,12 @@ const navItems = t.nav
 
   @media (min-width: 64em) {
     .site-header__inner {
+      flex-wrap: nowrap;
       gap: var(--space-4);
+    }
+
+    :global(.site-header__cta) {
+      margin-inline-start: 0;
     }
 
     .site-header__brand {
@@ -389,8 +398,4 @@ const navItems = t.nav
     }
   }
 
-  /* Lean: sem nav, o CTA vai à direita sozinho. */
-  .site-header--lean :global(.site-header__cta) {
-    margin-inline-start: auto;
-  }
 </style>

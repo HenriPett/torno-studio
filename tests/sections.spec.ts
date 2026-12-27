@@ -206,6 +206,31 @@ test.describe('header', () => {
     await expect(header.locator('.site-header__links a').first()).toBeHidden();
   });
 
+  test('390 px com texto a 200%: marca, CTA e Menu inteiros e sem sobreposição', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 700 });
+    await page.goto('/');
+    await page.addStyleTag({ content: 'html { font-size: 200% !important }' });
+    const header = page.locator('header.site-header');
+    const t = chrome['pt-BR'].header;
+    const alvos = [
+      header.locator('[data-brand]'),
+      header.getByRole('link', { name: t.ctaShort, exact: true }),
+      header.getByRole('button', { name: t.menuOpen, exact: true }),
+    ];
+    const caixas = [];
+    for (const alvo of alvos) caixas.push((await alvo.boundingBox())!);
+    for (const c of caixas) {
+      expect(c.x).toBeGreaterThanOrEqual(0);
+      expect(c.x + c.width).toBeLessThanOrEqual(390);
+    }
+    for (const [i, a] of caixas.entries()) {
+      for (const b of caixas.slice(i + 1)) {
+        const sobrepoe = a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
+        expect(sobrepoe).toBe(false);
+      }
+    }
+  });
+
   test('1280 px: nav com os links do chrome, toggle e CTA longo; sem /para/', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto('/en/');
