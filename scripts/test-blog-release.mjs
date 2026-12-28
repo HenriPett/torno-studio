@@ -173,6 +173,7 @@ const expected = [
   ['torno-artigo-pt-20261225-cadeia-fria-temperatura', '/blog/cadeia-fria-controle-temperatura-transporte-sistema-aceite/', 'd5380b953d536e45fee1da4c86bfd3256eaa1aa6edf13f4693ca234b8ac9707b', ['torno-cadeia-fria-bau-corte.svg', 'torno-cadeia-fria-ficha-decisao.svg', 'torno-cadeia-fria-fita-registrador.svg']],
   ['torno-artigo-pt-20261225-edi-automotivo', '/blog/edi-automotivo-programacao-entregas-sistema-aceite/', 'e97082a327af766d19fc572209d2a48dd5a48a315fd63390a5e4c7227dd0ae8a', ['torno-edi-mesmo-embarque-tres-documentos.svg', 'torno-edi-quatro-estados.svg', 'torno-edi-regua-acumulado.svg']],
   ['torno-artigo-pt-20261228-split-payment-erp', '/blog/split-payment-erp-contas-a-receber-conciliacao-sistema-aceite/', 'db38ccd196a2c5227095ae751a0520e757c38da50377c3a28ff4cd165d12984e', ['torno-split-extrato-parcela.svg', 'torno-split-quem-informa.svg', 'torno-split-vida-titulo.svg']],
+  ['torno-artigo-pt-20261228-transparencia-salarial', '/blog/relatorio-transparencia-salarial-dados-folha-sistema-aceite/', 'f18ceb1f6ac64f8992eff9010472d9e5fec62d26a2094978a56004633a914b01', ['torno-transparencia-janela-ciclos.svg', 'torno-transparencia-mediana-media.svg', 'torno-transparencia-tres-erros.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));

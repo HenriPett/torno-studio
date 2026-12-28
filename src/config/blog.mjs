@@ -1500,6 +1500,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-split-vida-titulo.svg', digest: '53c5afbadcb741499587e8b2989c96244cfba98179cb0a066b571394bf4cefa1' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261228-transparencia-salarial', intent_id: 'buyer-pay-transparency-report-payroll-data-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/relatorio-transparencia-salarial-dados-folha-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/relatorio-transparencia-salarial-dados-folha-sistema-aceite/`,
+    digest: 'f18ceb1f6ac64f8992eff9010472d9e5fec62d26a2094978a56004633a914b01', digestScope: 'file',
+    assets: [
+      { path: 'torno-transparencia-janela-ciclos.svg', digest: '914a403f0494898596f4bc4636b86fdf183e5c3c47d96b3b0a1ef47a34a05713' },
+      { path: 'torno-transparencia-mediana-media.svg', digest: 'b2d34c31a179e9f338b4d780f4552ea19b8f9bf6d618616ca93ff4d7d4b6e85c' },
+      { path: 'torno-transparencia-tres-erros.svg', digest: '3520690e7459332afbd8180aab64bd72a59d3b8980e9c4eb3116924cbafe4285' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1728,6 +1738,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261228-transparencia-salarial": [
+        {"asset": "./torno-transparencia-janela-ciclos.svg", "alt": "Calendário com três faixas de 12 meses, intitulado A janela de 12 meses anda a cada relatório. 1º semestre de 2026: remuneração de janeiro a dezembro de 2025, vínculos em 31/12/2025. 2º semestre de 2026: remuneração de julho de 2025 a junho de 2026, vínculos em 30/06/2026. 1º semestre de 2027, em faixa tracejada: remuneração de janeiro a dezembro de 2026, vínculos em 31/12/2026, suposição pelo padrão, não anunciada até 28/12/2026.", "caption": "O período-base anda seis meses a cada ciclo; o de 2027 é suposição. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-transparencia-mediana-media.svg", "alt": "Exemplo fictício com as dez pessoas do administrativo em pontos sobre escalas de valores, intitulado Mediana olha o do meio. Média soma tudo. Na mediana, pelo salário contratual, o valor do meio é 3.400 para as mulheres e 3.600 para os homens: razão de 94,4%. Na média, pela remuneração mensal, as mulheres somam 17.500 e têm média de 3.500; os homens somam 19.500 e têm média de 3.900: razão de 89,7%.", "caption": "Exemplo fictício: mesmas dez pessoas, dois dados e duas razões. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-transparencia-tres-erros.svg", "alt": "Exemplo fictício do administrativo com três crachás, intitulado Três erros de cadastro, três efeitos no número. Crachá a, rubrica: reembolso de R$ 1.200 por mês lançado como salário em 3 homens; a média cai de 89,7% para 75,8% e a mediana continua em 94,4%. Crachá b, CBO: mulher gerente com CBO administrativa; a média vai de 89,7% para 126,1% e gerentes fica sem cálculo, com só 2 mulheres. Crachá c, unidade de pagamento: 2 homens mensalistas marcados como horistas; a mediana vai de 94,4% para 100,0%.", "caption": "Exemplo fictício: cada campo errado tem um efeito diferente. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261228-split-payment-erp": [
         {"asset": "./torno-split-extrato-parcela.svg", "alt": "Exemplo fictício em forma de extrato, intitulado Entrou menos, e o título está quitado. No topo, a parcela 1 da nota 7001, paga por boleto, com valor cheio de R$ 3.666,67. A faixa do valor se rasga em três tiras: líquido na conta, R$ 3.333,33; CBS separada pelo banco, R$ 266,67; IBS separado pelo banco, R$ 66,67. Soma das tiras: R$ 3.666,67. Carimbo: saldo do título, R$ 0,00. Rodapé: alíquotas inventadas, CBS de 8% e IBS de 2%.", "caption": "Exemplo fictício: a baixa soma o líquido e os dois tributos separados. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-split-quem-informa.svg", "alt": "Duas mesas frente a frente, com o título Quem informa a nota e o tributo. Na mesa da esquerda, quem recebe: boleto, Pix dinâmico e Pix Automático; a nota é opcional na cobrança e pode ser ligada depois; CBS e IBS são obrigatórios, e zero é aceito. Na mesa da direita, quem paga: Pix estático, TED e TEF; nota, CBS e IBS são obrigatórios, e não há como ligar a nota depois. No centro, o banco separa o tributo. Rodapé: sem os campos, segue sem split. Fonte: manual v1.0.1; conferir na v1.1.0.", "caption": "Na TED, o contas a pagar do cliente decide se haverá split. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
