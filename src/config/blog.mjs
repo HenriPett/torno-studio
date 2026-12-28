@@ -1510,6 +1510,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-transparencia-tres-erros.svg', digest: '3520690e7459332afbd8180aab64bd72a59d3b8980e9c4eb3116924cbafe4285' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261228-credito-presumido-estoque-cbs', intent_id: 'buyer-cbs-opening-stock-presumed-credit-inventory-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/credito-presumido-cbs-estoque-inventario-2027-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/credito-presumido-cbs-estoque-inventario-2027-sistema-aceite/`,
+    digest: 'b248a37a6f67f99973ef51ad707a7672d6e56d9a49e26bb12ba4fea26f5d3f9e', digestScope: 'file',
+    assets: [
+      { path: 'torno-estoque-cbs-cartela.svg', digest: '4cad01fed859a5ded96140561e8cc3456a7c2ece3c828e7ead976496eb59d407' },
+      { path: 'torno-estoque-cbs-peneira.svg', digest: '5f1199cb6653c202f105b272a18fe0211da8b7aaa25214d6ec444b15adbaa2da' },
+      { path: 'torno-estoque-cbs-vista-explodida.svg', digest: '3a684755d7316bf40c363a8bca4ce8ace99e126d2a5eab53d93d6b9cbea643cf' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1738,6 +1748,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261228-credito-presumido-estoque-cbs": [
+        {"asset": "./torno-estoque-cbs-vista-explodida.svg", "alt": "Exemplo fictício em vista explodida de um suporte metálico acabado, intitulado O acabado custa R$ 80,00, mas só R$ 50,00 entram na base. As peças aparecem separadas ao longo de um eixo vertical. Dentro da base: chapa, R$ 44,00; embalagem, R$ 6,00; soma, R$ 50,00. Fora da base, em contorno tracejado: mão de obra e gastos gerais, R$ 30,00. Quadro lateral para 200 unidades: custo completo, R$ 16.000,00; base, R$ 10.000,00; crédito de 9,25%, R$ 925,00.", "caption": "Exemplo fictício: a lista de materiais separa o que entra na base. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-estoque-cbs-peneira.svg", "alt": "Exemplo fictício em forma de peneira, intitulado Só R$ 82.500,00 atravessam a peneira. No alto, estoque nacional próprio: R$ 98.000,00. Ficam retidos na malha: mão de obra e gastos gerais do acabado, R$ 6.000,00; alíquota zero, R$ 3.000,00; compra de pessoa física, R$ 2.000,00; sem nota localizada, R$ 4.500,00, bloqueado até regularizar. Soma retida: R$ 15.500,00. Abaixo da peneira, caem na bandeja: revenda, R$ 60.000,00; chapa, R$ 12.500,00; matéria-prima e embalagem do acabado, R$ 10.000,00. Base: R$ 82.500,00. Rodapé: item importado tem conta própria, e bem de terceiros não entra na peneira.", "caption": "Exemplo fictício: cada valor retido precisa de motivo. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-estoque-cbs-cartela.svg", "alt": "Exemplo fictício em forma de cartela com 12 selos numerados de 1 a 12, intitulado Doze parcelas iguais, com três centavos de diferença. Cada selo mostra R$ 635,94, formado por PIS de R$ 113,44 e Cofins de R$ 522,50. Abaixo da cartela, três valores: soma dos 12 selos, R$ 7.631,28; conta direta de 9,25% sobre R$ 82.500,00, R$ 7.631,25; diferença a explicar, R$ 0,03. Rodapé: o primeiro mês de uso é um parâmetro, porque o efeito do adiamento ainda não foi esclarecido.", "caption": "Exemplo fictício: o sistema mostra o centavo, sem escondê-lo. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261228-transparencia-salarial": [
         {"asset": "./torno-transparencia-janela-ciclos.svg", "alt": "Calendário com três faixas de 12 meses, intitulado A janela de 12 meses anda a cada relatório. 1º semestre de 2026: remuneração de janeiro a dezembro de 2025, vínculos em 31/12/2025. 2º semestre de 2026: remuneração de julho de 2025 a junho de 2026, vínculos em 30/06/2026. 1º semestre de 2027, em faixa tracejada: remuneração de janeiro a dezembro de 2026, vínculos em 31/12/2026, suposição pelo padrão, não anunciada até 28/12/2026.", "caption": "O período-base anda seis meses a cada ciclo; o de 2027 é suposição. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-transparencia-mediana-media.svg", "alt": "Exemplo fictício com as dez pessoas do administrativo em pontos sobre escalas de valores, intitulado Mediana olha o do meio. Média soma tudo. Na mediana, pelo salário contratual, o valor do meio é 3.400 para as mulheres e 3.600 para os homens: razão de 94,4%. Na média, pela remuneração mensal, as mulheres somam 17.500 e têm média de 3.500; os homens somam 19.500 e têm média de 3.900: razão de 89,7%.", "caption": "Exemplo fictício: mesmas dez pessoas, dois dados e duas razões. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
