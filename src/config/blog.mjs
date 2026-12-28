@@ -1490,6 +1490,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-edi-quatro-estados.svg', digest: '62c04b3ab5a8a81cb3c418c12dc304d565980478c3c910d1878a4e78ded65ca9' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261228-split-payment-erp', intent_id: 'buyer-split-payment-erp-receivables-reconciliation-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/split-payment-erp-contas-a-receber-conciliacao-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/split-payment-erp-contas-a-receber-conciliacao-sistema-aceite/`,
+    digest: 'db38ccd196a2c5227095ae751a0520e757c38da50377c3a28ff4cd165d12984e', digestScope: 'file',
+    assets: [
+      { path: 'torno-split-extrato-parcela.svg', digest: '8e79673eaa9fadfad496cc28626c96ee5d6e6f217c2cc89a8ced4a28a152f388' },
+      { path: 'torno-split-quem-informa.svg', digest: '5bfc112798d20fa7320bae617dab78b094b5bade03f538ff5517f3fe31bfa9fd' },
+      { path: 'torno-split-vida-titulo.svg', digest: '53c5afbadcb741499587e8b2989c96244cfba98179cb0a066b571394bf4cefa1' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1718,6 +1728,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261228-split-payment-erp": [
+        {"asset": "./torno-split-extrato-parcela.svg", "alt": "Exemplo fictício em forma de extrato, intitulado Entrou menos, e o título está quitado. No topo, a parcela 1 da nota 7001, paga por boleto, com valor cheio de R$ 3.666,67. A faixa do valor se rasga em três tiras: líquido na conta, R$ 3.333,33; CBS separada pelo banco, R$ 266,67; IBS separado pelo banco, R$ 66,67. Soma das tiras: R$ 3.666,67. Carimbo: saldo do título, R$ 0,00. Rodapé: alíquotas inventadas, CBS de 8% e IBS de 2%.", "caption": "Exemplo fictício: a baixa soma o líquido e os dois tributos separados. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-split-quem-informa.svg", "alt": "Duas mesas frente a frente, com o título Quem informa a nota e o tributo. Na mesa da esquerda, quem recebe: boleto, Pix dinâmico e Pix Automático; a nota é opcional na cobrança e pode ser ligada depois; CBS e IBS são obrigatórios, e zero é aceito. Na mesa da direita, quem paga: Pix estático, TED e TEF; nota, CBS e IBS são obrigatórios, e não há como ligar a nota depois. No centro, o banco separa o tributo. Rodapé: sem os campos, segue sem split. Fonte: manual v1.0.1; conferir na v1.1.0.", "caption": "Na TED, o contas a pagar do cliente decide se haverá split. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-split-vida-titulo.svg", "alt": "Exemplo fictício com três linhas de metrô, intitulado O título fecha uma vez; o dinheiro pode voltar depois. Linha 1, parcela 2 com pagamento parcial: aberto, R$ 3.666,67; pago R$ 2.000,00, saldo R$ 1.666,67; pago R$ 1.666,67, saldo zero; resta R$ 0,02 de tributo a acertar. Linha 2, parcela 3 com excesso: aberto, R$ 3.666,66; pago, líquido R$ 3.333,34, saldo zero; excesso de R$ 166,66 volta ao caixa, e o título segue fechado. Linha 3, nota 7002 desfeita: paga, R$ 1.100,00, líquido R$ 1.000,00; cliente recebe R$ 1.100,00 de volta; tributo de R$ 100,00 volta ao caixa.", "caption": "Exemplo fictício: crédito que chega depois se liga ao título de origem, sem reabri-lo. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261225-edi-automotivo": [
         {"asset": "./torno-edi-regua-acumulado.svg", "alt": "Exemplo fictício, intitulado Pedido de 1.000, embarque de 600. Régua vertical do acumulado do suporte SP-40, graduada de 48.000 a 49.800 peças, com três marcas. Em 48.600, recebido pela montadora, última nota contada 4102. Em 49.000, embarcado pelo fornecedor, que inclui a NF 4103: um caminhão entre as duas marcas leva 400 peças em trânsito. Em 49.600, necessário até 09/03. A chave entre 49.000 e 49.600 indica embarcar 600. Rodapé: 49.600 menos 49.000 são 600 a embarcar; sem contar o trânsito seriam 1.000, com sobra de 400.", "caption": "Exemplo fictício: o que falta embarcar sai do acumulado embarcado, que já conta a nota a caminho. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-edi-mesmo-embarque-tres-documentos.svg", "alt": "Exemplo fictício do embarque de 05/03/2027, intitulado Um embarque, três documentos. Um palete leva 4 embalagens do SP-40 com 100 peças cada, de IDs V-701 a V-704. Abaixo, quatro etiquetas com código de barras desenhado, cada uma com SP-40, NF 4103, 100 peças e um ID. Depois, o ASN e a NF 4103 lado a lado. Precisa bater, com marcadores numerados: 1, a peça SP-40; 2, a quantidade de 400 peças; 3, o número da nota 4103; 4, os IDs das embalagens, que aparecem na etiqueta e no ASN, não na nota.", "caption": "Exemplo fictício: leia a etiqueta e procure o mesmo ID no ASN antes de o caminhão sair. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
