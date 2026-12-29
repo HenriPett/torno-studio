@@ -1530,6 +1530,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-sobressalentes-rotatoria.svg', digest: '63d4b562c438583926d7752c39b715ac9c13bdb0b980eb9798f61542c240b67e' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261229-moldes-matrizes', intent_id: 'buyer-mold-die-tooling-control-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/controle-moldes-matrizes-ciclos-manutencao-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/controle-moldes-matrizes-ciclos-manutencao-sistema-aceite/`,
+    digest: '03a7ec5a4e348ee6823e0574d6b38efd55473817e2b9e98f12cdfcae2bc26347', digestScope: 'file',
+    assets: [
+      { path: 'torno-moldes-hodometros.svg', digest: 'f1b81432a466cdd91d1062c5f3348edd3678b5e82a530b8f0274b54736bbbccb' },
+      { path: 'torno-moldes-placa-cavidades.svg', digest: 'c4802da5fc8a1304364871e982064dc9579899620c34ce82e240d0aef0db9d85' },
+      { path: 'torno-moldes-plaqueta-correntes.svg', digest: '2547d0b1ba5425120feeba16599efac37eecc270cd88d27cff55015029e774d3' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1758,6 +1768,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261229-moldes-matrizes": [
+        {"asset": "./torno-moldes-hodometros.svg", "alt": "Exemplo fictício com dois hodômetros de rolos diante da mesma barreira, intitulado Dois hodômetros, uma decisão. A barreira marca a preventiva em 450.000 ciclos. O primeiro mostrador, ciclos pela cavidade ativa, sai de 448.600, soma 35.000 ÷ 7 = 5.000 e chega a 453.600: passa 3.600 da barreira. O segundo, peças divididas pelas 8 cavidades do cadastro, sai de 443.725, soma 35.000 ÷ 8 = 4.375 e chega a 448.100: para 1.900 antes da barreira e a ordem D é liberada por engano.", "caption": "Exemplo fictício: a mesma ordem D passa do limite na conta certa e parece caber na conta errada. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-moldes-placa-cavidades.svg", "alt": "Exemplo fictício com duas vistas frontais da face de um molde de oito cavidades, intitulado A placa que muda no meio da ordem. À esquerda, trecho 1 da ordem E: oito cavidades abertas, 4.000 ciclos × 8 = 32.000 peças. À direita, trecho 2: a cavidade 6 está tampada e sete seguem abertas, 6.000 ciclos × 7 = 42.000 peças. Embaixo, os dois trechos se juntam: 10.000 ciclos e 74.000 peças. Uma nota informa que usar 8 cavidades na ordem inteira daria 80.000, ou 6.000 peças a mais.", "caption": "Exemplo fictício: a cavidade fechada muda as peças por ciclo, e o molde continua contando cada ciclo. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-moldes-plaqueta-correntes.svg", "alt": "Exemplo fictício de uma plaqueta metálica do molde M-214 presa por três correntes, intitulado O molde viaja, o dono fica. A corrente DONO termina em cliente. A corrente LOCAL se desloca de nossa fábrica, posição anterior em tracejado, para terceiro, posição atual. A corrente CONTAGEM termina em 448.600 ciclos, a leitura de saída. Na remessa, só a corrente LOCAL muda de lugar. Uma nota mostra o que acontece depois: 448.600 + 1.000 ciclos informados pelo terceiro = 449.600.", "caption": "Exemplo fictício: dono, local e contagem são três informações, e a remessa altera só o local. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261229-sobressalentes-manutencao": [
         {"asset": "./torno-sobressalentes-eletrocardiograma.svg", "alt": "Exemplo fictício em forma de eletrocardiograma, intitulado 36 meses, seis picos: a média não mostra o ritmo. Uma linha reta de janeiro de 2024 a dezembro de 2026 tem seis picos de uma unidade: março e abril de 2024, fevereiro, outubro e novembro de 2025 e novembro de 2026. Os outros 30 meses ficam em zero. Consumo médio em 90 dias: 0,49 unidade. Abaixo, a chance de cobrir os 90 dias de entrega: com 0 unidade livre, 61,1%; com 1, 91,2%; com 2, 98,6%.", "caption": "Exemplo fictício: o consumo vem em picos, e a empresa precisa escolher o risco. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-sobressalentes-gaveta.svg", "alt": "Exemplo fictício de uma gaveta de almoxarifado vista de cima, intitulada Cinco na gaveta, duas livres. A gaveta do motorredutor MR-40, em 11/01/2027, tem seis nichos. Dois nichos têm peças boas com etiqueta da ordem OM-7001, reservadas. Dois têm peças boas e livres. Um tem peça com defeito, aguardando envio ao reparo. O último está vazio, com a ficha: 1 unidade em reparo, no fornecedor. Contas na borda: físico 5; boas 4; reservadas 2; disponível 4 − 2 = 2.", "caption": "Exemplo fictício: o saldo físico responde quantas existem, e o disponível, quantas posso usar. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
