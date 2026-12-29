@@ -1540,6 +1540,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-moldes-plaqueta-correntes.svg', digest: '2547d0b1ba5425120feeba16599efac37eecc270cd88d27cff55015029e774d3' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261229-bloqueio-etiquetagem-loto', intent_id: 'buyer-lockout-tagout-procedures-locks-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/bloqueio-etiquetagem-loto-procedimentos-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/bloqueio-etiquetagem-loto-procedimentos-sistema-aceite/`,
+    digest: 'c6b5d9bb0aa73ded89db3e25fa1e57ce65e4a851e417a4e516e2c5372bdbee2e', digestScope: 'file',
+    assets: [
+      { path: 'torno-loto-caixa-quatro-momentos.svg', digest: '31e30bbb8dbfecf39da0eec31f2ce8c68ceefc6608c7a92bde1e00fd038b9313' },
+      { path: 'torno-loto-etiqueta-campos.svg', digest: '93c12f79c9f04a6015ba65c43b80cd9185e43a4cc674d3c1225407da227c3506' },
+      { path: 'torno-loto-suspensao-teste.svg', digest: '1bb59d9cdf1d238e5ffcc7c5b6f155023ba3d2b88aba6ab1bec987d4e135165e' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1768,6 +1778,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261229-bloqueio-etiquetagem-loto": [
+        {"asset": "./torno-loto-etiqueta-campos.svg", "alt": "Exemplo fictício de uma etiqueta de bloqueio, intitulado O que vai na etiqueta, com furo e alça, com o aviso Não opere. Campos que vêm do cadastro, em cinza com borda contínua: máquina EV-03, bloqueio BLQ-0118, ponto P1 ar comprimido e procedimento PB-EV03 v4. Campos que a pessoa preenche, com borda tracejada e texto em itálico: responsável Marta, data e hora 20/01/2027 08h35 e motivo troca de vedação. Desenho ilustrativo, sem valor de modelo oficial.", "caption": "Exemplo fictício: a etiqueta identifica o bloqueio, e quem segura a energia é o dispositivo físico. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-loto-caixa-quatro-momentos.svg", "alt": "Exemplo fictício, intitulado Quem ainda tem cadeado na caixa: a caixa de bloqueio CX-04 em quatro momentos, sempre com as 5 chaves dos cadeados de ponto dentro. 08h52, 4 cadeados pessoais do turno A: Marta, Diego, Lúcia e Renato. 13h55, 7 cadeados: entram Paulo, Sílvia e Igor, do turno B. 14h05, 4 cadeados: Marta, Lúcia e Renato já retiraram os seus e Diego, que saiu da fábrica, deixou o dele. 14h40, 3 cadeados: com a exceção aprovada, o de Diego é retirado e ficam os do turno B.", "caption": "Exemplo fictício: na troca de turno, a caixa nunca fica sem cadeado pessoal. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-loto-suspensao-teste.svg", "alt": "Exemplo fictício, intitulado 35 min de suspensão, 12 com energia: relógio parcial de 17h10 a 17h45, 35 minutos de suspensão para teste, dos quais 12 com energia. 17h10, o trabalho é suspenso, a área é conferida e cada um retira o seu cadeado. De 17h18 a 17h30, trecho hachurado, E1 e P1 ficam energizados e H1, V1 e G1 seguem bloqueados. 17h34, E1 e P1 são rebloqueados e as 5 chaves estão na caixa. 17h38, 3 cadeados pessoais reaplicados. 17h41, novo teste 5/5. 17h45, trabalho liberado.", "caption": "Exemplo fictício: 12 minutos com energia exigem um ciclo completo de volta. Não é procedimento de segurança. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261229-moldes-matrizes": [
         {"asset": "./torno-moldes-hodometros.svg", "alt": "Exemplo fictício com dois hodômetros de rolos diante da mesma barreira, intitulado Dois hodômetros, uma decisão. A barreira marca a preventiva em 450.000 ciclos. O primeiro mostrador, ciclos pela cavidade ativa, sai de 448.600, soma 35.000 ÷ 7 = 5.000 e chega a 453.600: passa 3.600 da barreira. O segundo, peças divididas pelas 8 cavidades do cadastro, sai de 443.725, soma 35.000 ÷ 8 = 4.375 e chega a 448.100: para 1.900 antes da barreira e a ordem D é liberada por engano.", "caption": "Exemplo fictício: a mesma ordem D passa do limite na conta certa e parece caber na conta errada. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-moldes-placa-cavidades.svg", "alt": "Exemplo fictício com duas vistas frontais da face de um molde de oito cavidades, intitulado A placa que muda no meio da ordem. À esquerda, trecho 1 da ordem E: oito cavidades abertas, 4.000 ciclos × 8 = 32.000 peças. À direita, trecho 2: a cavidade 6 está tampada e sete seguem abertas, 6.000 ciclos × 7 = 42.000 peças. Embaixo, os dois trechos se juntam: 10.000 ciclos e 74.000 peças. Uma nota informa que usar 8 cavidades na ordem inteira daria 80.000, ou 6.000 peças a mais.", "caption": "Exemplo fictício: a cavidade fechada muda as peças por ciclo, e o molde continua contando cada ciclo. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
