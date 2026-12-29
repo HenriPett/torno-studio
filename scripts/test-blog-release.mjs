@@ -175,6 +175,7 @@ const expected = [
   ['torno-artigo-pt-20261228-split-payment-erp', '/blog/split-payment-erp-contas-a-receber-conciliacao-sistema-aceite/', 'db38ccd196a2c5227095ae751a0520e757c38da50377c3a28ff4cd165d12984e', ['torno-split-extrato-parcela.svg', 'torno-split-quem-informa.svg', 'torno-split-vida-titulo.svg']],
   ['torno-artigo-pt-20261228-transparencia-salarial', '/blog/relatorio-transparencia-salarial-dados-folha-sistema-aceite/', 'f18ceb1f6ac64f8992eff9010472d9e5fec62d26a2094978a56004633a914b01', ['torno-transparencia-janela-ciclos.svg', 'torno-transparencia-mediana-media.svg', 'torno-transparencia-tres-erros.svg']],
   ['torno-artigo-pt-20261228-credito-presumido-estoque-cbs', '/blog/credito-presumido-cbs-estoque-inventario-2027-sistema-aceite/', 'b248a37a6f67f99973ef51ad707a7672d6e56d9a49e26bb12ba4fea26f5d3f9e', ['torno-estoque-cbs-cartela.svg', 'torno-estoque-cbs-peneira.svg', 'torno-estoque-cbs-vista-explodida.svg']],
+  ['torno-artigo-pt-20261229-sobressalentes-manutencao', '/blog/pecas-sobressalentes-manutencao-estoque-critico-sistema-aceite/', 'f510ae6441507f79d7f4ff135b353c397d03d5265eeda062b47cfd95ffeecf55', ['torno-sobressalentes-eletrocardiograma.svg', 'torno-sobressalentes-gaveta.svg', 'torno-sobressalentes-rotatoria.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));

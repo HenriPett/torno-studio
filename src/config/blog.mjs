@@ -1520,6 +1520,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-estoque-cbs-vista-explodida.svg', digest: '3a684755d7316bf40c363a8bca4ce8ace99e126d2a5eab53d93d6b9cbea643cf' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261229-sobressalentes-manutencao', intent_id: 'buyer-maintenance-spare-parts-critical-stock-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/pecas-sobressalentes-manutencao-estoque-critico-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/pecas-sobressalentes-manutencao-estoque-critico-sistema-aceite/`,
+    digest: 'f510ae6441507f79d7f4ff135b353c397d03d5265eeda062b47cfd95ffeecf55', digestScope: 'file',
+    assets: [
+      { path: 'torno-sobressalentes-eletrocardiograma.svg', digest: '166b6bda2d8bbf990500381b3462dcd6ae8ba73c6a632a0543a3de34587f9cd9' },
+      { path: 'torno-sobressalentes-gaveta.svg', digest: '29cdb12404567f7cb0988bdcd4db33e5c184e90034c5a3561bcfbacc016cbaf3' },
+      { path: 'torno-sobressalentes-rotatoria.svg', digest: '63d4b562c438583926d7752c39b715ac9c13bdb0b980eb9798f61542c240b67e' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1748,6 +1758,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261229-sobressalentes-manutencao": [
+        {"asset": "./torno-sobressalentes-eletrocardiograma.svg", "alt": "Exemplo fictício em forma de eletrocardiograma, intitulado 36 meses, seis picos: a média não mostra o ritmo. Uma linha reta de janeiro de 2024 a dezembro de 2026 tem seis picos de uma unidade: março e abril de 2024, fevereiro, outubro e novembro de 2025 e novembro de 2026. Os outros 30 meses ficam em zero. Consumo médio em 90 dias: 0,49 unidade. Abaixo, a chance de cobrir os 90 dias de entrega: com 0 unidade livre, 61,1%; com 1, 91,2%; com 2, 98,6%.", "caption": "Exemplo fictício: o consumo vem em picos, e a empresa precisa escolher o risco. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-sobressalentes-gaveta.svg", "alt": "Exemplo fictício de uma gaveta de almoxarifado vista de cima, intitulada Cinco na gaveta, duas livres. A gaveta do motorredutor MR-40, em 11/01/2027, tem seis nichos. Dois nichos têm peças boas com etiqueta da ordem OM-7001, reservadas. Dois têm peças boas e livres. Um tem peça com defeito, aguardando envio ao reparo. O último está vazio, com a ficha: 1 unidade em reparo, no fornecedor. Contas na borda: físico 5; boas 4; reservadas 2; disponível 4 − 2 = 2.", "caption": "Exemplo fictício: o saldo físico responde quantas existem, e o disponível, quantas posso usar. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-sobressalentes-rotatoria.svg", "alt": "Exemplo fictício em forma de rotatória vista de cima, intitulada A peça reparável circula até ser condenada. No sentido das setas, quatro paradas mostram a posição do MR-40 em 05/02/2027: boas no almoxarifado, 4, sendo 2 reservadas; em uso nas esteiras, 4; com defeito, aguardando envio, 0; em reparo no fornecedor, 1. Entre o reparo e o almoxarifado há uma cancela: só passa com laudo aprovado. Uma via de saída, depois do reparo, leva a condenado, 1. No centro: 4 + 4 + 0 + 1 = 9 em circulação; eram 10 antes da condenação.", "caption": "Exemplo fictício: a unidade condenada sai do circuito e obriga a rever a reposição. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261228-credito-presumido-estoque-cbs": [
         {"asset": "./torno-estoque-cbs-vista-explodida.svg", "alt": "Exemplo fictício em vista explodida de um suporte metálico acabado, intitulado O acabado custa R$ 80,00, mas só R$ 50,00 entram na base. As peças aparecem separadas ao longo de um eixo vertical. Dentro da base: chapa, R$ 44,00; embalagem, R$ 6,00; soma, R$ 50,00. Fora da base, em contorno tracejado: mão de obra e gastos gerais, R$ 30,00. Quadro lateral para 200 unidades: custo completo, R$ 16.000,00; base, R$ 10.000,00; crédito de 9,25%, R$ 925,00.", "caption": "Exemplo fictício: a lista de materiais separa o que entra na base. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-estoque-cbs-peneira.svg", "alt": "Exemplo fictício em forma de peneira, intitulado Só R$ 82.500,00 atravessam a peneira. No alto, estoque nacional próprio: R$ 98.000,00. Ficam retidos na malha: mão de obra e gastos gerais do acabado, R$ 6.000,00; alíquota zero, R$ 3.000,00; compra de pessoa física, R$ 2.000,00; sem nota localizada, R$ 4.500,00, bloqueado até regularizar. Soma retida: R$ 15.500,00. Abaixo da peneira, caem na bandeja: revenda, R$ 60.000,00; chapa, R$ 12.500,00; matéria-prima e embalagem do acabado, R$ 10.000,00. Base: R$ 82.500,00. Rodapé: item importado tem conta própria, e bem de terceiros não entra na peneira.", "caption": "Exemplo fictício: cada valor retido precisa de motivo. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
