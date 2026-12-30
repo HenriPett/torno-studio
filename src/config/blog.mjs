@@ -1549,7 +1549,17 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-loto-etiqueta-campos.svg', digest: '93c12f79c9f04a6015ba65c43b80cd9185e43a4cc674d3c1225407da227c3506' },
       { path: 'torno-loto-suspensao-teste.svg', digest: '1bb59d9cdf1d238e5ffcc7c5b6f155023ba3d2b88aba6ab1bec987d4e135165e' },
     ],
+  },  {
+    content_id: 'torno-artigo-pt-20261230-lims-laboratorio', intent_id: 'buyer-lims-quality-lab-samples-results-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/lims-laboratorio-controle-qualidade-amostras-resultados-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/lims-laboratorio-controle-qualidade-amostras-resultados-sistema-aceite/`,
+    digest: '331502a956120af6c70711674849e8f86b51ee03beb252cb5c3b2609da16ada8', digestScope: 'file',
+    assets: [
+      { path: 'torno-lims-caderno-conta.svg', digest: 'd43c4bb026c0ad348175752de01280974b2666eadbdded810208740216b06fa5' },
+      { path: 'torno-lims-proveta-resultados.svg', digest: '76aed5a02ee0b512b48b6a5f42f4fd498ad4259e1515d374dadea8912cc3e603' },
+      { path: 'torno-lims-regua-versao.svg', digest: '26ee0f5700bf5d7c2ab80a5936f0c0796ecf62176808de33cefbb200a6c17e31' },
+    ],
   },
+
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1778,6 +1788,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261230-lims-laboratorio": [
+        {"asset": "./torno-lims-caderno-conta.svg", "alt": "Exemplo fictício. Página de caderno de laboratório com a conta do cloreto na amostra AM-0412, determinação A: leitura 13,00 mg/L, massa 5,000 g, volume 100 mL, diluição 10x. Percentual igual a 13,00 vezes 0,100 vezes 10, dividido por 5,000, dividido por 1000, vezes 100, igual a 0,2600 por cento; reportado 0,26; máximo 0,25; fora. Na margem, em vermelho, dois erros: sem a diluição o resultado seria 0,0260 por cento e pareceria atender; com a diluição aplicada duas vezes (o aparelho já mandou 130,0 e multiplicou-se de novo) seria 2,6000 por cento.", "caption": "Exemplo fictício: a conta completa mostra onde a diluição entra e o que acontece quando ela falta ou se repete. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-lims-regua-versao.svg", "alt": "Exemplo fictício. Uma régua dobrável com dois trechos, v3 em cima e v4 embaixo, unidos por uma dobradiça na virada de 20/01/2027, 00h00. Versão 3, máximo 0,25 por cento, para amostras registradas antes da virada: a AM-0412, de 18/01/2027, segue na v3 mesmo se julgada depois; o resultado B, 0,24, atende à v3 e não atenderia à v4, e o resultado A continua fora na v3. Versão 4, máximo 0,22 por cento, para amostras registradas a partir da virada: a AM-0415, de 20/01/2027, com leitura 11,25, dá 0,2250, que com meio para o par vira 0,22 e atende; com meio para cima viraria 0,23, fora.", "caption": "Exemplo fictício: a data de registro da amostra escolhe a versão, e a versão aparece junto do resultado. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-lims-proveta-resultados.svg", "alt": "Exemplo fictício. Proveta graduada de 0,23 a 0,27 por cento de cloreto, com limite máximo em 0,25 e faixa listrada até 0,255. Marcas: B 0,2440, arredonda para 0,24, dentro; R2 0,2460, 0,25, dentro; R3 0,2520, 0,25, dentro; R1 0,2560, 0,26, fora; A 0,2600, 0,26, fora. Linha tracejada na média das cinco, 0,2516, que arredonda para 0,25: a média passa, mas duas determinações não. O critério é cada resultado, arredondado a duas casas, ser menor ou igual a 0,25.", "caption": "Exemplo fictício: a média das cinco determinações atende ao limite, e duas delas não. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261229-bloqueio-etiquetagem-loto": [
         {"asset": "./torno-loto-etiqueta-campos.svg", "alt": "Exemplo fictício de uma etiqueta de bloqueio, intitulado O que vai na etiqueta, com furo e alça, com o aviso Não opere. Campos que vêm do cadastro, em cinza com borda contínua: máquina EV-03, bloqueio BLQ-0118, ponto P1 ar comprimido e procedimento PB-EV03 v4. Campos que a pessoa preenche, com borda tracejada e texto em itálico: responsável Marta, data e hora 20/01/2027 08h35 e motivo troca de vedação. Desenho ilustrativo, sem valor de modelo oficial.", "caption": "Exemplo fictício: a etiqueta identifica o bloqueio, e quem segura a energia é o dispositivo físico. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-loto-caixa-quatro-momentos.svg", "alt": "Exemplo fictício, intitulado Quem ainda tem cadeado na caixa: a caixa de bloqueio CX-04 em quatro momentos, sempre com as 5 chaves dos cadeados de ponto dentro. 08h52, 4 cadeados pessoais do turno A: Marta, Diego, Lúcia e Renato. 13h55, 7 cadeados: entram Paulo, Sílvia e Igor, do turno B. 14h05, 4 cadeados: Marta, Lúcia e Renato já retiraram os seus e Diego, que saiu da fábrica, deixou o dele. 14h40, 3 cadeados: com a exceção aprovada, o de Diego é retirado e ficam os do turno B.", "caption": "Exemplo fictício: na troca de turno, a caixa nunca fica sem cadeado pessoal. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},

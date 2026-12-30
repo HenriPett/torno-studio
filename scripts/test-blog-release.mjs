@@ -178,6 +178,7 @@ const expected = [
   ['torno-artigo-pt-20261229-sobressalentes-manutencao', '/blog/pecas-sobressalentes-manutencao-estoque-critico-sistema-aceite/', 'f510ae6441507f79d7f4ff135b353c397d03d5265eeda062b47cfd95ffeecf55', ['torno-sobressalentes-eletrocardiograma.svg', 'torno-sobressalentes-gaveta.svg', 'torno-sobressalentes-rotatoria.svg']],
   ['torno-artigo-pt-20261229-moldes-matrizes', '/blog/controle-moldes-matrizes-ciclos-manutencao-sistema-aceite/', '03a7ec5a4e348ee6823e0574d6b38efd55473817e2b9e98f12cdfcae2bc26347', ['torno-moldes-hodometros.svg', 'torno-moldes-placa-cavidades.svg', 'torno-moldes-plaqueta-correntes.svg']],
   ['torno-artigo-pt-20261229-bloqueio-etiquetagem-loto', '/blog/bloqueio-etiquetagem-loto-procedimentos-sistema-aceite/', 'c6b5d9bb0aa73ded89db3e25fa1e57ce65e4a851e417a4e516e2c5372bdbee2e', ['torno-loto-caixa-quatro-momentos.svg', 'torno-loto-etiqueta-campos.svg', 'torno-loto-suspensao-teste.svg']],
+  ['torno-artigo-pt-20261230-lims-laboratorio', '/blog/lims-laboratorio-controle-qualidade-amostras-resultados-sistema-aceite/', '331502a956120af6c70711674849e8f86b51ee03beb252cb5c3b2609da16ada8', ['torno-lims-caderno-conta.svg', 'torno-lims-proveta-resultados.svg', 'torno-lims-regua-versao.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));
