@@ -1443,7 +1443,7 @@ const RELEASE_ALLOWLIST = [
   {
     content_id: 'torno-artigo-pt-20261204-demurrage-detention', intent_id: 'buyer-container-demurrage-detention-control-system-acceptance-pt', locale: 'pt-BR',
     path: '/blog/demurrage-detention-conteiner-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/demurrage-detention-conteiner-sistema-aceite/`,
-    digest: '38d1cb7f0fb60f70829f0a392827ddb6bb310ae678e1d7124214910265ccc9c4', digestScope: 'file',
+    digest: 'd9de79fa1e93b69124c40a2ddb2d1c4388358226738bcd7dea81814144ed4bbf', digestScope: 'file',
     assets: [
       { path: 'torno-demurrage-calendario-contagem.svg', digest: '221b9e3db8cdd465c4fca9ef5b3160397b842629f33e4df003c4e3d390639f9d' },
       { path: 'torno-demurrage-dia-um-regras.svg', digest: '90297c348f74681b9a768f7f098048d4e8537d07ec607f8089b64bdf2c0c588b' },

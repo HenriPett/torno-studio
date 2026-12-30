@@ -83,20 +83,6 @@ claims_and_sources:
     checked_at: '2026-12-24T15:17:50Z'
     limit: 'Reaberto em 24/12/2026 com ferramenta que extrai e resume, em geral de cópia guardada. Os requisitos podem mudar; conferir a página antes de protocolar.'
   - classification: FATO
-    claim: 'Regra de armador: na importação no Brasil, a Maersk conta demurrage e detention combinados a partir da data da descarga, em dias corridos, e fora das rotas reguladas pela FMC usa a data prevista de saída do navio do porto de embarque para definir a cobrança.'
-    reference: 'https://www.maersk.com/pt-br/local-information/latin-america/brazil/import'
-    entity: 'Maersk, página local do Brasil'
-    source_date: 'SEM DADO'
-    checked_at: '2026-12-24T15:17:50Z'
-    limit: 'Reaberto em 24/12/2026 com ferramenta que extrai e resume, em geral de cópia guardada. Cópia de 25/10/2026. Condição pública do armador; o contrato do importador pode prever outra.'
-  - classification: FATO
-    claim: 'Regra de armador: em acordo com free time estendido, a Maersk cobra os dias adicionais pela faixa correspondente à contagem de dias, sem voltar automaticamente à primeira faixa.'
-    reference: 'https://maersk.com/pt-br/News/Articles/2019/08/26/import-combined-demurrage-detention-tariff-calculation'
-    entity: 'Maersk, aviso ao cliente'
-    source_date: '2019-08-26'
-    checked_at: '2026-12-24T15:17:50Z'
-    limit: 'Reaberto em 24/12/2026 com ferramenta que extrai e resume, em geral de cópia guardada. Vale para importação no Brasil, embarques desde 15/08/2019. A tabela de exemplo não apareceu na leitura.'
-  - classification: FATO
     claim: 'Regra de armador: a MSC informa que, sem pagamento até o vencimento da fatura, condições especiais são consideradas nulas, incluindo diárias especiais e free time.'
     reference: 'https://www.msc.com/pt/local-information/america/brazil?office=msc-santos'
     entity: 'MSC, página local do Brasil'
@@ -197,11 +183,11 @@ O navio chega em 09/12/2026 e a descarga ocorre em 10/12. A partir daqui, é sim
 
 A diferença é de US$ 640.
 
-## Demurrage e detention: o nome muda conforme o armador
+## Demurrage e detention: o nome pode variar
 
 A [Resolução ANTAQ 62/2021](https://www.normasbrasil.com.br/norma/resolucao-62-2021_456573.html) usa um termo só, sobre-estadia. É o valor devido pelos dias que passam da livre estadia, tanto no embarque quanto na devolução.
 
-No mercado, os nomes variam. Um [relatório preliminar da ANTAQ](https://www.gov.br/antaq/pt-br/acesso-a-informacao/participacao-social/tomada-de-subsidio-1/RelatriodeAIRPreliminarTema2.6.pdf/@@display-file/file) chama de detention a cobrança antes do embarque e de demurrage a que vem depois da descarga. A [Maersk](https://www.maersk.com/pt-br/local-information/latin-america/brazil/import) publica as duas combinadas na importação brasileira.
+No mercado, os nomes variam. Um [relatório preliminar da ANTAQ](https://www.gov.br/antaq/pt-br/acesso-a-informacao/participacao-social/tomada-de-subsidio-1/RelatriodeAIRPreliminarTema2.6.pdf/@@display-file/file) chama de detention a cobrança antes do embarque e de demurrage a que vem depois da descarga.
 
 **O sistema deve guardar o nome usado na fatura e calcular pelo sentido, pelos eventos e pelo contrato.**
 
@@ -241,10 +227,9 @@ Pela [Resolução 62](https://www.normasbrasil.com.br/norma/resolucao-62-2021_45
 A resolução conta a livre estadia do desembarque [a partir do dia seguinte à entrega da carga no local acordado](https://www.normasbrasil.com.br/norma/resolucao-62-2021_456573.html). As páginas dos armadores trazem outros marcos:
 
 - a [CMA CGM](https://image.customer.cmacgm-group.com/lib/fe36117175640479761078/m/2/6a226521-2a78-497b-b703-cd14fe0b9969.pdf) conta da chegada do navio ao terminal;
-- a [Maersk](https://www.maersk.com/pt-br/local-information/latin-america/brazil/import) conta da data da descarga;
 - a [Hapag-Lloyd](https://www.hapag-lloyd.com/content/dam/website/downloads/detention_demurrage/LBR_Detention_Demurrage_english_08272025_MHD_V2.pdf) conta do dia seguinte à descarga.
 
-São condições publicadas, e o seu contrato pode dizer outra coisa. Aplicando os três marcos ao mesmo contêiner fictício, com 10 dias livres:
+São condições publicadas, e o seu contrato pode dizer outra coisa, como contar da própria data da descarga. Aplicando três marcos (chegada, descarga e dia seguinte) ao mesmo contêiner fictício, com 10 dias livres:
 
 | Regra | Dia 1 | Último dia livre |
 |---|---|---|
@@ -265,11 +250,11 @@ Suponha que a empresa negocie 15 dias livres e mantenha a mesma tabela. São 26 
 - faixa contada desde o dia 1: 5 dias a US$ 120 e 6 a US$ 160, total de **US$ 1.560**;
 - faixa contada desde o primeiro dia excedente: 5 dias a US$ 80, 5 a US$ 120 e 1 a US$ 160, total de **US$ 1.160**.
 
-A [Maersk](https://maersk.com/pt-br/News/Articles/2019/08/26/import-combined-demurrage-detention-tariff-calculation) informa que, em acordos com free time estendido na importação brasileira, os dias adicionais seguem a contagem correspondente. A cobrança não volta automaticamente à primeira faixa. **Mais dias livres não garantem a diária mais baixa.**
+O contrato precisa dizer qual das duas vale, e a versão da regra deve guardar essa base. **Mais dias livres não garantem a diária mais baixa:** na primeira leitura, o primeiro dia cobrado já cai na faixa de US$ 120.
 
 ### Que versão da tarifa vale
 
-A data da fatura raramente deveria escolher a tarifa. A [Maersk](https://www.maersk.com/pt-br/local-information/latin-america/brazil/import), nas rotas fora da regulação dos Estados Unidos, usa a data prevista de saída do navio do porto de embarque. Cadastre qual data manda em cada contrato.
+A data da fatura raramente deveria escolher a tarifa. O contrato fictício usa a data de saída do navio. Cadastre qual data manda em cada contrato.
 
 Regra nova gera versão nova. O cálculo antigo continua preso à versão com que foi feito. Veja também [gestão de contratos](https://tornostudio.com/blog/gestao-contratos-vencimento-renovacao-sistema-aceite/).
 
@@ -452,7 +437,7 @@ A regra também pode mudar. A ANTAQ abriu em setembro de 2026 uma [tomada de sub
 
 ### Qual é a diferença entre demurrage e detention?
 
-No uso descrito pela ANTAQ, detention aparece antes do embarque e demurrage, depois da descarga. Alguns armadores combinam as duas. Confira qual período e quais eventos a fatura cobre.
+No uso descrito pela ANTAQ, detention aparece antes do embarque e demurrage, depois da descarga. Confira qual período e quais eventos a fatura cobre.
 
 ### Uma planilha resolve?
 
@@ -462,4 +447,4 @@ Pode resolver com poucos contêineres e um contrato. Fica difícil de conferir c
 
 Separe cinco faturas encerradas, de armadores diferentes se possível. Para cada uma, reúna o contrato, a prova da descarga e a prova da devolução. Refaça a conta dia por dia. Com essa lista, a [conversa de diagnóstico](https://tornostudio.com/diagnostico/) serve para transformar contratos e faturas em regras, integrações e testes de aceite.
 
-*Fontes da pesquisa de 24 de dezembro de 2026, lidas em parte por cópias guardadas e com ferramenta que resume: Resolução ANTAQ 62/2021, em reprodução do site Normas Brasil; Acórdão 521/2025, no Diário Oficial; relatório preliminar, notícia e serviço de denúncia da ANTAQ; STJ; páginas e tarifas da Maersk, MSC, Hapag-Lloyd e CMA CGM; DCSA e BIC. Não li o texto oficial compilado da Resolução 62 nem o Acórdão 713/2025. As condições dos armadores mudam; confira a versão que vale para o seu embarque.*
+*Fontes da pesquisa de 24 de dezembro de 2026, lidas em parte por cópias guardadas e com ferramenta que resume: Resolução ANTAQ 62/2021, em reprodução do site Normas Brasil; Acórdão 521/2025, no Diário Oficial; relatório preliminar, notícia e serviço de denúncia da ANTAQ; STJ; páginas e tarifas da MSC, Hapag-Lloyd e CMA CGM; DCSA e BIC. Não li o texto oficial compilado da Resolução 62 nem o Acórdão 713/2025. As condições dos armadores mudam; confira a versão que vale para o seu embarque.*
