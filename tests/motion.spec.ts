@@ -26,14 +26,19 @@ const translucent = (page: Page) =>
     return out;
   });
 
+/**
+ * Rola a página inteira garantindo que cada posição seja desenhada: o IntersectionObserver só vê quadros desenhados.
+ * Sem a rolagem suave do CSS e sem esperar o quadro, uma máquina ocupada pula trechos e o teste mede cedo demais.
+ */
 async function scrollToEnd(page: Page) {
   await page.evaluate(async () => {
     const step = Math.round(innerHeight * 0.7);
     for (let y = 0; y < document.documentElement.scrollHeight; y += step) {
-      scrollTo(0, y);
+      scrollTo({ top: y, behavior: 'instant' });
+      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
       await new Promise((r) => setTimeout(r, 120));
     }
-    scrollTo(0, document.documentElement.scrollHeight);
+    scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' });
   });
 }
 
@@ -132,6 +137,23 @@ test.describe('motion: ligado', () => {
       );
       expect(hidden).toEqual([]);
       expect(await page.locator('[data-reveal]:not(.is-in)').count()).toBe(0);
+    });
+  }
+
+  for (const width of [1280, 390]) {
+    test(`(d) home ${width}: trecho pulado num salto aparece quando volta à tela`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto('/');
+      await expect(page.locator('html')).toHaveClass(/motion-ready/);
+      await page.evaluate(() => scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }));
+      const skipped = page.locator('[data-reveal]:not(.is-in)');
+      expect(await skipped.count()).toBeGreaterThan(0);
+      for (let left = await skipped.count(); left > 0; left = await skipped.count()) {
+        const el = await skipped.first().elementHandle();
+        await el!.evaluate((node) => node.scrollIntoView({ block: 'center', behavior: 'instant' }));
+        await expect.poll(() => el!.evaluate((node) => Number(getComputedStyle(node).opacity))).toBe(1);
+        expect(await skipped.count()).toBeLessThan(left);
+      }
     });
   }
 
