@@ -4956,6 +4956,36 @@
           "sha256": "60c03b8af8847454839617bd82ae54fc9bae881f5c7b9bd07eac51f59a90ef73"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261230-fci-conteudo-importacao",
+      "intentId": "buyer-fci-import-content-calculation-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/fci-ficha-conteudo-importacao-calculo-sistema-aceite/",
+      "contentRevision": "299de788c37d41a4ede562da211552f2f77845e6d31bf9c003ebb793f729356e",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-30T21:18:58Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-30T21:16:00Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\"); execução 2026-12-30-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-30T21:16Z, com oito correções. Revisão final independente (agente Claude opus, não pesquisou, não redigiu nem fez a revisão factual): GO condicionado às 2026-12-30T21:17Z, dois bloqueantes corrigidos com a redação do revisor e trechos relidos por ele, GO às 2026-12-30T21:18Z.",
+        "scope": "somente artigo, três SVGs, síntese GEO, registros e metadados editoriais; exemplo fictício; não substitui a legislação vigente nem orientação tributária; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-fci-bomba-explodida.svg",
+          "sha256": "7b7e02bee2ec2a7ca3b419a8cd65bc3cce99bb87617fba90150ff89e26893802"
+        },
+        {
+          "path": "torno-fci-calendario-penultimo.svg",
+          "sha256": "a3aa80a8dbcff6bad9dd29a33648589db642dd7bddcc3c270183a1ac96534cf1"
+        },
+        {
+          "path": "torno-fci-regua-quarenta.svg",
+          "sha256": "91fc0ebf22245399d32809d14d0ce4442e825c9a38ea496846a3200cb500eb4d"
+        }
+      ]
     }
   ]
 }

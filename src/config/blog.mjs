@@ -1569,6 +1569,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-gs1-vida-sscc.svg', digest: '60c03b8af8847454839617bd82ae54fc9bae881f5c7b9bd07eac51f59a90ef73' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261230-fci-conteudo-importacao', intent_id: 'buyer-fci-import-content-calculation-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/fci-ficha-conteudo-importacao-calculo-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/fci-ficha-conteudo-importacao-calculo-sistema-aceite/`,
+    digest: '299de788c37d41a4ede562da211552f2f77845e6d31bf9c003ebb793f729356e', digestScope: 'file',
+    assets: [
+      { path: 'torno-fci-bomba-explodida.svg', digest: '7b7e02bee2ec2a7ca3b419a8cd65bc3cce99bb87617fba90150ff89e26893802' },
+      { path: 'torno-fci-calendario-penultimo.svg', digest: 'a3aa80a8dbcff6bad9dd29a33648589db642dd7bddcc3c270183a1ac96534cf1' },
+      { path: 'torno-fci-regua-quarenta.svg', digest: '91fc0ebf22245399d32809d14d0ce4442e825c9a38ea496846a3200cb500eb4d' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1797,6 +1807,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261230-fci-conteudo-importacao": [
+        {"asset": "./torno-fci-bomba-explodida.svg", "alt": "Exemplo fictício. Vista explodida da bomba dosadora BD-20, com três peças separadas ao longo de um eixo. Motor importado direto: valor aduaneiro de 274,00, preenchido por inteiro, conta 100%, entra com 274,00. Placa comprada de fornecedor nacional, origem 3: base de 164,00, preenchida pela metade, conta 50%, entra com 82,00. Carcaça nacional, origem 0: valor de 140,00, sem preenchimento, entra com 0. Fora das peças, etiquetas soltas mostram os tributos que não entram: Imposto de Importação de 27,40 no motor, ICMS de 36,00 e IPI de 10,00 na placa. Total da parcela importada: 356,00. Dividido pela saída média de maio, 910,00, dá 39,12%, origem 5.", "caption": "Exemplo fictício: cada insumo entra com um peso, e os tributos ficam fora. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-fci-calendario-penultimo.svg", "alt": "Exemplo fictício. Calendário de 2026, de maio a agosto, com apuração mensal. Uma seta liga maio à ficha de julho: venda média de 910,00, parcela importada de 356,00, conteúdo de importação de 39,12%, origem 5. Outra seta liga junho à ficha de agosto: venda média de 880,00, parcela de 356,00, conteúdo de 40,45%, origem 3, nova FCI. As notas de julho continuam ligadas à ficha anterior, que a nova não substitui.", "caption": "Exemplo fictício: a queda de preço de junho só aparece na ficha de agosto. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-fci-regua-quarenta.svg", "alt": "Exemplo fictício. Régua do conteúdo de importação, com uma cancela em 40%. Abaixo de 40%, o resultado correto da ficha de julho: 39,12%, 356,00 sobre 910,00, origem 5. Acima de 40%, três resultados errados, calculados com a mesma venda de 910,00: 41,65%, com a placa pelo total da nota; 42,13%, com o Imposto de Importação somado ao motor; 48,13%, com a placa contada a 100%. Os três gerariam origem 3. Nota: 40% exatos ficam do lado da origem 5, com 7% ou 12%.", "caption": "Exemplo fictício: três erros comuns de base empurram o mesmo produto para além da linha. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261230-etiqueta-gs1-128-sscc": [
         {"asset": "./torno-gs1-etiqueta-anatomia.svg", "alt": "Exemplo fictício. Etiqueta logística em papel A5 em pé, com 148 mm de largura, vista de frente, ao lado do desenho pequeno de um palete. No topo, texto comum: Exemplo Molhos Ltda., 60 caixas, lote MT2612A, validade 31/08/2027. Abaixo, três códigos de barras empilhados, com barras verticais e a leitura humana sob cada um. Primeiro: (02)19521234560019(37)60, com 87,12 mm. Segundo: (17)270831(10)MT2612A, com 103,46 mm. Terceiro, o mais baixo: (00)095212340000000013, com 87,12 mm. Chamadas em azul nomeiam cada parte: 02, GTIN da caixa contida; 37, quantidade de caixas; 17, validade; 10, lote; 00, SSCC. O SSCC aparece dividido em extensão 0, prefixo 9521234 de demonstração, serial 000000001 e dígito verificador 3. No palete, cotas mostram os códigos entre 400 e 800 mm da base e a pelo menos 50 mm da borda vertical. Nota: medidas dos códigos com X de 0,495 mm, incluindo zonas de silêncio; os parênteses são impressos, não codificados.", "caption": "Exemplo fictício: três códigos na mesma etiqueta, com o SSCC no mais baixo. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-gs1-separador-lote.svg", "alt": "Exemplo fictício. Dois trilhos horizontais comparam a mesma leitura, como vagões engatados. Trilho de cima, com separador: vagão 17, validade 270831; vagão 10, lote MT2612A; um engate destacado com as letras GS; vagão 37, quantidade 60. Resultado: três campos, lote MT2612A, 60 caixas. Trilho de baixo, sem separador: vagão 17, validade 270831; um único vagão comprido, em vermelho, 10, lote MT2612A3760, com 11 caracteres, que engoliu o 37 e o 60. Resultado: dois campos, quantidade ausente; como a etiqueta tem o 02, o sistema recusa. Nota no rodapé: o lote aceita até 20 caracteres, por isso 11 não gera erro de tamanho.", "caption": "Exemplo fictício: sem o separador, o lote absorve o campo seguinte e continua parecendo válido. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},

@@ -180,6 +180,7 @@ const expected = [
   ['torno-artigo-pt-20261229-bloqueio-etiquetagem-loto', '/blog/bloqueio-etiquetagem-loto-procedimentos-sistema-aceite/', 'c6b5d9bb0aa73ded89db3e25fa1e57ce65e4a851e417a4e516e2c5372bdbee2e', ['torno-loto-caixa-quatro-momentos.svg', 'torno-loto-etiqueta-campos.svg', 'torno-loto-suspensao-teste.svg']],
   ['torno-artigo-pt-20261230-lims-laboratorio', '/blog/lims-laboratorio-controle-qualidade-amostras-resultados-sistema-aceite/', '331502a956120af6c70711674849e8f86b51ee03beb252cb5c3b2609da16ada8', ['torno-lims-caderno-conta.svg', 'torno-lims-proveta-resultados.svg', 'torno-lims-regua-versao.svg']],
   ['torno-artigo-pt-20261230-etiqueta-gs1-128-sscc', '/blog/etiqueta-gs1-128-sscc-palete-sistema-aceite/', '42dc2d8b62094550aeed5f63beef9159f7e931500e9b7f76f0125f7bef543c3f', ['torno-gs1-etiqueta-anatomia.svg', 'torno-gs1-separador-lote.svg', 'torno-gs1-vida-sscc.svg']],
+  ['torno-artigo-pt-20261230-fci-conteudo-importacao', '/blog/fci-ficha-conteudo-importacao-calculo-sistema-aceite/', '299de788c37d41a4ede562da211552f2f77845e6d31bf9c003ebb793f729356e', ['torno-fci-bomba-explodida.svg', 'torno-fci-calendario-penultimo.svg', 'torno-fci-regua-quarenta.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));
