@@ -5016,6 +5016,36 @@
           "sha256": "b1ec6ac1db357733db2ee1f533b31015d6e2f54abd2dfada708dba7b762e7f70"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261231-plano-lubrificacao",
+      "intentId": "buyer-industrial-lubrication-plan-routes-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/plano-lubrificacao-industrial-rotas-pontos-sistema-aceite/",
+      "contentRevision": "f4216f01f5b77a4c9756511e261667e4e5d79ed857d57b94bb3b1d4f6c165a2f",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-31T15:20:41Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-31T15:18:00Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — meio-dia\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\"); execução 2026-12-31-1200-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-31T15:18Z, com duas correções. Revisão final independente (agente Claude opus, não pesquisou, não redigiu nem fez a revisão factual): GO condicionado às 2026-12-31T15:20Z, dois bloqueantes corrigidos com a redação exata do revisor, que declarou GO após essas trocas, sem nova leitura; quatro melhorias opcionais também aplicadas.",
+        "scope": "somente artigo, três SVGs, síntese GEO, registros e metadados editoriais; exemplo fictício; não substitui manual do equipamento, fabricante do lubrificante nem especialista em lubrificação; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-lubrificacao-mancal-duas-vias.svg",
+          "sha256": "112d309f876c9bf74cca687a0c267567a00b6a5598889c23990d15536c2c3347"
+        },
+        {
+          "path": "torno-lubrificacao-pistola-balanca-digital.svg",
+          "sha256": "ffb602af237d220a21ccf1f9376b54abaa705dc50011b78e227e681d3ce93d0b"
+        },
+        {
+          "path": "torno-lubrificacao-rota-linha-metro.svg",
+          "sha256": "cc6e73b3006458d17fba1c5ce493a50801b018e7b09f6e27233ee065bf2e4c09"
+        }
+      ]
     }
   ]
 }

@@ -1589,6 +1589,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-msa-triangulo-soma.svg', digest: 'b1ec6ac1db357733db2ee1f533b31015d6e2f54abd2dfada708dba7b762e7f70' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261231-plano-lubrificacao', intent_id: 'buyer-industrial-lubrication-plan-routes-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/plano-lubrificacao-industrial-rotas-pontos-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/plano-lubrificacao-industrial-rotas-pontos-sistema-aceite/`,
+    digest: 'f4216f01f5b77a4c9756511e261667e4e5d79ed857d57b94bb3b1d4f6c165a2f', digestScope: 'file',
+    assets: [
+      { path: 'torno-lubrificacao-mancal-duas-vias.svg', digest: '112d309f876c9bf74cca687a0c267567a00b6a5598889c23990d15536c2c3347' },
+      { path: 'torno-lubrificacao-pistola-balanca-digital.svg', digest: 'ffb602af237d220a21ccf1f9376b54abaa705dc50011b78e227e681d3ce93d0b' },
+      { path: 'torno-lubrificacao-rota-linha-metro.svg', digest: 'cc6e73b3006458d17fba1c5ce493a50801b018e7b09f6e27233ee065bf2e4c09' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1817,6 +1827,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261231-plano-lubrificacao": [
+        {"asset": "./torno-lubrificacao-mancal-duas-vias.svg", "alt": "Exemplo fictício. Meio corte, visto duas vezes, do mesmo rolamento de duas carreiras de rolos, com 180 mm de diâmetro externo e 46 mm de largura. Com a graxa entrando pela lateral, no P01: 0,005 × 180 × 46 = 41,40 g, ou 48 bombadas. Com a graxa entrando pelo centro do anel externo, no P02: 0,002 × 180 × 46 = 16,56 g, ou 19 bombadas. A pistola está calibrada em 0,86 g por bombada.", "caption": "Exemplo fictício: o rolamento é o mesmo, e a via de entrada muda a meta de graxa. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-lubrificacao-pistola-balanca-digital.svg", "alt": "Exemplo fictício. Pistola de graxa PG-02 em corte, com dez porções, e balança digital que marca 8,6 g, ou 0,86 g por bombada. Duas barras comparam a graxa entregue no ponto P01 com a meta de 41,40 g. Pelo cadastro antigo, de 1,5 g por bombada, 28 bombadas entregam 24,08 g, 58% da meta. Pela calibração de 0,86 g, 48 bombadas entregam 41,28 g, 99,7% da meta.", "caption": "Exemplo fictício: dez bombadas na balança mostram por que a ordem de 28 bombadas entregava pouco. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-lubrificacao-rota-linha-metro.svg", "alt": "Exemplo fictício. Rota R-07 de 18/11/2026 desenhada como linha de metrô com 24 estações, P01 a P24: 4 grandes da classe A, 8 médias da classe B e 12 pequenas da classe C. A estação P01, ventilador de classe A, está apagada porque não foi executada. Placa: rota com 23 de 24, 95,8%; classe A com 3 de 4, 75%.", "caption": "Exemplo fictício: uma estação apagada quase não muda o total e derruba a cobertura da classe A. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261231-msa-gage-rr": [
         {"asset": "./torno-msa-micrometro-duas-bases.svg", "alt": "Exemplo fictício. Dois micrômetros desenhados na mesma escala, cada um com um bloco vermelho de 0,0086 mm entre os contatos, que representa 6 vezes o GRR. No de cima, a abertura é a tolerância total, 0,100 mm: o bloco ocupa 8,61% e fica na faixa abaixo de 10%. No de baixo, a abertura é a variação total do estudo, 6 vezes TV, igual a 0,0312 mm: o mesmo bloco ocupa 27,59% e fica na faixa de 10% a 30%.", "caption": "Exemplo fictício: o erro de medição é o mesmo, e o percentual depende da abertura com que ele é comparado. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-msa-chave-alfa.svg", "alt": "Exemplo fictício. Painel com uma chave rotativa de duas posições, alfa 0,05 e alfa 0,25, e um visor com o valor p da interação, 0,0817. Na posição 0,05, a interação sai do modelo: GRR 9,09% da tolerância, 26,91% da variação total, ndc bruto 5,047, exibido 5. Na posição 0,25, a interação fica: GRR 9,27% da tolerância, 27,43% da variação total, ndc bruto 4,942, exibido 4. As 90 leituras são as mesmas nas duas posições.", "caption": "Exemplo fictício: uma configuração muda o ndc de 5 para 4 sem alterar nenhuma leitura. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},

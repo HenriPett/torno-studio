@@ -182,6 +182,7 @@ const expected = [
   ['torno-artigo-pt-20261230-etiqueta-gs1-128-sscc', '/blog/etiqueta-gs1-128-sscc-palete-sistema-aceite/', '42dc2d8b62094550aeed5f63beef9159f7e931500e9b7f76f0125f7bef543c3f', ['torno-gs1-etiqueta-anatomia.svg', 'torno-gs1-separador-lote.svg', 'torno-gs1-vida-sscc.svg']],
   ['torno-artigo-pt-20261230-fci-conteudo-importacao', '/blog/fci-ficha-conteudo-importacao-calculo-sistema-aceite/', '299de788c37d41a4ede562da211552f2f77845e6d31bf9c003ebb793f729356e', ['torno-fci-bomba-explodida.svg', 'torno-fci-calendario-penultimo.svg', 'torno-fci-regua-quarenta.svg']],
   ['torno-artigo-pt-20261231-msa-gage-rr', '/blog/msa-estudo-rr-sistema-medicao-calculo-sistema-aceite/', '62d09f67c663a7100fbbc36cbf0d92e7c67ce5e793f057426d1b9f20f6f629a3', ['torno-msa-chave-alfa.svg', 'torno-msa-micrometro-duas-bases.svg', 'torno-msa-triangulo-soma.svg']],
+  ['torno-artigo-pt-20261231-plano-lubrificacao', '/blog/plano-lubrificacao-industrial-rotas-pontos-sistema-aceite/', 'f4216f01f5b77a4c9756511e261667e4e5d79ed857d57b94bb3b1d4f6c165a2f', ['torno-lubrificacao-mancal-duas-vias.svg', 'torno-lubrificacao-pistola-balanca-digital.svg', 'torno-lubrificacao-rota-linha-metro.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));
