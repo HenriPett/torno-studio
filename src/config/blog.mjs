@@ -1579,6 +1579,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-fci-regua-quarenta.svg', digest: '91fc0ebf22245399d32809d14d0ce4442e825c9a38ea496846a3200cb500eb4d' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261231-msa-gage-rr', intent_id: 'buyer-msa-gage-rr-measurement-system-analysis-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/msa-estudo-rr-sistema-medicao-calculo-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/msa-estudo-rr-sistema-medicao-calculo-sistema-aceite/`,
+    digest: '62d09f67c663a7100fbbc36cbf0d92e7c67ce5e793f057426d1b9f20f6f629a3', digestScope: 'file',
+    assets: [
+      { path: 'torno-msa-chave-alfa.svg', digest: 'ef452122a6331c449c301b353f1875dd05ccd4cead40e48c567cb53a846cf0e0' },
+      { path: 'torno-msa-micrometro-duas-bases.svg', digest: 'aeee1168b8e57d40443b51f4e686cac1360ed46f51bdc91ee92add0e240a3f22' },
+      { path: 'torno-msa-triangulo-soma.svg', digest: 'b1ec6ac1db357733db2ee1f533b31015d6e2f54abd2dfada708dba7b762e7f70' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1807,6 +1817,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261231-msa-gage-rr": [
+        {"asset": "./torno-msa-micrometro-duas-bases.svg", "alt": "Exemplo fictício. Dois micrômetros desenhados na mesma escala, cada um com um bloco vermelho de 0,0086 mm entre os contatos, que representa 6 vezes o GRR. No de cima, a abertura é a tolerância total, 0,100 mm: o bloco ocupa 8,61% e fica na faixa abaixo de 10%. No de baixo, a abertura é a variação total do estudo, 6 vezes TV, igual a 0,0312 mm: o mesmo bloco ocupa 27,59% e fica na faixa de 10% a 30%.", "caption": "Exemplo fictício: o erro de medição é o mesmo, e o percentual depende da abertura com que ele é comparado. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-msa-chave-alfa.svg", "alt": "Exemplo fictício. Painel com uma chave rotativa de duas posições, alfa 0,05 e alfa 0,25, e um visor com o valor p da interação, 0,0817. Na posição 0,05, a interação sai do modelo: GRR 9,09% da tolerância, 26,91% da variação total, ndc bruto 5,047, exibido 5. Na posição 0,25, a interação fica: GRR 9,27% da tolerância, 27,43% da variação total, ndc bruto 4,942, exibido 4. As 90 leituras são as mesmas nas duas posições.", "caption": "Exemplo fictício: uma configuração muda o ndc de 5 para 4 sem alterar nenhuma leitura. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-msa-triangulo-soma.svg", "alt": "Exemplo fictício. Triângulo retângulo desenhado em escala. O cateto horizontal é a repetibilidade, 8,27% da tolerância. O cateto vertical é a reprodutibilidade, 2,39%. A hipotenusa é o GRR correto, 8,61%, abaixo da marca de 10%. Mais abaixo, os dois catetos colocados em linha reta somam 10,66% e ultrapassam a marca de 10%: esse é o erro de somar percentuais.", "caption": "Exemplo fictício: os desvios se combinam pelos quadrados, e a soma direta muda a faixa do resultado. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261230-fci-conteudo-importacao": [
         {"asset": "./torno-fci-bomba-explodida.svg", "alt": "Exemplo fictício. Vista explodida da bomba dosadora BD-20, com três peças separadas ao longo de um eixo. Motor importado direto: valor aduaneiro de 274,00, preenchido por inteiro, conta 100%, entra com 274,00. Placa comprada de fornecedor nacional, origem 3: base de 164,00, preenchida pela metade, conta 50%, entra com 82,00. Carcaça nacional, origem 0: valor de 140,00, sem preenchimento, entra com 0. Fora das peças, etiquetas soltas mostram os tributos que não entram: Imposto de Importação de 27,40 no motor, ICMS de 36,00 e IPI de 10,00 na placa. Total da parcela importada: 356,00. Dividido pela saída média de maio, 910,00, dá 39,12%, origem 5.", "caption": "Exemplo fictício: cada insumo entra com um peso, e os tributos ficam fora. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-fci-calendario-penultimo.svg", "alt": "Exemplo fictício. Calendário de 2026, de maio a agosto, com apuração mensal. Uma seta liga maio à ficha de julho: venda média de 910,00, parcela importada de 356,00, conteúdo de importação de 39,12%, origem 5. Outra seta liga junho à ficha de agosto: venda média de 880,00, parcela de 356,00, conteúdo de 40,45%, origem 3, nova FCI. As notas de julho continuam ligadas à ficha anterior, que a nova não substitui.", "caption": "Exemplo fictício: a queda de preço de junho só aparece na ficha de agosto. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},

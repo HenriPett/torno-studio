@@ -181,6 +181,7 @@ const expected = [
   ['torno-artigo-pt-20261230-lims-laboratorio', '/blog/lims-laboratorio-controle-qualidade-amostras-resultados-sistema-aceite/', '331502a956120af6c70711674849e8f86b51ee03beb252cb5c3b2609da16ada8', ['torno-lims-caderno-conta.svg', 'torno-lims-proveta-resultados.svg', 'torno-lims-regua-versao.svg']],
   ['torno-artigo-pt-20261230-etiqueta-gs1-128-sscc', '/blog/etiqueta-gs1-128-sscc-palete-sistema-aceite/', '42dc2d8b62094550aeed5f63beef9159f7e931500e9b7f76f0125f7bef543c3f', ['torno-gs1-etiqueta-anatomia.svg', 'torno-gs1-separador-lote.svg', 'torno-gs1-vida-sscc.svg']],
   ['torno-artigo-pt-20261230-fci-conteudo-importacao', '/blog/fci-ficha-conteudo-importacao-calculo-sistema-aceite/', '299de788c37d41a4ede562da211552f2f77845e6d31bf9c003ebb793f729356e', ['torno-fci-bomba-explodida.svg', 'torno-fci-calendario-penultimo.svg', 'torno-fci-regua-quarenta.svg']],
+  ['torno-artigo-pt-20261231-msa-gage-rr', '/blog/msa-estudo-rr-sistema-medicao-calculo-sistema-aceite/', '62d09f67c663a7100fbbc36cbf0d92e7c67ce5e793f057426d1b9f20f6f629a3', ['torno-msa-chave-alfa.svg', 'torno-msa-micrometro-duas-bases.svg', 'torno-msa-triangulo-soma.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));

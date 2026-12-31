@@ -4986,6 +4986,36 @@
           "sha256": "91fc0ebf22245399d32809d14d0ce4442e825c9a38ea496846a3200cb500eb4d"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261231-msa-gage-rr",
+      "intentId": "buyer-msa-gage-rr-measurement-system-analysis-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/msa-estudo-rr-sistema-medicao-calculo-sistema-aceite/",
+      "contentRevision": "62d09f67c663a7100fbbc36cbf0d92e7c67ce5e793f057426d1b9f20f6f629a3",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-31T11:33:43Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-31T11:30:00Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\"); execução 2026-12-31-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-31T11:30Z, com quatro correções. Revisão final independente (agente Claude opus, não pesquisou, não redigiu nem fez a revisão factual): GO condicionado às 2026-12-31T11:32Z, dois bloqueantes corrigidos com a redação do revisor e trechos relidos por ele, GO às 2026-12-31T11:33Z.",
+        "scope": "somente artigo, três SVGs, síntese GEO, registros e metadados editoriais; exemplo fictício; não substitui o manual AIAG MSA, a IATF 16949 nem requisito de cliente; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-msa-chave-alfa.svg",
+          "sha256": "ef452122a6331c449c301b353f1875dd05ccd4cead40e48c567cb53a846cf0e0"
+        },
+        {
+          "path": "torno-msa-micrometro-duas-bases.svg",
+          "sha256": "aeee1168b8e57d40443b51f4e686cac1360ed46f51bdc91ee92add0e240a3f22"
+        },
+        {
+          "path": "torno-msa-triangulo-soma.svg",
+          "sha256": "b1ec6ac1db357733db2ee1f533b31015d6e2f54abd2dfada708dba7b762e7f70"
+        }
+      ]
     }
   ]
 }
