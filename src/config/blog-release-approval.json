@@ -5046,6 +5046,36 @@
           "sha256": "cc6e73b3006458d17fba1c5ce493a50801b018e7b09f6e27233ee065bf2e4c09"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20261231-ciap-icms-imobilizado",
+      "intentId": "buyer-ciap-icms-fixed-asset-credit-calculation-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/ciap-credito-icms-ativo-imobilizado-calculo-sistema-aceite/",
+      "contentRevision": "d28fc947505f37fc259644878ba7b831faf1c4713c2b11741d6285fb14f5985e",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2026-12-31T21:26:46Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2026-12-31T21:17:07Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\"); execução 2026-12-31-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO às 2026-12-31T21:17Z, com três correções. Revisão final independente (agente Claude opus, não pesquisou, não redigiu nem fez a revisão factual): GO às 2026-12-31T21:23Z, sem bloqueantes; três melhorias opcionais aplicadas depois com a redação exata do revisor, que as liberou sem releitura.",
+        "scope": "somente artigo, três SVGs, síntese GEO, registros e metadados editoriais; exemplo fictício; não substitui orientação fiscal nem a legislação da UF; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-ciap-armario-48-portas.svg",
+          "sha256": "9378d6da7932b321ec30a714712473b98133be84510b462d09e8e745692b2907"
+        },
+        {
+          "path": "torno-ciap-bilhetes-canhoto.svg",
+          "sha256": "bee77e99b998a23172f0c2bb23b5f8af81546d6cd618bc91868863f6c54ab827"
+        },
+        {
+          "path": "torno-ciap-mesa-de-som.svg",
+          "sha256": "0a9358aa3dabda8a0fbcc1dd723415a4b6cae63cfe95a837e3036fbe9f0afc34"
+        }
+      ]
     }
   ]
 }

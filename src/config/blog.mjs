@@ -1599,6 +1599,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-lubrificacao-rota-linha-metro.svg', digest: 'cc6e73b3006458d17fba1c5ce493a50801b018e7b09f6e27233ee065bf2e4c09' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20261231-ciap-icms-imobilizado', intent_id: 'buyer-ciap-icms-fixed-asset-credit-calculation-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/ciap-credito-icms-ativo-imobilizado-calculo-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/ciap-credito-icms-ativo-imobilizado-calculo-sistema-aceite/`,
+    digest: 'd28fc947505f37fc259644878ba7b831faf1c4713c2b11741d6285fb14f5985e', digestScope: 'file',
+    assets: [
+      { path: 'torno-ciap-armario-48-portas.svg', digest: '9378d6da7932b321ec30a714712473b98133be84510b462d09e8e745692b2907' },
+      { path: 'torno-ciap-bilhetes-canhoto.svg', digest: 'bee77e99b998a23172f0c2bb23b5f8af81546d6cd618bc91868863f6c54ab827' },
+      { path: 'torno-ciap-mesa-de-som.svg', digest: '0a9358aa3dabda8a0fbcc1dd723415a4b6cae63cfe95a837e3036fbe9f0afc34' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1827,6 +1837,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20261231-ciap-icms-imobilizado": [
+        {"asset": "./torno-ciap-mesa-de-som.svg", "alt": "Exemplo fictício. Mesa de som com seis canais, um por bem, em novembro de 2026, com o fader na altura da parcela. Canal A, torno CNC: 2.000,00. Canal B, compressor: 450,00. Canal C, serra de fita vendida: mudo, 0,00. Canal D, prensa: 1.145,83. Canal E, componente em andamento: mudo, 0,00. Canal F, injetora: 1.500,00. A soma dos canais é 5.095,83. O fader mestre, que é o coeficiente, está em 0,80. A saída é o crédito do mês: 4.076,66.", "caption": "Exemplo fictício: cada bem tem seu canal, e o coeficiente do mês controla a saída de todos. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-ciap-armario-48-portas.svg", "alt": "Exemplo fictício. Armário com 48 portas numeradas, uma para cada parcela da serra de fita industrial, que tem ICMS de R$ 28.800 e parcela de R$ 600. As portas 1 a 29 estão abertas, com volume dentro: parcelas usadas. As portas 30 a 48 estão lacradas pela venda de 17/11/2026: 19 parcelas encerradas, R$ 11.400,00 antes do coeficiente.", "caption": "Exemplo fictício: a venda encerra as 19 parcelas que restavam da serra de fita. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+        {"asset": "./torno-ciap-bilhetes-canhoto.svg", "alt": "Exemplo fictício. Dois bilhetes de embarque com canhoto. O primeiro é a parcela 19 da injetora, esquecida em outubro de 2026: 1.500,00 × 0,75, o índice de outubro, = R$ 1.125,00, lançada em novembro no registro G126, se a UF permitir. Carimbo: embarca. O segundo é a fração vedada pelo coeficiente em novembro: 5.095,83 − 4.076,66 = R$ 1.019,17, sem recuperação depois. Carimbo: não embarca. A parcela esquecida é um caso à parte e não soma no exemplo base.", "caption": "Exemplo fictício: a parcela esquecida viaja com o índice do seu mês, e a fração vedada não viaja. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261231-plano-lubrificacao": [
         {"asset": "./torno-lubrificacao-mancal-duas-vias.svg", "alt": "Exemplo fictício. Meio corte, visto duas vezes, do mesmo rolamento de duas carreiras de rolos, com 180 mm de diâmetro externo e 46 mm de largura. Com a graxa entrando pela lateral, no P01: 0,005 × 180 × 46 = 41,40 g, ou 48 bombadas. Com a graxa entrando pelo centro do anel externo, no P02: 0,002 × 180 × 46 = 16,56 g, ou 19 bombadas. A pistola está calibrada em 0,86 g por bombada.", "caption": "Exemplo fictício: o rolamento é o mesmo, e a via de entrada muda a meta de graxa. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-lubrificacao-pistola-balanca-digital.svg", "alt": "Exemplo fictício. Pistola de graxa PG-02 em corte, com dez porções, e balança digital que marca 8,6 g, ou 0,86 g por bombada. Duas barras comparam a graxa entregue no ponto P01 com a meta de 41,40 g. Pelo cadastro antigo, de 1,5 g por bombada, 28 bombadas entregam 24,08 g, 58% da meta. Pela calibração de 0,86 g, 48 bombadas entregam 41,28 g, 99,7% da meta.", "caption": "Exemplo fictício: dez bombadas na balança mostram por que a ordem de 28 bombadas entregava pouco. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},

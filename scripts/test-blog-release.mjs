@@ -183,6 +183,7 @@ const expected = [
   ['torno-artigo-pt-20261230-fci-conteudo-importacao', '/blog/fci-ficha-conteudo-importacao-calculo-sistema-aceite/', '299de788c37d41a4ede562da211552f2f77845e6d31bf9c003ebb793f729356e', ['torno-fci-bomba-explodida.svg', 'torno-fci-calendario-penultimo.svg', 'torno-fci-regua-quarenta.svg']],
   ['torno-artigo-pt-20261231-msa-gage-rr', '/blog/msa-estudo-rr-sistema-medicao-calculo-sistema-aceite/', '62d09f67c663a7100fbbc36cbf0d92e7c67ce5e793f057426d1b9f20f6f629a3', ['torno-msa-chave-alfa.svg', 'torno-msa-micrometro-duas-bases.svg', 'torno-msa-triangulo-soma.svg']],
   ['torno-artigo-pt-20261231-plano-lubrificacao', '/blog/plano-lubrificacao-industrial-rotas-pontos-sistema-aceite/', 'f4216f01f5b77a4c9756511e261667e4e5d79ed857d57b94bb3b1d4f6c165a2f', ['torno-lubrificacao-mancal-duas-vias.svg', 'torno-lubrificacao-pistola-balanca-digital.svg', 'torno-lubrificacao-rota-linha-metro.svg']],
+  ['torno-artigo-pt-20261231-ciap-icms-imobilizado', '/blog/ciap-credito-icms-ativo-imobilizado-calculo-sistema-aceite/', 'd28fc947505f37fc259644878ba7b831faf1c4713c2b11741d6285fb14f5985e', ['torno-ciap-armario-48-portas.svg', 'torno-ciap-bilhetes-canhoto.svg', 'torno-ciap-mesa-de-som.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));
