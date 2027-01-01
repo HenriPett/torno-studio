@@ -1,5 +1,5 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, relative } from 'node:path';
 
 import { expect, test, type Page } from './fixtures';
 
@@ -13,8 +13,33 @@ import { HOMES, NOT_FOUND, PAGES, hits, norm, readableText, word, type Lang } fr
 /**
  * Clientes da Loopt e pessoas da matéria: nunca nomeados (estratégia §5.4). Só podem existir dentro do href
  * da MundoLogística. Sem diferenciar maiúsculas; "Aliança" com ou sem cedilha.
+ * Exceção (C26): o nome em BLOG_ONLY é permitido só nos posts do blog e no que é gerado deles.
  */
-const TERMINAL = /deicmar|eco\s?-?porto|tbsa|santos brasil|transbrasa|marimex|maersk|bandeirantes|alian[çc]a|bissani|gutierres/i;
+const NEVER = /deicmar|eco\s?-?porto|tbsa|santos brasil|transbrasa|marimex|bandeirantes|alian[çc]a|bissani|gutierres/i;
+const BLOG_ONLY = /maersk/i;
+const TERMINAL = new RegExp(`${NEVER.source}|${BLOG_ONLY.source}`, 'i');
+
+/** Posts, o .md de cada um e os índices do blog. */
+const BLOG_FILE = /^(en\/)?blog\//;
+/** Fora de blog/, só o item de lista que aponta para um post; o resto do arquivo segue a regra. */
+const MD_ENTRY = /^[-*] \[[^\]\n]*\]\(https?:\/\/[^\s/)]+\/(en\/)?blog\/[a-z0-9-]+\/(index\.md)?\).*$/gm;
+const BLOG_LISTS: { file: RegExp; entry: RegExp }[] = [
+  { file: /^llms\.txt$/, entry: MD_ENTRY },
+  { file: /^(autores|en\/authors)\/.*\.md$/, entry: MD_ENTRY },
+  { file: /^(autores|en\/authors)\/.*\.html$/, entry: /<a\b[^>]*\shref="\/(en\/)?blog\/[a-z0-9-]+\/"[^>]*>[^<]*<\/a>/g },
+  { file: /^sitemap[^/]*\.xml$/, entry: /<loc>https?:\/\/[^</]+\/(en\/)?blog\/[^<]*<\/loc>/g },
+];
+
+/** Nomes vetados num arquivo do build (`file` é o caminho relativo à raiz do dist/). */
+function namedClients(file: string, content: string): string[] {
+  const raw = content
+    .replace(/\shref="https:\/\/mundologistica\.com\.br\/[^"]*"/g, '')
+    .replace(/\]\(https:\/\/mundologistica\.com\.br\/[^)\s]*\)/g, ']');
+  const always = hits(raw, NEVER);
+  if (BLOG_FILE.test(file)) return always;
+  const rest = BLOG_LISTS.filter((l) => l.file.test(file)).reduce((text, l) => text.replace(l.entry, ''), raw);
+  return [...always, ...hits(rest, BLOG_ONLY)];
+}
 
 interface Rule {
   id: string;
@@ -168,22 +193,54 @@ for (const { path, lang } of HOMES) {
   });
 }
 
-/** Varredura do HTML bruto do build: pega o que o DOM renderizado não mostra (JSON-LD, comentários, atributos). */
-function htmlFiles(dir: string): string[] {
+/** Varredura do build bruto: pega o que o DOM renderizado não mostra (JSON-LD, comentários, atributos). */
+function htmlFiles(dir: string, ext = /\.(html|xml|txt)$/): string[] {
   return readdirSync(dir).flatMap((name) => {
     const full = join(dir, name);
-    return statSync(full).isDirectory() ? htmlFiles(full) : full.endsWith('.html') || full.endsWith('.xml') || full.endsWith('.txt') ? [full] : [];
+    return statSync(full).isDirectory() ? htmlFiles(full, ext) : ext.test(full) ? [full] : [];
   });
 }
 
-test('C26 HTML bruto em dist/: cliente-terminal só dentro do href da MundoLogística', () => {
+test('C26 build bruto em dist/: nomes vetados fora do que a regra permite', () => {
   test.skip(Boolean(process.env.QA_BASE_URL), 'varre o dist/ local; no ar vale o C26 por página');
+  const outdir = process.env.QA_OUTDIR ?? 'dist';
   const problems: string[] = [];
-  for (const file of htmlFiles(process.env.QA_OUTDIR ?? 'dist')) {
-    const raw = readFileSync(file, 'utf8').replace(/\shref="https:\/\/mundologistica\.com\.br\/[^"]*"/g, '');
-    for (const h of hits(raw, TERMINAL)) problems.push(`${file}: ${h}`);
+  for (const file of htmlFiles(outdir, /\.(html|xml|txt|md)$/)) {
+    for (const h of namedClients(relative(outdir, file), readFileSync(file, 'utf8'))) problems.push(`${file}: ${h}`);
   }
   expect(problems).toEqual([]);
+});
+
+test('C26 regra: a exceção vale só no blog e só para um nome', () => {
+  const post = 'https://tornostudio.com/blog/post/';
+  const allowed: [string, string][] = [
+    ['blog/post/index.html', '<p>Maersk</p>'],
+    ['blog/post/index.md', 'MAERSK'],
+    ['blog/index.html', 'Maersk'],
+    ['en/blog/post/index.html', 'Maersk'],
+    ['llms.txt', `- [Post](${post}index.md): Maersk`],
+    ['autores/x/index.md', `* [Maersk](${post})`],
+    ['autores/x/index.html', '<li><a class="link" href="/blog/post/">Maersk</a></li>'],
+    ['sitemap-0.xml', `<loc>${post}maersk/</loc>`],
+  ];
+  for (const [file, content] of allowed) expect(namedClients(file, content), `${file}: ${content}`).toEqual([]);
+
+  const forbidden: [string, string][] = [
+    ['index.html', '<p>Maersk</p>'],
+    ['index.md', 'Maersk'],
+    ['diagnostico/index.html', 'MAERSK'],
+    ['cases/blog/index.html', 'Maersk'],
+    ['llms.txt', 'Maersk'],
+    ['llms.txt', '- [Cases](https://tornostudio.com/cases/index.md): Maersk'],
+    ['llms.txt', `- [Cases](https://tornostudio.com/cases/index.md): Maersk, ver [post](${post})`],
+    ['autores/x/index.html', `<p>Maersk</p><a href="/blog/post/">Post</a>`],
+    ['sitemap-0.xml', '<loc>https://tornostudio.com/cases/maersk/</loc>'],
+  ];
+  const others = ['Deicmar', 'Ecoporto', 'Eco Porto', 'Eco-Porto', 'TBSA', 'Santos Brasil', 'Transbrasa', 'Marimex', 'Bandeirantes', 'Aliança', 'Alianca', 'Bissani', 'Gutierres'];
+  for (const name of others) {
+    forbidden.push(['blog/post/index.html', `<p>${name}</p>`], ['blog/post/index.md', name], ['llms.txt', `- [Post](${post}index.md): ${name}`]);
+  }
+  for (const [file, content] of forbidden) expect(namedClients(file, content), `${file}: ${content}`).not.toEqual([]);
 });
 
 test('C2 HTML bruto em dist/ sem −41%/−31%', () => {
