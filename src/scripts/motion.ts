@@ -299,6 +299,10 @@ function initScrolly(el: HTMLElement) {
 /* ---------------- Header + scroll ---------------- */
 
 const header = d.querySelector<HTMLElement>('.site-header');
+// Com o texto ampliado o header ganha outra linha: o painel abre logo abaixo da altura real.
+header?.querySelector('[popover]')?.addEventListener('beforetoggle', () => {
+  header.style.setProperty('--header-alto', `${header.offsetHeight}px`);
+});
 let lastY = scrollY;
 let ticking = false;
 

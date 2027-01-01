@@ -206,6 +206,62 @@ test.describe('header', () => {
     await expect(header.locator('.site-header__links a').first()).toBeHidden();
   });
 
+  test('texto ampliado: o menu abre abaixo do header e o botão Menu fecha', async ({ page }) => {
+    for (const [width, zoom] of [[320, 150], [320, 200], [390, 200]] as const) {
+      await page.setViewportSize({ width, height: 700 });
+      for (const [path, locale] of [['/', 'pt-BR'], ['/en/', 'en']] as const) {
+        await page.goto(path);
+        await page.addStyleTag({ content: `html { font-size: ${zoom}% !important }` });
+        const header = page.locator('header.site-header');
+        const botao = header.getByRole('button', { name: chrome[locale].header.menuOpen, exact: true });
+        const painel = header.locator('.site-header__panel');
+        await botao.click();
+        await expect(painel).toBeVisible();
+        const base = await header.evaluate((h) => h.getBoundingClientRect().bottom);
+        // offsetTop ignora a animação de entrada do painel.
+        expect(await painel.evaluate((p) => (p as HTMLElement).offsetTop), `${path} ${width} ${zoom}%`).toBeGreaterThanOrEqual(Math.floor(base));
+        await botao.click();
+        await expect(painel).toBeHidden();
+      }
+    }
+  });
+
+  test('1280 px sem menu: o botão de agendar fica à direita', async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    for (const path of ['/diagnostico/', '/para/alimentos/']) {
+      await page.goto(path);
+      const header = page.locator('header.site-header');
+      const botao = (await header.locator('.site-header__cta').boundingBox())!;
+      const faixa = (await header.locator('.site-header__inner').boundingBox())!;
+      expect(botao.x + botao.width, path).toBeGreaterThan(faixa.x + faixa.width * 0.9);
+    }
+  });
+
+  test('390 px com texto a 200%: marca, CTA e Menu inteiros e sem sobreposição', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 700 });
+    await page.goto('/');
+    await page.addStyleTag({ content: 'html { font-size: 200% !important }' });
+    const header = page.locator('header.site-header');
+    const t = chrome['pt-BR'].header;
+    const alvos = [
+      header.locator('[data-brand]'),
+      header.getByRole('link', { name: t.ctaShort, exact: true }),
+      header.getByRole('button', { name: t.menuOpen, exact: true }),
+    ];
+    const caixas = [];
+    for (const alvo of alvos) caixas.push((await alvo.boundingBox())!);
+    for (const c of caixas) {
+      expect(c.x).toBeGreaterThanOrEqual(0);
+      expect(c.x + c.width).toBeLessThanOrEqual(390);
+    }
+    for (const [i, a] of caixas.entries()) {
+      for (const b of caixas.slice(i + 1)) {
+        const sobrepoe = a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
+        expect(sobrepoe).toBe(false);
+      }
+    }
+  });
+
   test('1280 px: nav com os links do chrome, toggle e CTA longo; sem /para/', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto('/en/');
