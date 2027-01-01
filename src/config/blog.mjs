@@ -1609,6 +1609,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-ciap-mesa-de-som.svg', digest: '0a9358aa3dabda8a0fbcc1dd723415a4b6cae63cfe95a837e3036fbe9f0afc34' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20270101-vgm-conteiner', intent_id: 'buyer-container-vgm-calculation-methods-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/vgm-conteiner-peso-bruto-verificado-calculo-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/vgm-conteiner-peso-bruto-verificado-calculo-sistema-aceite/`,
+    digest: 'b939255802b9da6e326e8c5b1188dce7e256d48a85c0879f7789c25af7096c46', digestScope: 'file',
+    assets: [
+      { path: 'torno-vgm-carta-sanfona.svg', digest: '7d950ccb060d7580cb7e06c9c2a092492fd155eafcfbeb0920c99bc0110f57a8' },
+      { path: 'torno-vgm-conteiner-planificado.svg', digest: 'be09e8cbb684d162544838701648c960961efd95f8c5ff4f0bafd7c99431f5a3' },
+      { path: 'torno-vgm-mare-pedras.svg', digest: 'eaa448e933719b591e75b97446d9a8d831ae88e7405e02e049930c734db88dca' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1837,6 +1847,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20270101-vgm-conteiner": [
+        {"asset": "./torno-vgm-conteiner-planificado.svg", "alt": "Exemplo fictício. As parcelas do VGM de um contêiner, método 2: produto líquido, 22.400 kg; embalagem, 1.080 kg; paletes, 490 kg; filme e cantoneira, 18 kg; peação e estiva, 182 kg; tara marcada na unidade, 3.940 kg. Total: 28.110 kg. Uma aba solta mostra que, sem a peação, o VGM sairia 27.928 kg.", "caption": "Exemplo fictício: o VGM só fecha quando todas as parcelas estão presentes. Ilustração original Torno Studio, 2027.", "className": ["blog-figure"]},
+        {"asset": "./torno-vgm-mare-pedras.svg", "alt": "Exemplo fictício. Diferença entre a pesagem do terminal, 28.320 kg, e o VGM declarado, em oito erros. Ficam abaixo de 5%: palete de cadastro, 1,22%; peação esquecida, 1,40%; tara genérica, 1,43%; paletes e filme esquecidos, 2,60%; líquido em vez de bruto, 4,77%. Passam de 5%: quatro erros juntos, 8,30%; tara somada duas vezes, 11,64%; tara esquecida, 17,17%. Todos os oito passam de 1%.", "caption": "Exemplo fictício: um limite de 5% esconde cinco dos oito erros; o de 1% mostra todos. Ilustração original Torno Studio, 2027.", "className": ["blog-figure"]},
+        {"asset": "./torno-vgm-carta-sanfona.svg", "alt": "Exemplo fictício. Retificação do VGM: a versão 1, original, código 9, declara 28.110 kg; a inspeção retira 20 caixas, menos 587 kg; a versão 2, substituição, código 5, declara 27.523 kg. A versão 1 continua guardada. Uma linha de cut-off antes da versão 2 lembra de conferir o prazo.", "caption": "Exemplo fictício: a correção cria a versão 2 e preserva a versão 1. Ilustração original Torno Studio, 2027.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20261231-ciap-icms-imobilizado": [
         {"asset": "./torno-ciap-mesa-de-som.svg", "alt": "Exemplo fictício. Mesa de som com seis canais, um por bem, em novembro de 2026, com o fader na altura da parcela. Canal A, torno CNC: 2.000,00. Canal B, compressor: 450,00. Canal C, serra de fita vendida: mudo, 0,00. Canal D, prensa: 1.145,83. Canal E, componente em andamento: mudo, 0,00. Canal F, injetora: 1.500,00. A soma dos canais é 5.095,83. O fader mestre, que é o coeficiente, está em 0,80. A saída é o crédito do mês: 4.076,66.", "caption": "Exemplo fictício: cada bem tem seu canal, e o coeficiente do mês controla a saída de todos. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},
         {"asset": "./torno-ciap-armario-48-portas.svg", "alt": "Exemplo fictício. Armário com 48 portas numeradas, uma para cada parcela da serra de fita industrial, que tem ICMS de R$ 28.800 e parcela de R$ 600. As portas 1 a 29 estão abertas, com volume dentro: parcelas usadas. As portas 30 a 48 estão lacradas pela venda de 17/11/2026: 19 parcelas encerradas, R$ 11.400,00 antes do coeficiente.", "caption": "Exemplo fictício: a venda encerra as 19 parcelas que restavam da serra de fita. Ilustração original Torno Studio, 2026.", "className": ["blog-figure"]},

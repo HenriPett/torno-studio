@@ -184,6 +184,7 @@ const expected = [
   ['torno-artigo-pt-20261231-msa-gage-rr', '/blog/msa-estudo-rr-sistema-medicao-calculo-sistema-aceite/', '62d09f67c663a7100fbbc36cbf0d92e7c67ce5e793f057426d1b9f20f6f629a3', ['torno-msa-chave-alfa.svg', 'torno-msa-micrometro-duas-bases.svg', 'torno-msa-triangulo-soma.svg']],
   ['torno-artigo-pt-20261231-plano-lubrificacao', '/blog/plano-lubrificacao-industrial-rotas-pontos-sistema-aceite/', 'f4216f01f5b77a4c9756511e261667e4e5d79ed857d57b94bb3b1d4f6c165a2f', ['torno-lubrificacao-mancal-duas-vias.svg', 'torno-lubrificacao-pistola-balanca-digital.svg', 'torno-lubrificacao-rota-linha-metro.svg']],
   ['torno-artigo-pt-20261231-ciap-icms-imobilizado', '/blog/ciap-credito-icms-ativo-imobilizado-calculo-sistema-aceite/', 'd28fc947505f37fc259644878ba7b831faf1c4713c2b11741d6285fb14f5985e', ['torno-ciap-armario-48-portas.svg', 'torno-ciap-bilhetes-canhoto.svg', 'torno-ciap-mesa-de-som.svg']],
+  ['torno-artigo-pt-20270101-vgm-conteiner', '/blog/vgm-conteiner-peso-bruto-verificado-calculo-sistema-aceite/', 'b939255802b9da6e326e8c5b1188dce7e256d48a85c0879f7789c25af7096c46', ['torno-vgm-carta-sanfona.svg', 'torno-vgm-conteiner-planificado.svg', 'torno-vgm-mare-pedras.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));

@@ -5076,6 +5076,36 @@
           "sha256": "0a9358aa3dabda8a0fbcc1dd723415a4b6cae63cfe95a837e3036fbe9f0afc34"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20270101-vgm-conteiner",
+      "intentId": "buyer-container-vgm-calculation-methods-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/vgm-conteiner-peso-bruto-verificado-calculo-sistema-aceite/",
+      "contentRevision": "b939255802b9da6e326e8c5b1188dce7e256d48a85c0879f7789c25af7096c46",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2027-01-01T11:38:13Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2027-01-01T11:30:00Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — manhã\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\"); execução 2027-01-01-0815-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO com correções às 2027-01-01T11:30Z, quatro bloqueantes corrigidos com a redação exata do revisor. Revisão final independente (agente Claude opus, não pesquisou, não redigiu nem fez a revisão factual): GO às 2027-01-01T11:37Z, sem bloqueantes; duas melhorias opcionais aplicadas depois com a redação exata do revisor, que as liberou sem releitura.",
+        "scope": "somente artigo, três SVGs, síntese GEO, registros e metadados editoriais; exemplo fictício; não substitui orientação do armador nem da autoridade marítima; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-vgm-carta-sanfona.svg",
+          "sha256": "7d950ccb060d7580cb7e06c9c2a092492fd155eafcfbeb0920c99bc0110f57a8"
+        },
+        {
+          "path": "torno-vgm-conteiner-planificado.svg",
+          "sha256": "be09e8cbb684d162544838701648c960961efd95f8c5ff4f0bafd7c99431f5a3"
+        },
+        {
+          "path": "torno-vgm-mare-pedras.svg",
+          "sha256": "eaa448e933719b591e75b97446d9a8d831ae88e7405e02e049930c734db88dca"
+        }
+      ]
     }
   ]
 }
