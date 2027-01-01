@@ -1619,6 +1619,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-vgm-mare-pedras.svg', digest: 'eaa448e933719b591e75b97446d9a8d831ae88e7405e02e049930c734db88dca' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20270101-qualificacao-soldadores', intent_id: 'buyer-welder-qualification-continuity-wps-traceability-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/qualificacao-soldadores-eps-continuidade-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/qualificacao-soldadores-eps-continuidade-sistema-aceite/`,
+    digest: 'fcdf43a5577ae948fc3665aac1d53c925e49bea31a684fe23997092bb6bf6675', digestScope: 'file',
+    assets: [
+      { path: 'torno-soldadores-calibre-faixa.svg', digest: '2305a42587c3c47fb8bfbf8a2fed2f6b8ccef3e8ca8b3fca292267f8743557d2' },
+      { path: 'torno-soldadores-dois-cordoes.svg', digest: 'e43c028e44b5af74bd2b6f896742a789b1cc907f8e69ea7de748b53520b30c4d' },
+      { path: 'torno-soldadores-duas-velas.svg', digest: '49626dac7b9792d9b46a0fc542d89fb264db7aa44b3d2ff4c13309aa1e14e080' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1847,6 +1857,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20270101-qualificacao-soldadores": [
+        {"asset": "./torno-soldadores-calibre-faixa.svg", "alt": "Exemplo fictício. Faixa do soldador S-04 em GTAW: espessura depositada até 10 mm e diâmetro externo mínimo de 73 mm. Três juntas pedidas em 28/02/2027: J-215, diâmetro 88,9 mm e 5 mm depositados, liberada; J-217, diâmetro 60,3 mm, recusada; J-218, 10,5 mm depositados, recusada.", "caption": "Exemplo fictício: a J-215 cabe na faixa; a J-217 falha no diâmetro e a J-218, na espessura. Ilustração original Torno Studio, 2027.", "className": ["blog-figure"]},
+        {"asset": "./torno-soldadores-duas-velas.svg", "alt": "Exemplo fictício. Situação do soldador S-01 em 10/03/2027, com uma vela por processo. GTAW acesa: última solda em 18/02/2027, limite em 18/08/2027. SMAW apagada: última solda em 28/08/2026, limite em 28/02/2027. A junta J-210, que usa os dois processos, é recusada; a J-211, só GTAW, é liberada.", "caption": "Exemplo fictício: soldar com TIG não mantém o eletrodo revestido em dia. Ilustração original Torno Studio, 2027.", "className": ["blog-figure"]},
+        {"asset": "./torno-soldadores-dois-cordoes.svg", "alt": "Exemplo fictício. Taxa de reparo em duas bases. Por junta examinada, S-04 tem a maior taxa: 1 em 10, 10,00%; S-02 tem 2 em 25, 8,00%. Por comprimento examinado, S-02 tem a maior: 900 de 30.000 mm, 3,00%; S-04 tem 60 de 3.600 mm, 1,67%.", "caption": "Exemplo fictício: o soldador com a maior taxa muda quando a base muda. Ilustração original Torno Studio, 2027.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20270101-vgm-conteiner": [
         {"asset": "./torno-vgm-conteiner-planificado.svg", "alt": "Exemplo fictício. As parcelas do VGM de um contêiner, método 2: produto líquido, 22.400 kg; embalagem, 1.080 kg; paletes, 490 kg; filme e cantoneira, 18 kg; peação e estiva, 182 kg; tara marcada na unidade, 3.940 kg. Total: 28.110 kg. Uma aba solta mostra que, sem a peação, o VGM sairia 27.928 kg.", "caption": "Exemplo fictício: o VGM só fecha quando todas as parcelas estão presentes. Ilustração original Torno Studio, 2027.", "className": ["blog-figure"]},
         {"asset": "./torno-vgm-mare-pedras.svg", "alt": "Exemplo fictício. Diferença entre a pesagem do terminal, 28.320 kg, e o VGM declarado, em oito erros. Ficam abaixo de 5%: palete de cadastro, 1,22%; peação esquecida, 1,40%; tara genérica, 1,43%; paletes e filme esquecidos, 2,60%; líquido em vez de bruto, 4,77%. Passam de 5%: quatro erros juntos, 8,30%; tara somada duas vezes, 11,64%; tara esquecida, 17,17%. Todos os oito passam de 1%.", "caption": "Exemplo fictício: um limite de 5% esconde cinco dos oito erros; o de 1% mostra todos. Ilustração original Torno Studio, 2027.", "className": ["blog-figure"]},

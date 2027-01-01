@@ -5106,6 +5106,36 @@
           "sha256": "eaa448e933719b591e75b97446d9a8d831ae88e7405e02e049930c734db88dca"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20270101-qualificacao-soldadores",
+      "intentId": "buyer-welder-qualification-continuity-wps-traceability-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/qualificacao-soldadores-eps-continuidade-sistema-aceite/",
+      "contentRevision": "fcdf43a5577ae948fc3665aac1d53c925e49bea31a684fe23997092bb6bf6675",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2027-01-01T15:20:23Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2027-01-01T15:16:19Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — meio-dia\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\"); execução 2027-01-01-1200-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO com correções às 2027-01-01T15:16Z, dois bloqueantes e oito opcionais corrigidos. Revisão final independente (agente Claude opus, não pesquisou, não redigiu nem fez a revisão factual): às 2027-01-01T15:17Z, NO-GO até aplicar uma frase; a redação exata do revisor foi aplicada, condição que ele definiu para GO sem releitura, junto com duas melhorias opcionais.",
+        "scope": "somente artigo, três SVGs, síntese GEO, registros e metadados editoriais; exemplo fictício; não substitui a norma contratada nem o responsável técnico; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-soldadores-calibre-faixa.svg",
+          "sha256": "2305a42587c3c47fb8bfbf8a2fed2f6b8ccef3e8ca8b3fca292267f8743557d2"
+        },
+        {
+          "path": "torno-soldadores-dois-cordoes.svg",
+          "sha256": "e43c028e44b5af74bd2b6f896742a789b1cc907f8e69ea7de748b53520b30c4d"
+        },
+        {
+          "path": "torno-soldadores-duas-velas.svg",
+          "sha256": "49626dac7b9792d9b46a0fc542d89fb264db7aa44b3d2ff4c13309aa1e14e080"
+        }
+      ]
     }
   ]
 }
