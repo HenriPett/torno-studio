@@ -23,7 +23,7 @@ A Netlify Function é `netlify/functions/demo-api.mjs` (usa `BlobsStore`).
 
 | Nome | Para quê |
 |---|---|
-| `DEMO_ADMIN_PASSWORD` | senha do `/admin` (sem ela `/api/admin/*` responde 503) |
+| `DEMO_ADMIN_PASSWORD` | senha do `/admin`, longa e aleatória (sem ela `/api/admin/*` responde 503; muitas tentativas na mesma hora respondem 429) |
 | `DEMO_SESSION_SECRET` | assina cookies e o `estado` da conversa (32+ caracteres aleatórios: `openssl rand -base64 48`) |
 | `ANTHROPIC_API_KEY` | IA real; sem ela a conversa usa o motor local |
 | `DEMO_MODEL` | padrão `claude-sonnet-5-5` |

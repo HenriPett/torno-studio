@@ -16,6 +16,7 @@
 // Refs: o texto mantém os marcadores [[tipo:id]]; `fontes` lista as refs válidas citadas (ou, se a IA
 // não citou nada, as refs que as ferramentas devolveram). O front troca [[ref]] por ¹ ² ligados às fontes.
 
+import { randomBytes } from 'node:crypto';
 import { assina, confere } from './auth.mjs';
 import { criaCtx, pacote, MODULO_IDS, moduloLigado } from './catalogo.mjs';
 import { buildTools, paraApi, validaEntrada, rotulo, refsDoResultado } from './tools.mjs';
@@ -179,12 +180,22 @@ function historicoDoPortal(mensagens, cliente) {
 
 const hojeBr = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
 
-async function contaUso(store, demoId, campo) {
-  const k = `uso/${demoId}/${hojeBr()}`;
-  const u = (await store.get(k)) ?? { mensagens: 0, chamadas: 0 };
-  u[campo] = (u[campo] ?? 0) + 1;
-  await store.set(k, u);
-  return u;
+/**
+ * Uma chave por uso: grava e depois conta.
+ * Devolve true quando passou (aí a chave não fica). Os dias anteriores são apagados aqui mesmo.
+ */
+async function passouDoTeto(store, demoId, campo, teto) {
+  const raiz = `uso/${demoId}/`;
+  const hoje = hojeBr();
+  const prefixo = `${raiz}${hoje}/${campo}/`;
+  const chave = prefixo + randomBytes(8).toString('hex');
+  await store.set(chave, { em: new Date().toISOString() });
+  const chaves = await store.list(raiz);
+  const velhas = chaves.filter((k) => k.slice(raiz.length, raiz.length + 10) < hoje);
+  if (velhas.length) await Promise.all(velhas.map((k) => store.delete(k).catch(() => {})));
+  const passou = chaves.filter((k) => k.startsWith(prefixo)).length > teto;
+  if (passou) await store.delete(chave).catch(() => {});
+  return passou;
 }
 
 /* ------------------------------------------------------------------ */
@@ -361,8 +372,8 @@ export async function conversa({ request, env, store, demo, body, segredo, fetch
 
       // teto diário (só perguntas novas contam como mensagem; toda chamada conta em `chamadas`)
       const teto = Math.max(1, Number(env.DEMO_DAILY_MESSAGES) || 200);
-      const uso = await contaUso(store, demo.id, comEstado ? 'chamadas' : 'mensagens');
-      if (!comEstado && uso.mensagens > teto) {
+      const passou = await passouDoTeto(store, demo.id, comEstado ? 'chamadas' : 'mensagens', comEstado ? teto * MAX_RODADAS : teto);
+      if (!comEstado && passou) {
         const r = await responderLocal(ctx, st.mensagens.at(-1).content, { modulo: st.modulo, perfil, autor: st.autor, registrar });
         canal.envia('texto', { delta: r.texto });
         canal.envia('fim', {
@@ -371,7 +382,7 @@ export async function conversa({ request, env, store, demo, body, segredo, fetch
         });
         return;
       }
-      if (comEstado && (uso.chamadas ?? 0) > teto * MAX_RODADAS) {
+      if (comEstado && passou) {
         canal.envia('erro', { erro: 'Esta demo chegou ao limite de uso da IA por hoje.', recuperavel: true });
         return;
       }

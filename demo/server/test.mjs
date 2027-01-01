@@ -37,7 +37,7 @@ function cliente(env = ENV, extra = {}) {
       const ck = Object.entries(pote).map(([k, v]) => `${k}=${v}`).join('; ');
       if (ck) h.set('cookie', ck);
       const r = await handle(new Request(ORIGEM + caminho, { method: metodo, headers: h, body: corpo === undefined ? undefined : JSON.stringify(corpo) }),
-        { env, store, fetch: fetch ?? extra.fetch });
+        { env, store, fetch: fetch ?? extra.fetch, ip: extra.ip });
       for (const c of r.headers.getSetCookie()) {
         const [par] = c.split(';'); const i = par.indexOf('=');
         const k = par.slice(0, i), v = par.slice(i + 1);
@@ -1137,6 +1137,19 @@ teste('teto diário: passa do limite → resposta local com aviso', async () => 
   assert.equal(ff.chamadas.length, 0);
 });
 
+teste('teto diário: pedidos simultâneos', async () => {
+  for (const k of await store.list(`uso/${demoId}`)) await store.delete(k);
+  const env = { ...ENV_IA, DEMO_DAILY_MESSAGES: '3' };
+  const fim = () => sseAnthropic([['content_block_start', { index: 0, content_block: { type: 'text', text: 'ok' } }], ['content_block_stop', { index: 0 }], ['message_delta', { delta: { stop_reason: 'end_turn' } }]]);
+  const ff = fetchFalso(Array.from({ length: 12 }, () => fim));
+  await Promise.all(Array.from({ length: 12 }, async () => {
+    const ia = cliente(env);
+    ia.pote[`td_${demoId}`] = visitante.pote[`td_${demoId}`];
+    await leSSE(await ia.req('POST', `/api/demo/${demoId}/conversa`, { mensagens: [{ role: 'user', content: 'Quais ordens estão atrasadas?' }] }, { fetch: ff }));
+  }));
+  assert.ok(ff.chamadas.length <= 3, `${ff.chamadas.length} chamadas à IA com teto 3`);
+});
+
 teste('desligar módulo: ferramentas dele somem e o motor local não usa dados dele', async () => {
   let r = await admin.req('PATCH', `/api/admin/demos/${demoId}`, { modulos: { producao: false, comercial: false } });
   assert.equal(r.status, 200);
@@ -1363,6 +1376,44 @@ teste('entrar apaga as janelas de tentativas de horas anteriores', async () => {
   assert.equal((await cliente().req('POST', `/api/demo/${dt.id}/entrar`, { senha: st })).status, 200);
   assert.deepEqual(await store.list(`tentativas/${dt.id}/`), [`tentativas/${dt.id}/${hora}-def456`], 'só a janela da hora atual fica');
   await admin.req('DELETE', `/api/admin/demos/${dt.id}`, undefined);
+});
+
+teste('entrar: limite de tentativas da demo com pedidos simultâneos', async () => {
+  const { demo: dp, senha: sp } = await (await admin.req('POST', '/api/admin/demos', { nome: 'Paralelo', setor: 'moveis' })).json();
+  const rs = await Promise.all(Array.from({ length: 60 }, (_, i) => cliente().req('POST', `/api/demo/${dp.id}/entrar`, { senha: i === 59 ? sp : 'errada' })));
+  assert.equal(rs[59].status, 401);
+  await admin.req('DELETE', `/api/admin/demos/${dp.id}`, undefined);
+});
+
+teste('entrar: entradas certas não contam como tentativa', async () => {
+  const { demo: dq, senha: sq } = await (await admin.req('POST', '/api/admin/demos', { nome: 'Acertos', setor: 'moveis' })).json();
+  for (let i = 0; i < 25; i++) assert.equal((await cliente().req('POST', `/api/demo/${dq.id}/entrar`, { senha: sq })).status, 200);
+  assert.deepEqual(await store.list(`tentativas/${dq.id}/`), []);
+  await admin.req('DELETE', `/api/admin/demos/${dq.id}`, undefined);
+});
+
+teste('admin: limite de tentativas por IP', async () => {
+  for (const k of await store.list('tentativas-admin/')) await store.delete(k);
+  const entra = (ip, senha) => cliente(ENV, { ip }).req('POST', '/api/admin/entrar', { senha });
+  const rs = await Promise.all(Array.from({ length: 40 }, () => entra('203.0.113.1', 'errada')));
+  const avaliadas = rs.filter((r) => r.status === 401).length;
+  assert.ok(avaliadas <= 10, `${avaliadas} conferidas com limite 10`);
+  assert.equal(rs.filter((r) => r.status === 429).length, 40 - avaliadas);
+  for (let i = avaliadas; i < 10; i++) assert.equal((await entra('203.0.113.1', 'errada')).status, 401);
+  assert.equal((await entra('203.0.113.1', 'senha-admin-certa')).status, 429, 'no limite, até a certa');
+  assert.equal((await entra('203.0.113.2', 'senha-admin-certa')).status, 200, 'outro IP entra');
+  assert.equal((await store.list('tentativas-admin/')).length, 10, 'bloqueados e acertos não ficam gravados');
+});
+
+teste('admin: limite global de tentativas e limpeza de horas anteriores', async () => {
+  for (const k of await store.list('tentativas-admin/')) await store.delete(k);
+  const hora = Math.floor(Date.now() / 3600e3);
+  await store.set(`tentativas-admin/${hora - 1}/abc/x1`, { em: 'x' });
+  for (let i = 0; i < 100; i++) await store.set(`tentativas-admin/${hora}/ip${i}/x`, { em: 'x' });
+  const r = await cliente(ENV, { ip: '203.0.113.9' }).req('POST', '/api/admin/entrar', { senha: 'senha-admin-certa' });
+  assert.equal(r.status, 429);
+  assert.deepEqual(await store.list(`tentativas-admin/${hora - 1}/`), []);
+  for (const k of await store.list('tentativas-admin/')) await store.delete(k);
 });
 
 teste('DELETE da demo apaga aprendizado e uso', async () => {
