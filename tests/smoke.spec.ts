@@ -45,6 +45,8 @@ for (const { path, lang, pair } of pages) {
     });
 
     test('sem violações axe sérias ou críticas', async ({ page }) => {
+      // Contraste é medido no estado final, não no meio de uma animação.
+      await page.emulateMedia({ reducedMotion: 'reduce' });
       await page.goto(path);
       const { violations } = await new AxeBuilder({ page }).analyze();
       const blocking = violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');

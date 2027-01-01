@@ -21,6 +21,8 @@ for (const p of [...A11Y_PAGES, NOT_FOUND]) {
     for (const width of [360, 1280]) {
       test(`A1 axe sem violação séria/crítica: ${p.path} ${theme} ${width}px`, async ({ page }) => {
         await page.setViewportSize({ width, height: 900 });
+        // Contraste é medido no estado final, não no meio de uma animação.
+        await page.emulateMedia({ reducedMotion: 'reduce' });
         await gotoWithTheme(page, p.path, theme);
         await openAllDetails(page);
         const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice']).analyze();

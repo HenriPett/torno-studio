@@ -50,7 +50,10 @@ test('llms.txt follows file-list format, gives actionable guidance, and only lin
   expect(body).toMatch(/^# [^\n]+\n\n> /); expect(body).toContain('When to use this'); expect(body).toContain('How to engage');
   // Posicionamento 2026-11: marca sem "Studio", indústria, sem preços publicados, sem landings de setor.
   expect(body).not.toMatch(/Studio|estúdio/i); expect(body).toMatch(/indústria/);
-  expect(body).not.toMatch(/R\$\s?\d|US\$|USD|BRL|\/para\//);
+  expect(body).not.toMatch(/\/para\//);
+  // Os resumos dos posts citam valores de lei; preço é vetado em todo o resto do arquivo.
+  const semPosts = body.split('\n').filter(line => !/^- \[[^\]]*\]\(https?:\/\/[^/)]+\/blog\/[^/)]+\/index\.md\):/.test(line)).join('\n');
+  expect(semPosts).not.toMatch(/R\$\s?\d|US\$|USD|BRL/);
   // Origem do site: https em produção; http://localhost no preview local.
   for (const section of body.split(/^## /m).slice(1)) for (const line of section.split('\n').slice(1).filter(Boolean)) expect(line).toMatch(/^- \[[^\]]+\]\(https?:\/\/[^)]+\): \S/);
   const linked = [...body.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(([, href]) => new URL(href!).pathname);
@@ -59,16 +62,16 @@ test('llms.txt follows file-list format, gives actionable guidance, and only lin
 });
 
 test('every public rendered page has nonempty Markdown; sitemap includes trust pages', async ({ request }) => {
-  // Sem Markdown de propósito: landings de setor (isoladas, §7.2) e a referência interna /design-system/.
+  // Sem Markdown de propósito: landings de setor (isoladas, §7.2), a referência interna /design-system/ e a demo privada /demo-app/.
   const files = (await readdir(resolve('dist'), { recursive: true })).filter(f => f.endsWith('index.html'));
-  for (const file of files.filter(f => !/^(?:para|design-system)[\\/]/.test(f))) {
+  for (const file of files.filter(f => !/^(?:para|design-system|demo-app)[\\/]/.test(f))) {
     const md = await readFile(resolve('dist', file.replace(/\.html$/, '.md')), 'utf8');
     const html = await readFile(resolve('dist', file), 'utf8');
     const title = nodes(unified().use(rehypeParse).parse(html) as HtmlNode).find(n => n.tagName === 'title');
     expect(md).toContain(`> ${nodeText(title!)}`);
     expect(md.length, file).toBeGreaterThan(20); expect(md, file).not.toMatch(/<script|<style|data-consent-dialog/);
   }
-  for (const file of files.filter(f => /^(?:para|design-system)[\\/]/.test(f))) {
+  for (const file of files.filter(f => /^(?:para|design-system|demo-app)[\\/]/.test(f))) {
     await expect(readFile(resolve('dist', file.replace(/\.html$/, '.md')), 'utf8'), file).rejects.toThrow();
   }
   const xml = await (await request.get('/sitemap-0.xml')).text();
