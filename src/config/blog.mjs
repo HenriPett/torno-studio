@@ -1629,6 +1629,16 @@ const RELEASE_ALLOWLIST = [
       { path: 'torno-soldadores-duas-velas.svg', digest: '49626dac7b9792d9b46a0fc542d89fb264db7aa44b3d2ff4c13309aa1e14e080' },
     ],
   },
+  {
+    content_id: 'torno-artigo-pt-20270101-cota-pcd-aprendiz', intent_id: 'buyer-disability-apprentice-quota-calculation-system-acceptance-pt', locale: 'pt-BR',
+    path: '/blog/cota-pcd-aprendizes-calculo-sistema-aceite/', canonical_url: `${BLOG_ORIGIN}/blog/cota-pcd-aprendizes-calculo-sistema-aceite/`,
+    digest: '10af57adc7d2626252e535546c2ea43472e9695eb2eddb6b93107b59b0638a63', digestScope: 'file',
+    assets: [
+      { path: 'torno-cota-calendario-substituta.svg', digest: '8039d162651634c3016ce2197062c05d5ca809e15deb2e9ae48a90e279f31294' },
+      { path: 'torno-cota-degrau-501.svg', digest: 'ae040d9a149801fa1eebe4a71b0bccfca46183dbed0e68d48386f9596b268e65' },
+      { path: 'torno-cota-peneira-cadastro.svg', digest: '0168549f3933b9eee8a9874555b6b5b90a5d4dffec40faaee7faa6aa01bd2d28' },
+    ],
+  },
 ];
 export const sha256 = value => createHash('sha256').update(value).digest('hex');
 const fail = message => { throw new Error(`[blog] ${message}`); };
@@ -1857,6 +1867,11 @@ export function blogCriteriaFigure() {
     if(insertMaintenanceFigure(tree,file))return;
     const id=file.data?.astro?.frontmatter?.content_id;
     const configs={
+      "torno-artigo-pt-20270101-cota-pcd-aprendiz": [
+        {"asset": "./torno-cota-degrau-501.svg", "alt": "Exemplo fictício. Dois degraus de blocos, um bloco por vaga da cota PcD. Com base de 500 empregados, 3% dão 15 vagas. Com base de 501, 4% dão 20,04, e a fração leva a cota a 21. Uma pessoa a mais na base acrescenta 6 vagas.", "caption": "Uma pessoa a mais na base muda a faixa e acrescenta seis vagas à cota. Ilustração original Torno Studio, 2027.", "className": ["blog-figure"]},
+        {"asset": "./torno-cota-peneira-cadastro.svg", "alt": "Exemplo fictício. Do cadastro à cota: 24 pessoas com deficiência ou reabilitadas no cadastro. Não preenchem a cota 2 aprendizes, 1 intermitente e 1 pessoa afastada por incapacidade permanente. Contam 20. A cota é 21 e falta 1 contratação.", "caption": "Exemplo fictício: o total do cadastro não é o total que preenche a cota. Ilustração original Torno Studio, 2027.", "className": ["blog-figure"]},
+        {"asset": "./torno-cota-calendario-substituta.svg", "alt": "Exemplo fictício. Calendário de março e abril de 2027. Dispensa de pessoa com deficiência em 22/03 e contratação da substituta em 05/04. De 22/03 a 04/04, o saldo da cota é menos 1, por 14 dias. Em 30/04, contam 21 para uma cota de 21, com saldo zero, e a consulta dessa data não mostra a falta.", "caption": "Exemplo fictício: contratar depois da dispensa deixa 14 dias descobertos. Ilustração original Torno Studio, 2027.", "className": ["blog-figure"]},
+      ],
       "torno-artigo-pt-20270101-qualificacao-soldadores": [
         {"asset": "./torno-soldadores-calibre-faixa.svg", "alt": "Exemplo fictício. Faixa do soldador S-04 em GTAW: espessura depositada até 10 mm e diâmetro externo mínimo de 73 mm. Três juntas pedidas em 28/02/2027: J-215, diâmetro 88,9 mm e 5 mm depositados, liberada; J-217, diâmetro 60,3 mm, recusada; J-218, 10,5 mm depositados, recusada.", "caption": "Exemplo fictício: a J-215 cabe na faixa; a J-217 falha no diâmetro e a J-218, na espessura. Ilustração original Torno Studio, 2027.", "className": ["blog-figure"]},
         {"asset": "./torno-soldadores-duas-velas.svg", "alt": "Exemplo fictício. Situação do soldador S-01 em 10/03/2027, com uma vela por processo. GTAW acesa: última solda em 18/02/2027, limite em 18/08/2027. SMAW apagada: última solda em 28/08/2026, limite em 28/02/2027. A junta J-210, que usa os dois processos, é recusada; a J-211, só GTAW, é liberada.", "caption": "Exemplo fictício: soldar com TIG não mantém o eletrodo revestido em dia. Ilustração original Torno Studio, 2027.", "className": ["blog-figure"]},

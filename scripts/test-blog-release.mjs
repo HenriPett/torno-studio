@@ -186,6 +186,7 @@ const expected = [
   ['torno-artigo-pt-20261231-ciap-icms-imobilizado', '/blog/ciap-credito-icms-ativo-imobilizado-calculo-sistema-aceite/', 'd28fc947505f37fc259644878ba7b831faf1c4713c2b11741d6285fb14f5985e', ['torno-ciap-armario-48-portas.svg', 'torno-ciap-bilhetes-canhoto.svg', 'torno-ciap-mesa-de-som.svg']],
   ['torno-artigo-pt-20270101-vgm-conteiner', '/blog/vgm-conteiner-peso-bruto-verificado-calculo-sistema-aceite/', 'b939255802b9da6e326e8c5b1188dce7e256d48a85c0879f7789c25af7096c46', ['torno-vgm-carta-sanfona.svg', 'torno-vgm-conteiner-planificado.svg', 'torno-vgm-mare-pedras.svg']],
   ['torno-artigo-pt-20270101-qualificacao-soldadores', '/blog/qualificacao-soldadores-eps-continuidade-sistema-aceite/', 'fcdf43a5577ae948fc3665aac1d53c925e49bea31a684fe23997092bb6bf6675', ['torno-soldadores-calibre-faixa.svg', 'torno-soldadores-dois-cordoes.svg', 'torno-soldadores-duas-velas.svg']],
+  ['torno-artigo-pt-20270101-cota-pcd-aprendiz', '/blog/cota-pcd-aprendizes-calculo-sistema-aceite/', '10af57adc7d2626252e535546c2ea43472e9695eb2eddb6b93107b59b0638a63', ['torno-cota-calendario-substituta.svg', 'torno-cota-degrau-501.svg', 'torno-cota-peneira-cadastro.svg']],
 ];
 const expectedById = new Map(expected.map(([id, path, contentHash, assets]) => [id, { id, path, contentHash, assets }]));
 const expectedUrls = new Set([...baselinePaths, ...blogIndices, ...expected.map(([, path]) => path)].map((path) => origin + path).filter((url) => !externalCanonical.has(url)));

@@ -5136,6 +5136,36 @@
           "sha256": "49626dac7b9792d9b46a0fc542d89fb264db7aa44b3d2ff4c13309aa1e14e080"
         }
       ]
+    },
+    {
+      "contentId": "torno-artigo-pt-20270101-cota-pcd-aprendiz",
+      "intentId": "buyer-disability-apprentice-quota-calculation-system-acceptance-pt",
+      "locale": "pt-BR",
+      "path": "/blog/cota-pcd-aprendizes-calculo-sistema-aceite/",
+      "contentRevision": "10af57adc7d2626252e535546c2ea43472e9695eb2eddb6b93107b59b0638a63",
+      "approvedBy": "Integrador editorial (autorização do usuário)",
+      "approvedAt": "2027-01-01T21:19:44Z",
+      "reviewedBy": "Revisor factual independente (agente Claude opus, não redator)",
+      "reviewedAt": "2027-01-01T21:16:32Z",
+      "authorizationEvidence": {
+        "userAuthorization": "Rotina agendada \"Blogs SEO — tarde\" de Henrique (escopo: commit e push editorial na main; \"SEMPRE poste!\"); execução 2027-01-01-1800-claude.",
+        "review": "Revisão factual independente (agente Claude opus, não redator): GO com correções às 2027-01-01T21:16Z, dois bloqueantes e cinco opcionais corrigidos. Revisão final independente (agente Claude opus, não pesquisou, não redigiu nem fez a revisão factual): GO às 2027-01-01T21:19Z, sem bloqueantes; quatro opcionais aplicados depois com a redação exata do revisor, sem releitura.",
+        "scope": "somente artigo, três SVGs, síntese GEO, registros e metadados editoriais; exemplo fictício; não é parecer jurídico; sem promessa; sem revisão pessoal atribuída a Henrique."
+      },
+      "assets": [
+        {
+          "path": "torno-cota-calendario-substituta.svg",
+          "sha256": "8039d162651634c3016ce2197062c05d5ca809e15deb2e9ae48a90e279f31294"
+        },
+        {
+          "path": "torno-cota-degrau-501.svg",
+          "sha256": "ae040d9a149801fa1eebe4a71b0bccfca46183dbed0e68d48386f9596b268e65"
+        },
+        {
+          "path": "torno-cota-peneira-cadastro.svg",
+          "sha256": "0168549f3933b9eee8a9874555b6b5b90a5d4dffec40faaee7faa6aa01bd2d28"
+        }
+      ]
     }
   ]
 }
